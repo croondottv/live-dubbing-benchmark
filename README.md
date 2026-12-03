@@ -27,6 +27,7 @@ Both **Full clip (0s-240s, including warm-up)** and **Steady-state (after initia
 | **[Objective] Tail overrun / drift (sec, lower is better)** | 8.30s | **3.90s** | 5.02s | 48.05s |
 | **[Objective] ECAPA speaker separation `betweenCos` (lower is better)** | **0.229 / 0.201** | 0.872 / 0.899 | 0.685 / 0.658 | 0.497 / 0.539 |
 | **[Objective] ECAPA wrong-speaker share, full / steady (lower is better)** | **4.3% / 2.2%** | 61.1% / 59.4% | 49.1% / 49.5% | 11.1% / 10.3% |
+| **[Objective] Runtime cost per hour (server cost vs API list rates)** | **~$0.67/hr** | $2.28/hr ($2.21 list) | ~$2.04/hr | $1.64-$1.97/hr |
 
 ## 2. Single-Speaker Control Baseline (`solo-en-ja`, NASA Public Domain, 90s)
 
