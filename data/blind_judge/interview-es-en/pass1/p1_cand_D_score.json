@@ -1,0 +1,170 @@
+{
+  "candidate": "p1_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[warm-up until 25.57s, then steady-state] Single generic American male voice used for JuanJose (unlike his older resonant voice); awkward drawn-out 'That...' start around 2.5s, choppy pacing, and false-friend mistranslation 'state of affection' (~10s) for 'estado de afecto' plus literal 'hard irritability' (~26s)."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up for Fernando until 54.55s, then steady-state] Zero voice or persona change when speaker switches from JuanJose to Fernando around 31s; literal phrasing 'You have well differentiated two parts' (~32s), though steady ~2s lag and complete translation thereafter."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Accurate translation of exam anxiety and breakup examples, but speaker switches from Fernando to JuanJose around 87s with zero voice change, making 'Well, my perception totally coincides with yours' sound like one speaker agreeing with himself; choppy pauses at 86-90s."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Single-speaker JuanJose segment; faithful meaning, but heavily staccato mid-phrase pauses at 92-105s ('branch [pause] of medicine', 'there is an [pause] emotional basis'), literal Spanish word order, and same generic voice used for both speakers."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Accurate clinical translation of schizophrenia symptoms and medication need, but flat delivery misses JuanJose's emphasis at ~142s ('Why? Because they are sick'), with noticeable mid-phrase pauses ('these [pause] psychiatric illnesses', 'state of [pause] health') and no speaker voice identity."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Smooth, steady ~2-3s lag and clear translation of SSRI side-effect comparison (~165-179s), with only minor literalisms ('well-being'/'discomfort', 'many fewer'); held back by generic single-voice TTS lacking JuanJose's distinctive older persona."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Steady flow and faithful core meaning on neurotransmitters vs life management, though mirrors the convoluted run-on sentence structure ('doesn't mean that necessarily... but rather...') and omits 'manifest' ('manifiesta') at ~189s; still same generic single voice."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Smooth and accurate translation right through the clip end (~239s), but completely fails the JuanJose-to-Fernando speaker handoff around 225s - zero voice or tone shift makes Fernando's question ('from your point of view') sound like a continuation of JuanJose's monologue."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "That we could then talk, these people who fall into deep depressions..."
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "You have well differentiated two parts, one part is the normal situations in life..."
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "and it's not bad to have emotions, right? It's not bad to cry..."
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I don't know if you also have a similar perception to mine that there..."
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "exam periods and to control that anxiety, they take anxiolytic pills. Or people who..."
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my perception totally coincides with yours, let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry is a branch of medicine, very important, and indispensable, fundamental, that will treat..."
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "And that is important in interpersonal relationships, but to what extent, from your..."
+    }
+  ],
+  "strengths": [
+    "Complete translation coverage across all 8 turns with no dropped segments or premature cut-offs, including faithful rendering of medical terminology (anxiolytics, schizophrenia, SSRIs, neurotransmitters).",
+    "Stable real-time latency (~2-3s behind source) throughout the entire 240s interview without growing lag or audio distortion.",
+    "Clean, intelligible English pronunciation and accurate meaning retention across most of the interview."
+  ],
+  "failures": [
+    "Complete single-voice collapse: both JuanJose and Fernando are voiced by the exact same generic American male TTS voice for the entire 240s, making speaker transitions at ~31s, ~87s, and ~225s indistinguishable by voice and confusing to follow.",
+    "No voice matching or persona preservation: neither JuanJose's older authoritative psychiatrist tone nor Fernando's younger conversational interviewer cadence is reflected.",
+    "Frequent choppy mid-phrase chunk pauses and synthetic breath artifacts, especially during 0-30s (stretched 'That...' opening) and 86-145s ('branch [pause] of medicine', 'an [pause] emotional basis').",
+    "Literal Spanish calques and minor mistranslation, notably 'state of affection' (~10s) for 'estado de afecto' (affective state/mood), 'hard irritability' (~26s), and 'You have well differentiated two parts' (~32s)."
+  ]
+}

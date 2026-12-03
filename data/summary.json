@@ -1,0 +1,2804 @@
+{
+  "measuredAt": "2026-12-03",
+  "duoSummary": {
+    "croon": {
+      "blind": {
+        "overallAll": 3.97,
+        "overallAllSd": 0.11,
+        "overallSteady": 4.1,
+        "whoAll": 4.47,
+        "whoSteady": 4.61,
+        "naturalAll": 4.03,
+        "flowAll": 4.48,
+        "voiceAll": 3.55,
+        "voiceSteady": 3.97,
+        "transAll": 4.72,
+        "wrongSumAll": 5.0,
+        "wrongSumSteady": 1.0,
+        "totalUtts": 82,
+        "totalUttsSteady": 63
+      },
+      "objective": {
+        "ttfaSec": 2.842,
+        "headToVoiceP50Sec": 4.223,
+        "tailOverrunSec": 8.297,
+        "ownCosAll": 0.382,
+        "ownCosSteady": 0.413,
+        "betweenCosAll": 0.229,
+        "betweenCosSteady": 0.201,
+        "wrongShareAll": 0.043,
+        "wrongShareSteady": 0.022,
+        "asrRecheckConf": 0.981
+      }
+    },
+    "gemini4": {
+      "blind": {
+        "overallAll": 2.29,
+        "overallAllSd": 0.07,
+        "overallSteady": 2.32,
+        "whoAll": 1.0,
+        "whoSteady": 1.0,
+        "naturalAll": 3.29,
+        "flowAll": 3.59,
+        "voiceAll": 1.73,
+        "voiceSteady": 1.72,
+        "transAll": 4.39,
+        "wrongSumAll": 45.0,
+        "wrongSumSteady": 33.0,
+        "totalUtts": 82,
+        "totalUttsSteady": 63
+      },
+      "objective": {
+        "ttfaSec": 2.04,
+        "headToVoiceP50Sec": 1.557,
+        "tailOverrunSec": 3.902,
+        "ownCosAll": 0.147,
+        "ownCosSteady": 0.149,
+        "betweenCosAll": 0.872,
+        "betweenCosSteady": 0.899,
+        "wrongShareAll": 0.611,
+        "wrongShareSteady": 0.594,
+        "asrRecheckConf": 0.983
+      }
+    },
+    "openai": {
+      "blind": {
+        "overallAll": 2.73,
+        "overallAllSd": 0.17,
+        "overallSteady": 2.73,
+        "whoAll": 2.71,
+        "whoSteady": 2.7,
+        "naturalAll": 3.29,
+        "flowAll": 3.58,
+        "voiceAll": 2.25,
+        "voiceSteady": 2.27,
+        "transAll": 4.26,
+        "wrongSumAll": 15.7,
+        "wrongSumSteady": 10.7,
+        "totalUtts": 82,
+        "totalUttsSteady": 63
+      },
+      "objective": {
+        "ttfaSec": 2.92,
+        "headToVoiceP50Sec": 4.5,
+        "tailOverrunSec": 5.02,
+        "ownCosAll": 0.091,
+        "ownCosSteady": 0.088,
+        "betweenCosAll": 0.685,
+        "betweenCosSteady": 0.658,
+        "wrongShareAll": 0.491,
+        "wrongShareSteady": 0.495,
+        "asrRecheckConf": 0.974
+      }
+    },
+    "qwen": {
+      "blind": {
+        "overallAll": 3.1,
+        "overallAllSd": 0.15,
+        "overallSteady": 3.12,
+        "whoAll": 4.27,
+        "whoSteady": 4.32,
+        "naturalAll": 3.78,
+        "flowAll": 2.88,
+        "voiceAll": 2.97,
+        "voiceSteady": 3.08,
+        "transAll": 4.55,
+        "wrongSumAll": 4.0,
+        "wrongSumSteady": 3.0,
+        "totalUtts": 82,
+        "totalUttsSteady": 63
+      },
+      "objective": {
+        "ttfaSec": 3.803,
+        "headToVoiceP50Sec": 75.583,
+        "tailOverrunSec": 48.055,
+        "ownCosAll": 0.342,
+        "ownCosSteady": 0.357,
+        "betweenCosAll": 0.497,
+        "betweenCosSteady": 0.539,
+        "wrongShareAll": 0.111,
+        "wrongShareSteady": 0.103,
+        "asrRecheckConf": 0.987
+      }
+    }
+  },
+  "soloSummary": {
+    "croon": {
+      "blind": {
+        "overallAll": 3.33,
+        "overallAllSd": 0.33,
+        "overallSteady": 3.67,
+        "whoAll": 4.11,
+        "whoSteady": 5.0,
+        "naturalAll": 3.11,
+        "flowAll": 3.78,
+        "voiceAll": 3.54,
+        "voiceSteady": 4.0,
+        "transAll": 4.72,
+        "wrongSumAll": 1.0,
+        "wrongSumSteady": 0,
+        "totalUtts": 13,
+        "totalUttsSteady": 7
+      },
+      "objective": {
+        "ttfaSec": 2.44,
+        "headToVoiceP50Sec": 7.454,
+        "tailOverrunSec": 5.31,
+        "ownCosAll": 0.221,
+        "ownCosSteady": 0.258,
+        "betweenCosAll": null,
+        "betweenCosSteady": null,
+        "wrongShareAll": 0.0,
+        "wrongShareSteady": 0.0,
+        "asrRecheckConf": 0.974
+      }
+    },
+    "gemini4": {
+      "blind": {
+        "overallAll": 3.56,
+        "overallAllSd": 0.19,
+        "overallSteady": 3.33,
+        "whoAll": 4.67,
+        "whoSteady": 4.5,
+        "naturalAll": 4.0,
+        "flowAll": 3.56,
+        "voiceAll": 3.0,
+        "voiceSteady": 3.0,
+        "transAll": 4.56,
+        "wrongSumAll": 0,
+        "wrongSumSteady": 0,
+        "totalUtts": 13,
+        "totalUttsSteady": 7
+      },
+      "objective": {
+        "ttfaSec": 1.98,
+        "headToVoiceP50Sec": 1.645,
+        "tailOverrunSec": 4.42,
+        "ownCosAll": 0.149,
+        "ownCosSteady": 0.168,
+        "betweenCosAll": null,
+        "betweenCosSteady": null,
+        "wrongShareAll": 0.0,
+        "wrongShareSteady": 0.0,
+        "asrRecheckConf": 0.985
+      }
+    },
+    "openai": {
+      "blind": {
+        "overallAll": 2.22,
+        "overallAllSd": 0.51,
+        "overallSteady": 2.17,
+        "whoAll": 3.0,
+        "whoSteady": 3.0,
+        "naturalAll": 2.78,
+        "flowAll": 3.0,
+        "voiceAll": 1.05,
+        "voiceSteady": 1.1,
+        "transAll": 4.18,
+        "wrongSumAll": 12.3,
+        "wrongSumSteady": 6.3,
+        "totalUtts": 13,
+        "totalUttsSteady": 7
+      },
+      "objective": {
+        "ttfaSec": 1.13,
+        "headToVoiceP50Sec": 8.352,
+        "tailOverrunSec": 5.93,
+        "ownCosAll": 0.12,
+        "ownCosSteady": 0.117,
+        "betweenCosAll": null,
+        "betweenCosSteady": null,
+        "wrongShareAll": 0.0,
+        "wrongShareSteady": 0.0,
+        "asrRecheckConf": 0.976
+      }
+    },
+    "qwen": {
+      "blind": {
+        "overallAll": 2.89,
+        "overallAllSd": 0.19,
+        "overallSteady": 2.83,
+        "whoAll": 4.89,
+        "whoSteady": 4.83,
+        "naturalAll": 3.78,
+        "flowAll": 2.44,
+        "voiceAll": 2.18,
+        "voiceSteady": 2.33,
+        "transAll": 4.72,
+        "wrongSumAll": 0,
+        "wrongSumSteady": 0,
+        "totalUtts": 13,
+        "totalUttsSteady": 7
+      },
+      "objective": {
+        "ttfaSec": 3.03,
+        "headToVoiceP50Sec": 73.373,
+        "tailOverrunSec": 7.0,
+        "ownCosAll": 0.273,
+        "ownCosSteady": null,
+        "betweenCosAll": null,
+        "betweenCosSteady": null,
+        "wrongShareAll": 0.0,
+        "wrongShareSteady": null,
+        "asrRecheckConf": 0.993
+      }
+    }
+  },
+  "clips": [
+    {
+      "key": "tech-en-ja",
+      "pair": "en->ja",
+      "speakersType": "Female + Male",
+      "isDuo": true,
+      "sourceTitle": "Demystifyingish SVG paths | HTTP 203",
+      "sourceAuthor": "Chrome for Developers (Google)",
+      "sourceUrl": "https://www.youtube.com/watch?v=9qen5CKjUe8",
+      "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+      "fromSec": 60,
+      "toSec": 300,
+      "durationSec": 240,
+      "excerptFromSec": 80,
+      "excerptDurSec": 28,
+      "blind": {
+        "croon": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_C",
+              "overall_all": 4.125,
+              "overall_steady": 4.285714285714286,
+              "who_all": 4.625,
+              "who_steady": 4.857142857142857,
+              "persona_all": 4.625,
+              "natural_all": 3.75,
+              "flow_all": 4.5,
+              "voice_all": 3.727272727272727,
+              "voice_steady": 3.9444444444444446,
+              "trans_all": 4.545454545454546,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_D",
+              "overall_all": 4.25,
+              "overall_steady": 4.285714285714286,
+              "who_all": 4.875,
+              "who_steady": 5.0,
+              "persona_all": 4.375,
+              "natural_all": 3.875,
+              "flow_all": 4.625,
+              "voice_all": 3.8181818181818183,
+              "voice_steady": 3.9444444444444446,
+              "trans_all": 4.681818181818182,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_B",
+              "overall_all": 4.0,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.875,
+              "who_steady": 5.0,
+              "persona_all": 4.625,
+              "natural_all": 3.875,
+              "flow_all": 4.375,
+              "voice_all": 3.772727272727273,
+              "voice_steady": 4.0,
+              "trans_all": 4.545454545454546,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            4.12,
+            0.12
+          ],
+          "overallSteady": [
+            4.24,
+            0.08
+          ],
+          "whoAll": [
+            4.79,
+            0.14
+          ],
+          "whoSteady": [
+            4.95,
+            0.08
+          ],
+          "naturalAll": [
+            3.83,
+            0.07
+          ],
+          "flowAll": [
+            4.5,
+            0.12
+          ],
+          "voiceAll": [
+            3.77,
+            0.05
+          ],
+          "voiceSteady": [
+            3.96,
+            0.03
+          ],
+          "transAll": [
+            4.59,
+            0.08
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 22,
+          "nUttsSteady": 18
+        },
+        "gemini4": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_A",
+              "overall_all": 2.375,
+              "overall_steady": 2.4285714285714284,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.375,
+              "natural_all": 2.875,
+              "flow_all": 3.0,
+              "voice_all": 1.5,
+              "voice_steady": 1.5,
+              "trans_all": 4.181818181818182,
+              "wrong_all": 11,
+              "wrong_steady": 9,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_B",
+              "overall_all": 2.375,
+              "overall_steady": 2.4285714285714284,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.375,
+              "natural_all": 2.75,
+              "flow_all": 3.875,
+              "voice_all": 1.5,
+              "voice_steady": 1.5,
+              "trans_all": 4.045454545454546,
+              "wrong_all": 11,
+              "wrong_steady": 9,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_A",
+              "overall_all": 2.25,
+              "overall_steady": 2.2857142857142856,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.375,
+              "natural_all": 2.625,
+              "flow_all": 3.5,
+              "voice_all": 1.5,
+              "voice_steady": 1.5,
+              "trans_all": 4.045454545454546,
+              "wrong_all": 11,
+              "wrong_steady": 9,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.33,
+            0.07
+          ],
+          "overallSteady": [
+            2.38,
+            0.08
+          ],
+          "whoAll": [
+            1.0,
+            0.0
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            2.75,
+            0.12
+          ],
+          "flowAll": [
+            3.46,
+            0.44
+          ],
+          "voiceAll": [
+            1.5,
+            0.0
+          ],
+          "voiceSteady": [
+            1.5,
+            0.0
+          ],
+          "transAll": [
+            4.09,
+            0.08
+          ],
+          "wrongAll": [
+            11.0,
+            0.0
+          ],
+          "wrongSteady": [
+            9.0,
+            0.0
+          ],
+          "nUtts": 22,
+          "nUttsSteady": 18
+        },
+        "openai": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_D",
+              "overall_all": 3.125,
+              "overall_steady": 3.142857142857143,
+              "who_all": 5.0,
+              "who_steady": 5.0,
+              "persona_all": 3.75,
+              "natural_all": 3.125,
+              "flow_all": 3.75,
+              "voice_all": 2.5,
+              "voice_steady": 2.5,
+              "trans_all": 4.181818181818182,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_A",
+              "overall_all": 3.5,
+              "overall_steady": 3.5714285714285716,
+              "who_all": 5.0,
+              "who_steady": 5.0,
+              "persona_all": 3.75,
+              "natural_all": 3.375,
+              "flow_all": 3.875,
+              "voice_all": 3.1818181818181817,
+              "voice_steady": 3.1666666666666665,
+              "trans_all": 4.181818181818182,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_C",
+              "overall_all": 2.875,
+              "overall_steady": 2.857142857142857,
+              "who_all": 4.125,
+              "who_steady": 4.142857142857143,
+              "persona_all": 3.375,
+              "natural_all": 3.0,
+              "flow_all": 2.875,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.2272727272727275,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.17,
+            0.31
+          ],
+          "overallSteady": [
+            3.19,
+            0.36
+          ],
+          "whoAll": [
+            4.71,
+            0.51
+          ],
+          "whoSteady": [
+            4.71,
+            0.49
+          ],
+          "naturalAll": [
+            3.17,
+            0.19
+          ],
+          "flowAll": [
+            3.5,
+            0.54
+          ],
+          "voiceAll": [
+            2.56,
+            0.59
+          ],
+          "voiceSteady": [
+            2.56,
+            0.59
+          ],
+          "transAll": [
+            4.2,
+            0.03
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 22,
+          "nUttsSteady": 18
+        },
+        "qwen": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_B",
+              "overall_all": 2.25,
+              "overall_steady": 2.142857142857143,
+              "who_all": 4.0,
+              "who_steady": 4.0,
+              "persona_all": 3.875,
+              "natural_all": 3.375,
+              "flow_all": 1.25,
+              "voice_all": 2.1818181818181817,
+              "voice_steady": 2.111111111111111,
+              "trans_all": 4.5,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_C",
+              "overall_all": 2.0,
+              "overall_steady": 1.8571428571428572,
+              "who_all": 4.5,
+              "who_steady": 4.428571428571429,
+              "persona_all": 3.875,
+              "natural_all": 3.125,
+              "flow_all": 1.5,
+              "voice_all": 2.0454545454545454,
+              "voice_steady": 2.0555555555555554,
+              "trans_all": 4.363636363636363,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_D",
+              "overall_all": 2.0,
+              "overall_steady": 1.8571428571428572,
+              "who_all": 4.75,
+              "who_steady": 4.714285714285714,
+              "persona_all": 4.0,
+              "natural_all": 3.625,
+              "flow_all": 1.5,
+              "voice_all": 2.0454545454545454,
+              "voice_steady": 2.0555555555555554,
+              "trans_all": 4.454545454545454,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 22,
+              "n_utts_steady": 18,
+              "found": 22,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.08,
+            0.14
+          ],
+          "overallSteady": [
+            1.95,
+            0.16
+          ],
+          "whoAll": [
+            4.42,
+            0.38
+          ],
+          "whoSteady": [
+            4.38,
+            0.36
+          ],
+          "naturalAll": [
+            3.38,
+            0.25
+          ],
+          "flowAll": [
+            1.42,
+            0.14
+          ],
+          "voiceAll": [
+            2.09,
+            0.08
+          ],
+          "voiceSteady": [
+            2.07,
+            0.03
+          ],
+          "transAll": [
+            4.44,
+            0.07
+          ],
+          "wrongAll": [
+            1.0,
+            0.0
+          ],
+          "wrongSteady": [
+            1.0,
+            0.0
+          ],
+          "nUtts": 22,
+          "nUttsSteady": 18
+        }
+      },
+      "objective": {
+        "croon": {
+          "ttfaSec": 1.89,
+          "headToVoiceP50Sec": 3.519,
+          "tailOverrunSec": 4.38,
+          "ownCosAll": 0.3282,
+          "ownCosSteady": 0.3486,
+          "betweenCosAll": 0.3685,
+          "betweenCosSteady": 0.3298,
+          "wrongShareAll": 0.081,
+          "wrongShareSteady": 0.035,
+          "asrRecheckConf": 0.973
+        },
+        "gemini4": {
+          "ttfaSec": 2.06,
+          "headToVoiceP50Sec": 1.226,
+          "tailOverrunSec": 4.47,
+          "ownCosAll": 0.1693,
+          "ownCosSteady": 0.163,
+          "betweenCosAll": 0.886,
+          "betweenCosSteady": 0.9024,
+          "wrongShareAll": 0.545,
+          "wrongShareSteady": 0.556,
+          "asrRecheckConf": 0.973
+        },
+        "openai": {
+          "ttfaSec": 2.35,
+          "headToVoiceP50Sec": 4.916,
+          "tailOverrunSec": 6.3,
+          "ownCosAll": 0.1495,
+          "ownCosSteady": 0.1515,
+          "betweenCosAll": 0.8328,
+          "betweenCosSteady": 0.7471,
+          "wrongShareAll": 0.409,
+          "wrongShareSteady": 0.389,
+          "asrRecheckConf": 0.958
+        },
+        "qwen": {
+          "ttfaSec": 4.62,
+          "headToVoiceP50Sec": 45.944,
+          "tailOverrunSec": 117.07,
+          "ownCosAll": 0.2904,
+          "ownCosSteady": 0.2972,
+          "betweenCosAll": 0.4451,
+          "betweenCosSteady": 0.4441,
+          "wrongShareAll": 0.076,
+          "wrongShareSteady": 0.087,
+          "asrRecheckConf": 0.983
+        }
+      }
+    },
+    {
+      "key": "talk-ja-en",
+      "pair": "ja->en",
+      "speakersType": "Female + Female",
+      "isDuo": true,
+      "sourceTitle": "Mirai History Interview with Nozomi Kito",
+      "sourceAuthor": "Hoshiyumi Channel",
+      "sourceUrl": "https://www.youtube.com/watch?v=0XuIyg2mi4E",
+      "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+      "fromSec": 30,
+      "toSec": 270,
+      "durationSec": 240,
+      "excerptFromSec": 85,
+      "excerptDurSec": 30,
+      "blind": {
+        "croon": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_A",
+              "overall_all": 3.75,
+              "overall_steady": 4.0,
+              "who_all": 4.375,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.25,
+              "natural_all": 4.0,
+              "flow_all": 4.5,
+              "voice_all": 3.6666666666666665,
+              "voice_steady": 3.9,
+              "trans_all": 4.708333333333333,
+              "wrong_all": 3,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_D",
+              "overall_all": 4.0,
+              "overall_steady": 4.285714285714286,
+              "who_all": 4.25,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.0,
+              "natural_all": 4.25,
+              "flow_all": 4.375,
+              "voice_all": 3.625,
+              "voice_steady": 3.9,
+              "trans_all": 4.708333333333333,
+              "wrong_all": 3,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_B",
+              "overall_all": 3.75,
+              "overall_steady": 4.0,
+              "who_all": 4.25,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.125,
+              "natural_all": 4.125,
+              "flow_all": 4.0,
+              "voice_all": 3.5833333333333335,
+              "voice_steady": 3.9,
+              "trans_all": 4.666666666666667,
+              "wrong_all": 3,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.83,
+            0.14
+          ],
+          "overallSteady": [
+            4.1,
+            0.16
+          ],
+          "whoAll": [
+            4.29,
+            0.07
+          ],
+          "whoSteady": [
+            4.57,
+            0.0
+          ],
+          "naturalAll": [
+            4.12,
+            0.12
+          ],
+          "flowAll": [
+            4.29,
+            0.26
+          ],
+          "voiceAll": [
+            3.62,
+            0.04
+          ],
+          "voiceSteady": [
+            3.9,
+            0.0
+          ],
+          "transAll": [
+            4.69,
+            0.02
+          ],
+          "wrongAll": [
+            3.0,
+            0.0
+          ],
+          "wrongSteady": [
+            1.0,
+            0.0
+          ],
+          "nUtts": 24,
+          "nUttsSteady": 20
+        },
+        "gemini4": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_D",
+              "overall_all": 2.375,
+              "overall_steady": 2.2857142857142856,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.25,
+              "natural_all": 3.25,
+              "flow_all": 3.875,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.416666666666667,
+              "wrong_all": 10,
+              "wrong_steady": 7,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_C",
+              "overall_all": 2.25,
+              "overall_steady": 2.2857142857142856,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.125,
+              "natural_all": 3.25,
+              "flow_all": 3.25,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.458333333333333,
+              "wrong_all": 10,
+              "wrong_steady": 7,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_C",
+              "overall_all": 2.25,
+              "overall_steady": 2.2857142857142856,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.25,
+              "natural_all": 3.25,
+              "flow_all": 3.75,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.5,
+              "wrong_all": 10,
+              "wrong_steady": 7,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.29,
+            0.07
+          ],
+          "overallSteady": [
+            2.29,
+            0.0
+          ],
+          "whoAll": [
+            1.0,
+            0.0
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            3.25,
+            0.0
+          ],
+          "flowAll": [
+            3.62,
+            0.33
+          ],
+          "voiceAll": [
+            2.0,
+            0.0
+          ],
+          "voiceSteady": [
+            2.0,
+            0.0
+          ],
+          "transAll": [
+            4.46,
+            0.04
+          ],
+          "wrongAll": [
+            10.0,
+            0.0
+          ],
+          "wrongSteady": [
+            7.0,
+            0.0
+          ],
+          "nUtts": 24,
+          "nUttsSteady": 20
+        },
+        "openai": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_B",
+              "overall_all": 1.625,
+              "overall_steady": 1.5714285714285714,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 1.75,
+              "natural_all": 2.625,
+              "flow_all": 3.375,
+              "voice_all": 1.9166666666666667,
+              "voice_steady": 1.9,
+              "trans_all": 3.9166666666666665,
+              "wrong_all": 12,
+              "wrong_steady": 9,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 23,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_B",
+              "overall_all": 1.75,
+              "overall_steady": 1.7142857142857142,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 1.625,
+              "natural_all": 2.75,
+              "flow_all": 3.125,
+              "voice_all": 1.875,
+              "voice_steady": 1.85,
+              "trans_all": 3.875,
+              "wrong_all": 11,
+              "wrong_steady": 8,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 23,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_D",
+              "overall_all": 1.625,
+              "overall_steady": 1.5714285714285714,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 1.75,
+              "natural_all": 2.625,
+              "flow_all": 3.25,
+              "voice_all": 1.875,
+              "voice_steady": 1.85,
+              "trans_all": 3.8333333333333335,
+              "wrong_all": 11,
+              "wrong_steady": 8,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 23,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            1.67,
+            0.07
+          ],
+          "overallSteady": [
+            1.62,
+            0.08
+          ],
+          "whoAll": [
+            1.0,
+            0.0
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            2.67,
+            0.07
+          ],
+          "flowAll": [
+            3.25,
+            0.12
+          ],
+          "voiceAll": [
+            1.89,
+            0.02
+          ],
+          "voiceSteady": [
+            1.87,
+            0.03
+          ],
+          "transAll": [
+            3.88,
+            0.04
+          ],
+          "wrongAll": [
+            11.33,
+            0.58
+          ],
+          "wrongSteady": [
+            8.33,
+            0.58
+          ],
+          "nUtts": 24,
+          "nUttsSteady": 20
+        },
+        "qwen": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_C",
+              "overall_all": 2.75,
+              "overall_steady": 2.7142857142857144,
+              "who_all": 3.5,
+              "who_steady": 3.4285714285714284,
+              "persona_all": 3.5,
+              "natural_all": 3.625,
+              "flow_all": 2.625,
+              "voice_all": 2.9166666666666665,
+              "voice_steady": 2.9,
+              "trans_all": 4.375,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_A",
+              "overall_all": 2.625,
+              "overall_steady": 2.5714285714285716,
+              "who_all": 3.625,
+              "who_steady": 3.5714285714285716,
+              "persona_all": 3.375,
+              "natural_all": 3.5,
+              "flow_all": 2.125,
+              "voice_all": 3.2916666666666665,
+              "voice_steady": 3.2,
+              "trans_all": 4.375,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_A",
+              "overall_all": 2.625,
+              "overall_steady": 2.5714285714285716,
+              "who_all": 3.5,
+              "who_steady": 3.4285714285714284,
+              "persona_all": 3.5,
+              "natural_all": 3.625,
+              "flow_all": 2.125,
+              "voice_all": 3.5416666666666665,
+              "voice_steady": 3.5,
+              "trans_all": 4.416666666666667,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 24,
+              "n_utts_steady": 20,
+              "found": 24,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.67,
+            0.07
+          ],
+          "overallSteady": [
+            2.62,
+            0.08
+          ],
+          "whoAll": [
+            3.54,
+            0.07
+          ],
+          "whoSteady": [
+            3.48,
+            0.08
+          ],
+          "naturalAll": [
+            3.58,
+            0.07
+          ],
+          "flowAll": [
+            2.29,
+            0.29
+          ],
+          "voiceAll": [
+            3.25,
+            0.31
+          ],
+          "voiceSteady": [
+            3.2,
+            0.3
+          ],
+          "transAll": [
+            4.39,
+            0.02
+          ],
+          "wrongAll": [
+            1.0,
+            0.0
+          ],
+          "wrongSteady": [
+            1.0,
+            0.0
+          ],
+          "nUtts": 24,
+          "nUttsSteady": 20
+        }
+      },
+      "objective": {
+        "croon": {
+          "ttfaSec": 2.0,
+          "headToVoiceP50Sec": 3.086,
+          "tailOverrunSec": 19.52,
+          "ownCosAll": 0.2251,
+          "ownCosSteady": 0.2374,
+          "betweenCosAll": 0.2719,
+          "betweenCosSteady": 0.2601,
+          "wrongShareAll": 0.05,
+          "wrongShareSteady": 0.036,
+          "asrRecheckConf": 0.981
+        },
+        "gemini4": {
+          "ttfaSec": 2.33,
+          "headToVoiceP50Sec": 1.671,
+          "tailOverrunSec": 3.42,
+          "ownCosAll": 0.0474,
+          "ownCosSteady": 0.0375,
+          "betweenCosAll": 0.9531,
+          "betweenCosSteady": 0.9417,
+          "wrongShareAll": 0.63,
+          "wrongShareSteady": 0.652,
+          "asrRecheckConf": 0.988
+        },
+        "openai": {
+          "ttfaSec": 2.3,
+          "headToVoiceP50Sec": 4.396,
+          "tailOverrunSec": 2.24,
+          "ownCosAll": 0.0533,
+          "ownCosSteady": 0.0396,
+          "betweenCosAll": 0.8868,
+          "betweenCosSteady": 0.8708,
+          "wrongShareAll": 0.593,
+          "wrongShareSteady": 0.652,
+          "asrRecheckConf": 0.98
+        },
+        "qwen": {
+          "ttfaSec": 3.91,
+          "headToVoiceP50Sec": 32.391,
+          "tailOverrunSec": 41.37,
+          "ownCosAll": 0.1926,
+          "ownCosSteady": 0.1978,
+          "betweenCosAll": 0.7155,
+          "betweenCosSteady": 0.6827,
+          "wrongShareAll": 0.167,
+          "wrongShareSteady": 0.088,
+          "asrRecheckConf": 0.99
+        }
+      }
+    },
+    {
+      "key": "podcast-ko-ja",
+      "pair": "ko->ja",
+      "speakersType": "Female + Male",
+      "isDuo": true,
+      "sourceTitle": "Natural Korean Conversation with Taewoong (Part 1)",
+      "sourceAuthor": "Didi's Korean Culture Podcast",
+      "sourceUrl": "https://www.youtube.com/watch?v=Ux-TMWnmntM",
+      "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+      "fromSec": 60,
+      "toSec": 300,
+      "durationSec": 240,
+      "excerptFromSec": 125,
+      "excerptDurSec": 30,
+      "blind": {
+        "croon": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_B",
+              "overall_all": 3.875,
+              "overall_steady": 3.857142857142857,
+              "who_all": 4.375,
+              "who_steady": 4.285714285714286,
+              "persona_all": 4.125,
+              "natural_all": 4.25,
+              "flow_all": 4.25,
+              "voice_all": 3.392857142857143,
+              "voice_steady": 3.857142857142857,
+              "trans_all": 4.892857142857143,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_C",
+              "overall_all": 4.125,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.625,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.375,
+              "natural_all": 4.25,
+              "flow_all": 4.375,
+              "voice_all": 3.392857142857143,
+              "voice_steady": 3.857142857142857,
+              "trans_all": 4.892857142857143,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_C",
+              "overall_all": 4.0,
+              "overall_steady": 4.0,
+              "who_all": 4.5,
+              "who_steady": 4.428571428571429,
+              "persona_all": 4.5,
+              "natural_all": 4.0,
+              "flow_all": 4.5,
+              "voice_all": 3.5357142857142856,
+              "voice_steady": 3.857142857142857,
+              "trans_all": 4.785714285714286,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            4.0,
+            0.12
+          ],
+          "overallSteady": [
+            4.0,
+            0.14
+          ],
+          "whoAll": [
+            4.5,
+            0.12
+          ],
+          "whoSteady": [
+            4.43,
+            0.14
+          ],
+          "naturalAll": [
+            4.17,
+            0.14
+          ],
+          "flowAll": [
+            4.38,
+            0.12
+          ],
+          "voiceAll": [
+            3.44,
+            0.08
+          ],
+          "voiceSteady": [
+            3.86,
+            0.0
+          ],
+          "transAll": [
+            4.86,
+            0.06
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 28,
+          "nUttsSteady": 21
+        },
+        "gemini4": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_D",
+              "overall_all": 2.0,
+              "overall_steady": 2.0,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.0,
+              "natural_all": 3.875,
+              "flow_all": 4.125,
+              "voice_all": 1.3214285714285714,
+              "voice_steady": 1.2857142857142858,
+              "trans_all": 4.642857142857143,
+              "wrong_all": 19,
+              "wrong_steady": 15,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_A",
+              "overall_all": 2.125,
+              "overall_steady": 2.142857142857143,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 1.875,
+              "natural_all": 3.375,
+              "flow_all": 3.125,
+              "voice_all": 1.3214285714285714,
+              "voice_steady": 1.2857142857142858,
+              "trans_all": 4.392857142857143,
+              "wrong_all": 19,
+              "wrong_steady": 15,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_B",
+              "overall_all": 2.125,
+              "overall_steady": 2.142857142857143,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.0,
+              "natural_all": 3.375,
+              "flow_all": 3.5,
+              "voice_all": 1.6428571428571428,
+              "voice_steady": 1.5714285714285714,
+              "trans_all": 4.535714285714286,
+              "wrong_all": 19,
+              "wrong_steady": 15,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.08,
+            0.07
+          ],
+          "overallSteady": [
+            2.1,
+            0.08
+          ],
+          "whoAll": [
+            1.0,
+            0.0
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            3.54,
+            0.29
+          ],
+          "flowAll": [
+            3.58,
+            0.51
+          ],
+          "voiceAll": [
+            1.43,
+            0.19
+          ],
+          "voiceSteady": [
+            1.38,
+            0.16
+          ],
+          "transAll": [
+            4.52,
+            0.13
+          ],
+          "wrongAll": [
+            19.0,
+            0.0
+          ],
+          "wrongSteady": [
+            15.0,
+            0.0
+          ],
+          "nUtts": 28,
+          "nUttsSteady": 21
+        },
+        "openai": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_A",
+              "overall_all": 3.25,
+              "overall_steady": 3.2857142857142856,
+              "who_all": 3.875,
+              "who_steady": 4.0,
+              "persona_all": 4.0,
+              "natural_all": 3.25,
+              "flow_all": 4.0,
+              "voice_all": 2.5714285714285716,
+              "voice_steady": 2.6666666666666665,
+              "trans_all": 4.142857142857143,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 27,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_D",
+              "overall_all": 3.375,
+              "overall_steady": 3.4285714285714284,
+              "who_all": 4.25,
+              "who_steady": 4.285714285714286,
+              "persona_all": 4.5,
+              "natural_all": 3.375,
+              "flow_all": 4.25,
+              "voice_all": 2.5714285714285716,
+              "voice_steady": 2.6666666666666665,
+              "trans_all": 4.25,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 27,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_D",
+              "overall_all": 3.125,
+              "overall_steady": 3.142857142857143,
+              "who_all": 4.0,
+              "who_steady": 4.0,
+              "persona_all": 3.75,
+              "natural_all": 3.0,
+              "flow_all": 3.75,
+              "voice_all": 2.5714285714285716,
+              "voice_steady": 2.6666666666666665,
+              "trans_all": 3.892857142857143,
+              "wrong_all": 1,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 27,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.25,
+            0.12
+          ],
+          "overallSteady": [
+            3.29,
+            0.14
+          ],
+          "whoAll": [
+            4.04,
+            0.19
+          ],
+          "whoSteady": [
+            4.1,
+            0.16
+          ],
+          "naturalAll": [
+            3.21,
+            0.19
+          ],
+          "flowAll": [
+            4.0,
+            0.25
+          ],
+          "voiceAll": [
+            2.57,
+            0.0
+          ],
+          "voiceSteady": [
+            2.67,
+            0.0
+          ],
+          "transAll": [
+            4.1,
+            0.18
+          ],
+          "wrongAll": [
+            1.0,
+            0.0
+          ],
+          "wrongSteady": [
+            1.0,
+            0.0
+          ],
+          "nUtts": 28,
+          "nUttsSteady": 21
+        },
+        "qwen": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_C",
+              "overall_all": 3.375,
+              "overall_steady": 3.4285714285714284,
+              "who_all": 4.25,
+              "who_steady": 4.428571428571429,
+              "persona_all": 4.125,
+              "natural_all": 4.25,
+              "flow_all": 3.125,
+              "voice_all": 2.857142857142857,
+              "voice_steady": 2.9047619047619047,
+              "trans_all": 4.821428571428571,
+              "wrong_all": 2,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_B",
+              "overall_all": 4.0,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.375,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.25,
+              "natural_all": 4.5,
+              "flow_all": 4.25,
+              "voice_all": 3.4285714285714284,
+              "voice_steady": 3.5238095238095237,
+              "trans_all": 4.892857142857143,
+              "wrong_all": 2,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_A",
+              "overall_all": 3.75,
+              "overall_steady": 3.857142857142857,
+              "who_all": 4.25,
+              "who_steady": 4.428571428571429,
+              "persona_all": 3.75,
+              "natural_all": 4.0,
+              "flow_all": 4.125,
+              "voice_all": 2.857142857142857,
+              "voice_steady": 2.9047619047619047,
+              "trans_all": 4.857142857142857,
+              "wrong_all": 2,
+              "wrong_steady": 1,
+              "n_utts": 28,
+              "n_utts_steady": 21,
+              "found": 28,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.71,
+            0.31
+          ],
+          "overallSteady": [
+            3.81,
+            0.36
+          ],
+          "whoAll": [
+            4.29,
+            0.07
+          ],
+          "whoSteady": [
+            4.48,
+            0.08
+          ],
+          "naturalAll": [
+            4.25,
+            0.25
+          ],
+          "flowAll": [
+            3.83,
+            0.62
+          ],
+          "voiceAll": [
+            3.05,
+            0.33
+          ],
+          "voiceSteady": [
+            3.11,
+            0.36
+          ],
+          "transAll": [
+            4.86,
+            0.04
+          ],
+          "wrongAll": [
+            2.0,
+            0.0
+          ],
+          "wrongSteady": [
+            1.0,
+            0.0
+          ],
+          "nUtts": 28,
+          "nUttsSteady": 21
+        }
+      },
+      "objective": {
+        "croon": {
+          "ttfaSec": 3.07,
+          "headToVoiceP50Sec": 3.522,
+          "tailOverrunSec": 3.85,
+          "ownCosAll": 0.5236,
+          "ownCosSteady": 0.5751,
+          "betweenCosAll": 0.2153,
+          "betweenCosSteady": 0.2011,
+          "wrongShareAll": 0.041,
+          "wrongShareSteady": 0.016,
+          "asrRecheckConf": 0.986
+        },
+        "gemini4": {
+          "ttfaSec": 2.59,
+          "headToVoiceP50Sec": 2.291,
+          "tailOverrunSec": 3.35,
+          "ownCosAll": 0.2448,
+          "ownCosSteady": 0.2259,
+          "betweenCosAll": 0.9313,
+          "betweenCosSteady": 0.9236,
+          "wrongShareAll": 0.643,
+          "wrongShareSteady": 0.667,
+          "asrRecheckConf": 0.981
+        },
+        "openai": {
+          "ttfaSec": 5.41,
+          "headToVoiceP50Sec": 5.16,
+          "tailOverrunSec": 5.71,
+          "ownCosAll": 0.1659,
+          "ownCosSteady": 0.1587,
+          "betweenCosAll": 0.7224,
+          "betweenCosSteady": 0.6852,
+          "wrongShareAll": 0.214,
+          "wrongShareSteady": 0.19,
+          "asrRecheckConf": 0.978
+        },
+        "qwen": {
+          "ttfaSec": 2.77,
+          "headToVoiceP50Sec": 5.403,
+          "tailOverrunSec": 15.28,
+          "ownCosAll": 0.5635,
+          "ownCosSteady": 0.5748,
+          "betweenCosAll": 0.5024,
+          "betweenCosSteady": 0.4912,
+          "wrongShareAll": 0.138,
+          "wrongShareSteady": 0.134,
+          "asrRecheckConf": 0.988
+        }
+      }
+    },
+    {
+      "key": "interview-es-en",
+      "pair": "es->en",
+      "speakersType": "Male + Male",
+      "isDuo": true,
+      "sourceTitle": "Emociones y relaciones entre personas (Interview with Dr. Juan Jose Moles)",
+      "sourceAuthor": "Fernando Pena",
+      "sourceUrl": "https://www.youtube.com/watch?v=iJ6oqlq95SU",
+      "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+      "fromSec": 660,
+      "toSec": 900,
+      "durationSec": 240,
+      "excerptFromSec": 74,
+      "excerptDurSec": 30,
+      "blind": {
+        "croon": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_B",
+              "overall_all": 4.0,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.125,
+              "who_steady": 4.285714285714286,
+              "persona_all": 4.375,
+              "natural_all": 4.0,
+              "flow_all": 4.75,
+              "voice_all": 3.625,
+              "voice_steady": 4.5,
+              "trans_all": 4.875,
+              "wrong_all": 2,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_C",
+              "overall_all": 3.875,
+              "overall_steady": 4.0,
+              "who_all": 4.375,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.25,
+              "natural_all": 3.875,
+              "flow_all": 4.75,
+              "voice_all": 3.25,
+              "voice_steady": 4.0,
+              "trans_all": 4.625,
+              "wrong_all": 2,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_D",
+              "overall_all": 3.875,
+              "overall_steady": 4.0,
+              "who_all": 4.375,
+              "who_steady": 4.571428571428571,
+              "persona_all": 4.375,
+              "natural_all": 4.125,
+              "flow_all": 4.75,
+              "voice_all": 3.25,
+              "voice_steady": 4.0,
+              "trans_all": 4.75,
+              "wrong_all": 2,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.92,
+            0.07
+          ],
+          "overallSteady": [
+            4.05,
+            0.08
+          ],
+          "whoAll": [
+            4.29,
+            0.14
+          ],
+          "whoSteady": [
+            4.48,
+            0.16
+          ],
+          "naturalAll": [
+            4.0,
+            0.12
+          ],
+          "flowAll": [
+            4.75,
+            0.0
+          ],
+          "voiceAll": [
+            3.38,
+            0.22
+          ],
+          "voiceSteady": [
+            4.17,
+            0.29
+          ],
+          "transAll": [
+            4.75,
+            0.12
+          ],
+          "wrongAll": [
+            2.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 8,
+          "nUttsSteady": 4
+        },
+        "gemini4": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_D",
+              "overall_all": 2.5,
+              "overall_steady": 2.5714285714285716,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.5,
+              "natural_all": 3.5,
+              "flow_all": 3.5,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.625,
+              "wrong_all": 5,
+              "wrong_steady": 2,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_D",
+              "overall_all": 2.375,
+              "overall_steady": 2.4285714285714284,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.625,
+              "natural_all": 3.75,
+              "flow_all": 3.75,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.5,
+              "wrong_all": 5,
+              "wrong_steady": 2,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_A",
+              "overall_all": 2.5,
+              "overall_steady": 2.5714285714285716,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.625,
+              "natural_all": 3.625,
+              "flow_all": 3.875,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.375,
+              "wrong_all": 5,
+              "wrong_steady": 2,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.46,
+            0.07
+          ],
+          "overallSteady": [
+            2.52,
+            0.08
+          ],
+          "whoAll": [
+            1.0,
+            0.0
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            3.62,
+            0.12
+          ],
+          "flowAll": [
+            3.71,
+            0.19
+          ],
+          "voiceAll": [
+            2.0,
+            0.0
+          ],
+          "voiceSteady": [
+            2.0,
+            0.0
+          ],
+          "transAll": [
+            4.5,
+            0.12
+          ],
+          "wrongAll": [
+            5.0,
+            0.0
+          ],
+          "wrongSteady": [
+            2.0,
+            0.0
+          ],
+          "nUtts": 8,
+          "nUttsSteady": 4
+        },
+        "openai": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_A",
+              "overall_all": 2.625,
+              "overall_steady": 2.5714285714285716,
+              "who_all": 1.125,
+              "who_steady": 1.0,
+              "persona_all": 2.5,
+              "natural_all": 4.25,
+              "flow_all": 3.5,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.875,
+              "wrong_all": 5,
+              "wrong_steady": 2,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_B",
+              "overall_all": 2.875,
+              "overall_steady": 2.857142857142857,
+              "who_all": 1.0,
+              "who_steady": 1.0,
+              "persona_all": 2.625,
+              "natural_all": 4.125,
+              "flow_all": 3.625,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.875,
+              "wrong_all": 5,
+              "wrong_steady": 2,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_C",
+              "overall_all": 3.0,
+              "overall_steady": 3.0,
+              "who_all": 1.125,
+              "who_steady": 1.0,
+              "persona_all": 2.375,
+              "natural_all": 4.0,
+              "flow_all": 3.625,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.875,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            2.83,
+            0.19
+          ],
+          "overallSteady": [
+            2.81,
+            0.22
+          ],
+          "whoAll": [
+            1.08,
+            0.07
+          ],
+          "whoSteady": [
+            1.0,
+            0.0
+          ],
+          "naturalAll": [
+            4.12,
+            0.12
+          ],
+          "flowAll": [
+            3.58,
+            0.07
+          ],
+          "voiceAll": [
+            2.0,
+            0.0
+          ],
+          "voiceSteady": [
+            2.0,
+            0.0
+          ],
+          "transAll": [
+            4.88,
+            0.0
+          ],
+          "wrongAll": [
+            3.33,
+            2.89
+          ],
+          "wrongSteady": [
+            1.33,
+            1.15
+          ],
+          "nUtts": 8,
+          "nUttsSteady": 4
+        },
+        "qwen": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_C",
+              "overall_all": 4.0,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.75,
+              "who_steady": 4.857142857142857,
+              "persona_all": 4.5,
+              "natural_all": 4.0,
+              "flow_all": 4.125,
+              "voice_all": 3.375,
+              "voice_steady": 3.75,
+              "trans_all": 4.5,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_A",
+              "overall_all": 4.0,
+              "overall_steady": 4.142857142857143,
+              "who_all": 4.875,
+              "who_steady": 5.0,
+              "persona_all": 4.75,
+              "natural_all": 3.875,
+              "flow_all": 3.875,
+              "voice_all": 3.625,
+              "voice_steady": 4.0,
+              "trans_all": 4.625,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_B",
+              "overall_all": 3.875,
+              "overall_steady": 4.0,
+              "who_all": 4.875,
+              "who_steady": 5.0,
+              "persona_all": 4.75,
+              "natural_all": 3.875,
+              "flow_all": 4.0,
+              "voice_all": 3.5,
+              "voice_steady": 4.0,
+              "trans_all": 4.375,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 8,
+              "n_utts_steady": 4,
+              "found": 8,
+              "n_wins": 8
+            }
+          ],
+          "overallAll": [
+            3.96,
+            0.07
+          ],
+          "overallSteady": [
+            4.1,
+            0.08
+          ],
+          "whoAll": [
+            4.83,
+            0.07
+          ],
+          "whoSteady": [
+            4.95,
+            0.08
+          ],
+          "naturalAll": [
+            3.92,
+            0.07
+          ],
+          "flowAll": [
+            4.0,
+            0.12
+          ],
+          "voiceAll": [
+            3.5,
+            0.12
+          ],
+          "voiceSteady": [
+            3.92,
+            0.14
+          ],
+          "transAll": [
+            4.5,
+            0.12
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 8,
+          "nUttsSteady": 4
+        }
+      },
+      "objective": {
+        "croon": {
+          "ttfaSec": 4.41,
+          "headToVoiceP50Sec": 6.765,
+          "tailOverrunSec": 5.44,
+          "ownCosAll": 0.4503,
+          "ownCosSteady": 0.4909,
+          "betweenCosAll": 0.061,
+          "betweenCosSteady": 0.0141,
+          "wrongShareAll": 0.0,
+          "wrongShareSteady": 0.0,
+          "asrRecheckConf": 0.983
+        },
+        "gemini4": {
+          "ttfaSec": 1.18,
+          "headToVoiceP50Sec": 1.04,
+          "tailOverrunSec": 4.37,
+          "ownCosAll": 0.1265,
+          "ownCosSteady": 0.1681,
+          "betweenCosAll": 0.7188,
+          "betweenCosSteady": 0.827,
+          "wrongShareAll": 0.625,
+          "wrongShareSteady": 0.5,
+          "asrRecheckConf": 0.99
+        },
+        "openai": {
+          "ttfaSec": 1.62,
+          "headToVoiceP50Sec": 3.527,
+          "tailOverrunSec": 5.83,
+          "ownCosAll": -0.0048,
+          "ownCosSteady": 0.0009,
+          "betweenCosAll": 0.2997,
+          "betweenCosSteady": 0.3283,
+          "wrongShareAll": 0.75,
+          "wrongShareSteady": 0.75,
+          "asrRecheckConf": 0.982
+        },
+        "qwen": {
+          "ttfaSec": 3.91,
+          "headToVoiceP50Sec": 218.594,
+          "tailOverrunSec": 18.5,
+          "ownCosAll": 0.3211,
+          "ownCosSteady": null,
+          "betweenCosAll": 0.3242,
+          "betweenCosSteady": null,
+          "wrongShareAll": 0.062,
+          "wrongShareSteady": null,
+          "asrRecheckConf": 0.988
+        }
+      }
+    },
+    {
+      "key": "solo-en-ja",
+      "pair": "en->ja",
+      "speakersType": "Single speaker (Female, control baseline)",
+      "isDuo": false,
+      "sourceTitle": "NASA Interview Opportunity: Celebrate our Dynamic Planet (Lesley Ott, 2023 Earth Day)",
+      "sourceAuthor": "NASA Scientific Visualization Studio (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Celebrate_our_Dynamic_Planet_with_a_NASA_Expert_this_Earth_Day_(SVS14327_-_Lesley_Ott_2023EarthDay_Interview).webm",
+      "license": "Public Domain (U.S. Government Work / NASA)",
+      "fromSec": 24,
+      "toSec": 114,
+      "durationSec": 90,
+      "excerptFromSec": 40,
+      "excerptDurSec": 26,
+      "blind": {
+        "croon": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_B",
+              "overall_all": 3.3333333333333335,
+              "overall_steady": 3.5,
+              "who_all": 4.333333333333333,
+              "who_steady": 5.0,
+              "persona_all": 3.6666666666666665,
+              "natural_all": 3.0,
+              "flow_all": 3.6666666666666665,
+              "voice_all": 3.6153846153846154,
+              "voice_steady": 4.0,
+              "trans_all": 4.461538461538462,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_C",
+              "overall_all": 3.0,
+              "overall_steady": 3.5,
+              "who_all": 4.0,
+              "who_steady": 5.0,
+              "persona_all": 3.3333333333333335,
+              "natural_all": 3.3333333333333335,
+              "flow_all": 4.0,
+              "voice_all": 3.3846153846153846,
+              "voice_steady": 4.0,
+              "trans_all": 4.769230769230769,
+              "wrong_all": 3,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_B",
+              "overall_all": 3.6666666666666665,
+              "overall_steady": 4.0,
+              "who_all": 4.0,
+              "who_steady": 5.0,
+              "persona_all": 3.6666666666666665,
+              "natural_all": 3.0,
+              "flow_all": 3.6666666666666665,
+              "voice_all": 3.6153846153846154,
+              "voice_steady": 4.0,
+              "trans_all": 4.923076923076923,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            }
+          ],
+          "overallAll": [
+            3.33,
+            0.33
+          ],
+          "overallSteady": [
+            3.67,
+            0.29
+          ],
+          "whoAll": [
+            4.11,
+            0.19
+          ],
+          "whoSteady": [
+            5.0,
+            0.0
+          ],
+          "naturalAll": [
+            3.11,
+            0.19
+          ],
+          "flowAll": [
+            3.78,
+            0.19
+          ],
+          "voiceAll": [
+            3.54,
+            0.13
+          ],
+          "voiceSteady": [
+            4.0,
+            0.0
+          ],
+          "transAll": [
+            4.72,
+            0.24
+          ],
+          "wrongAll": [
+            1.0,
+            1.73
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 13,
+          "nUttsSteady": 7
+        },
+        "gemini4": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_D",
+              "overall_all": 3.3333333333333335,
+              "overall_steady": 3.0,
+              "who_all": 4.666666666666667,
+              "who_steady": 4.5,
+              "persona_all": 4.333333333333333,
+              "natural_all": 4.0,
+              "flow_all": 3.3333333333333335,
+              "voice_all": 3.0,
+              "voice_steady": 3.0,
+              "trans_all": 4.538461538461538,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_A",
+              "overall_all": 3.6666666666666665,
+              "overall_steady": 3.5,
+              "who_all": 4.333333333333333,
+              "who_steady": 4.0,
+              "persona_all": 3.6666666666666665,
+              "natural_all": 4.0,
+              "flow_all": 3.6666666666666665,
+              "voice_all": 3.0,
+              "voice_steady": 3.0,
+              "trans_all": 4.615384615384615,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_A",
+              "overall_all": 3.6666666666666665,
+              "overall_steady": 3.5,
+              "who_all": 5.0,
+              "who_steady": 5.0,
+              "persona_all": 4.666666666666667,
+              "natural_all": 4.0,
+              "flow_all": 3.6666666666666665,
+              "voice_all": 3.0,
+              "voice_steady": 3.0,
+              "trans_all": 4.538461538461538,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            }
+          ],
+          "overallAll": [
+            3.56,
+            0.19
+          ],
+          "overallSteady": [
+            3.33,
+            0.29
+          ],
+          "whoAll": [
+            4.67,
+            0.33
+          ],
+          "whoSteady": [
+            4.5,
+            0.5
+          ],
+          "naturalAll": [
+            4.0,
+            0.0
+          ],
+          "flowAll": [
+            3.56,
+            0.19
+          ],
+          "voiceAll": [
+            3.0,
+            0.0
+          ],
+          "voiceSteady": [
+            3.0,
+            0.0
+          ],
+          "transAll": [
+            4.56,
+            0.04
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 13,
+          "nUttsSteady": 7
+        },
+        "openai": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_A",
+              "overall_all": 1.6666666666666667,
+              "overall_steady": 1.5,
+              "who_all": 2.0,
+              "who_steady": 2.0,
+              "persona_all": 1.6666666666666667,
+              "natural_all": 2.6666666666666665,
+              "flow_all": 2.6666666666666665,
+              "voice_all": 1.1538461538461537,
+              "voice_steady": 1.2857142857142858,
+              "trans_all": 4.076923076923077,
+              "wrong_all": 11,
+              "wrong_steady": 5,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_D",
+              "overall_all": 2.3333333333333335,
+              "overall_steady": 2.5,
+              "who_all": 3.3333333333333335,
+              "who_steady": 3.5,
+              "persona_all": 1.6666666666666667,
+              "natural_all": 2.6666666666666665,
+              "flow_all": 3.3333333333333335,
+              "voice_all": 1.0,
+              "voice_steady": 1.0,
+              "trans_all": 4.230769230769231,
+              "wrong_all": 13,
+              "wrong_steady": 7,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_D",
+              "overall_all": 2.6666666666666665,
+              "overall_steady": 2.5,
+              "who_all": 3.6666666666666665,
+              "who_steady": 3.5,
+              "persona_all": 2.0,
+              "natural_all": 3.0,
+              "flow_all": 3.0,
+              "voice_all": 1.0,
+              "voice_steady": 1.0,
+              "trans_all": 4.230769230769231,
+              "wrong_all": 13,
+              "wrong_steady": 7,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            }
+          ],
+          "overallAll": [
+            2.22,
+            0.51
+          ],
+          "overallSteady": [
+            2.17,
+            0.58
+          ],
+          "whoAll": [
+            3.0,
+            0.88
+          ],
+          "whoSteady": [
+            3.0,
+            0.87
+          ],
+          "naturalAll": [
+            2.78,
+            0.19
+          ],
+          "flowAll": [
+            3.0,
+            0.33
+          ],
+          "voiceAll": [
+            1.05,
+            0.09
+          ],
+          "voiceSteady": [
+            1.1,
+            0.16
+          ],
+          "transAll": [
+            4.18,
+            0.09
+          ],
+          "wrongAll": [
+            12.33,
+            1.15
+          ],
+          "wrongSteady": [
+            6.33,
+            1.15
+          ],
+          "nUtts": 13,
+          "nUttsSteady": 7
+        },
+        "qwen": {
+          "nPasses": 3,
+          "passes": [
+            {
+              "pass": "pass1",
+              "cid": "p1_cand_C",
+              "overall_all": 3.0,
+              "overall_steady": 3.0,
+              "who_all": 5.0,
+              "who_steady": 5.0,
+              "persona_all": 4.0,
+              "natural_all": 4.0,
+              "flow_all": 2.6666666666666665,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.6923076923076925,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass2",
+              "cid": "p2_cand_B",
+              "overall_all": 3.0,
+              "overall_steady": 3.0,
+              "who_all": 5.0,
+              "who_steady": 5.0,
+              "persona_all": 4.0,
+              "natural_all": 4.0,
+              "flow_all": 2.3333333333333335,
+              "voice_all": 2.0,
+              "voice_steady": 2.0,
+              "trans_all": 4.846153846153846,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            },
+            {
+              "pass": "pass3",
+              "cid": "p3_cand_C",
+              "overall_all": 2.6666666666666665,
+              "overall_steady": 2.5,
+              "who_all": 4.666666666666667,
+              "who_steady": 4.5,
+              "persona_all": 4.0,
+              "natural_all": 3.3333333333333335,
+              "flow_all": 2.3333333333333335,
+              "voice_all": 2.5384615384615383,
+              "voice_steady": 3.0,
+              "trans_all": 4.615384615384615,
+              "wrong_all": 0,
+              "wrong_steady": 0,
+              "n_utts": 13,
+              "n_utts_steady": 7,
+              "found": 13,
+              "n_wins": 3
+            }
+          ],
+          "overallAll": [
+            2.89,
+            0.19
+          ],
+          "overallSteady": [
+            2.83,
+            0.29
+          ],
+          "whoAll": [
+            4.89,
+            0.19
+          ],
+          "whoSteady": [
+            4.83,
+            0.29
+          ],
+          "naturalAll": [
+            3.78,
+            0.38
+          ],
+          "flowAll": [
+            2.44,
+            0.19
+          ],
+          "voiceAll": [
+            2.18,
+            0.31
+          ],
+          "voiceSteady": [
+            2.33,
+            0.58
+          ],
+          "transAll": [
+            4.72,
+            0.12
+          ],
+          "wrongAll": [
+            0.0,
+            0.0
+          ],
+          "wrongSteady": [
+            0.0,
+            0.0
+          ],
+          "nUtts": 13,
+          "nUttsSteady": 7
+        }
+      },
+      "objective": {
+        "croon": {
+          "ttfaSec": 2.44,
+          "headToVoiceP50Sec": 7.454,
+          "tailOverrunSec": 5.31,
+          "ownCosAll": 0.2207,
+          "ownCosSteady": 0.2581,
+          "betweenCosAll": null,
+          "betweenCosSteady": null,
+          "wrongShareAll": 0.0,
+          "wrongShareSteady": 0.0,
+          "asrRecheckConf": 0.974
+        },
+        "gemini4": {
+          "ttfaSec": 1.98,
+          "headToVoiceP50Sec": 1.645,
+          "tailOverrunSec": 4.42,
+          "ownCosAll": 0.1494,
+          "ownCosSteady": 0.1682,
+          "betweenCosAll": null,
+          "betweenCosSteady": null,
+          "wrongShareAll": 0.0,
+          "wrongShareSteady": 0.0,
+          "asrRecheckConf": 0.985
+        },
+        "openai": {
+          "ttfaSec": 1.13,
+          "headToVoiceP50Sec": 8.352,
+          "tailOverrunSec": 5.93,
+          "ownCosAll": 0.1205,
+          "ownCosSteady": 0.1168,
+          "betweenCosAll": null,
+          "betweenCosSteady": null,
+          "wrongShareAll": 0.0,
+          "wrongShareSteady": 0.0,
+          "asrRecheckConf": 0.976
+        },
+        "qwen": {
+          "ttfaSec": 3.03,
+          "headToVoiceP50Sec": 73.373,
+          "tailOverrunSec": 7.0,
+          "ownCosAll": 0.2725,
+          "ownCosSteady": null,
+          "betweenCosAll": null,
+          "betweenCosSteady": null,
+          "wrongShareAll": 0.0,
+          "wrongShareSteady": null,
+          "asrRecheckConf": 0.993
+        }
+      }
+    }
+  ]
+}

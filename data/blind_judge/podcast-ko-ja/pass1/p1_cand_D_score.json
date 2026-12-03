@@ -1,0 +1,350 @@
+{
+  "candidate": "p1_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up] Single female voice used for both Didi (female) and Taewoong (male); at ~6s and ~22s Taewoong's answers and Didi's backchannels blend together with no speaker separation, though Japanese phrasing and ~2-3s timing are clean."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state from 31.99s] Complete single-voice collapse persists past warm-up: Taewoong stays in the exact same female voice, making Didi's question at ~48.5s indistinguishable from Taewoong's speech; choppy short pauses at ~53-57s ('20代半ば/くらい/に')."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 5,
+      "flow": 5,
+      "overall": 2,
+      "note": "[steady-state] Fluent, idiomatic Japanese and smooth pacing through Taewoong's monologue, but the deep-voiced male speaker is still dubbed in the same female voice and Didi's backchannel ('うん、うん、うん') at ~88s merges seamlessly into the same voice."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Same female voice for both speakers; major factual mistranslation of '폴란드' (Poland) as 'オランダ' (Netherlands) twice at ~95-102s, and guest's name '태웅' (Taewoong) misrendered as 'てんさん' at ~118-120s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Rapid Q&A at ~120-135s sounds like one woman asking and immediately answering herself due to single female voice; guest name still 'てんさん' at ~124.5s and slightly literal '息を長く持って' at ~149s."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Accurate Japanese and responsive ~1.5-2s timing, but frequent speaker turns at ~164.5s, ~168s, and ~172.5s all use the identical female voice with no speaker cue."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Accurate translation of the Bangladesh/pork discussion, but single female voice causes Taewoong's clause ending at ~183s to run straight into Didi's question ('大変な時もあるので、どんなところが良くなかったですか？') with no pause or voice change."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Clean audio and low lag to the end, but single female voice persists; '11ヶ月' is slurred/mispronounced like 'しゅういっかげつ' at ~220s, and Taewoong's statement at ~225-228s is mistakenly phrased as a question ('半ズボンを外で履けないんですか？')."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "初めまして。今日はお仕事でしたか？"
+    },
+    {
+      "origSec": 3.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "いいえ、最近仕事がなくて。"
+    },
+    {
+      "origSec": 7.3,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "今韓国語の先生をされているということで合っていますか？"
+    },
+    {
+      "origSec": 9.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "今は特に授業はしていません。最後の授業が契約、つまり仕事の契約が去年の7月に終わったので"
+    },
+    {
+      "origSec": 20.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はい、外国にいて戻ってきて、今は特に正規の授業はしていません。"
+    },
+    {
+      "origSec": 25.9,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "韓国語の先生はいつから始められたのですか？"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "資格を取ったのは3年前だったかな？…なんとなくやることになってYouTubeまでやっています。"
+    },
+    {
+      "origSec": 45.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "なんとなくというのはどういうことですか？"
+    },
+    {
+      "origSec": 49.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "昔、20代半ばくらいに差し掛かる頃、これから何をして生きていこうかとすごく悩んでいたんです…"
+    },
+    {
+      "origSec": 89.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "ちょうど叔母が、私の母の妹である叔母が、オランダで韓国語の先生をしていました…"
+    },
+    {
+      "origSec": 111.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "勉強を一生懸命して、資格を取って、授業をして、今まで来ました。"
+    },
+    {
+      "origSec": 116.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "その、てん、てんさんと呼んでもいいですか？"
+    },
+    {
+      "origSec": 120.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はいはい、どう呼んでいただいても大丈夫です。"
+    },
+    {
+      "origSec": 123.8,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "てんさんは外国で働きたいのですか？それとも世界を飛び回りながら、行きたい国がありますか？"
+    },
+    {
+      "origSec": 132.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "行きたい国はありませんが、韓国語の先生を"
+    },
+    {
+      "origSec": 137.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "しようと思った時は、まあ2年は2年、1年くらいはどこかの国にいて…バングラデシュで"
+    },
+    {
+      "origSec": 163.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はい、ちょっと考えが変わったりもしました。"
+    },
+    {
+      "origSec": 166.7,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "異国での生活は大変でしたか？それとも仕事が大変でしたか？"
+    },
+    {
+      "origSec": 171.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "異国での生活がちょっと大変でした。他の文化やそういうものが面白い部分もたくさんありますが…"
+    },
+    {
+      "origSec": 182.4,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "どんなところが良くなかったですか？良いことや悪いこと。"
+    },
+    {
+      "origSec": 186.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "バングラデシュがイスラム教徒の方々が圧倒的に多い国なので、イスラムの律法上豚肉を食べられないんです。"
+    },
+    {
+      "origSec": 197.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "それで私が豚肉を普段から大好きだったわけではなかったのですが…食べられないものがあるのでちょっと大変でした。"
+    },
+    {
+      "origSec": 209.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ああ、食べるものが。"
+    },
+    {
+      "origSec": 211.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はい、食べるものがちょっとだいぶ違って、そして"
+    },
+    {
+      "origSec": 217.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "ああ、その国は12ヶ月のうち、週1ヶ月くらいが夏なんですが"
+    },
+    {
+      "origSec": 223.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "でも、夏に半ズボンを外で履けないんですか。"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はい、私は知らなかったのですが、そうだったんです。足をそんな風に出してはいけないということで"
+    },
+    {
+      "origSec": 235.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "外国人もちょっと履けないようにされているので、その暑さをちょっと。"
+    }
+  ],
+  "strengths": [
+    "Complete utterance coverage (28/28 turns translated and audible) with stable low ~1.5-3s latency and no growing lag or cutoffs.",
+    "Clean, artifact-free Japanese speech synthesis with generally natural, idiomatic phrasing on long conversational monologues (e.g., 60-90s and 180-210s)."
+  ],
+  "failures": [
+    "Total single-voice collapse across the entire 240s clip: both female host Didi and deep-voiced male guest Taewoong are voiced by the exact same female voice (20/20 Taewoong turns have wrong gender / wrong speaker voice).",
+    "Turn boundaries and backchannels merge seamlessly into one voice (e.g., ~22s, ~48.5s, ~120-135s, ~183s), making it impossible for a Japanese-only listener to tell who is speaking.",
+    "Factual mistranslation of '폴란드' (Poland) as 'オランダ' (Netherlands) twice at ~95-102s.",
+    "Guest name '태웅' (Taewoong) misrendered as 'てんさん' at ~118-125s.",
+    "At ~220s '11ヶ月' is slurred/misrendered like 'しゅういっかげつ', and at ~225-228s Taewoong's statement about not being able to wear shorts is mistakenly turned into a question ('履けないんですか？')."
+  ]
+}

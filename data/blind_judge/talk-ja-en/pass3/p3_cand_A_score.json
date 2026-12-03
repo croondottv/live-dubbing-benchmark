@@ -1,0 +1,315 @@
+{
+  "candidate": "p3_cand_A",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 4,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Warm-up: Nozomi steady-state from 25.45s, Hoshiyumi warm-up] Distinct brighter Nozomi vs deeper Hoshiyumi voices by 26s, clean audio with ~4s lag, but awkward incomplete start ('My name is') at 4s, wrong subject ('she became a photographer') at 13s, and mistranslated 'four years with this one' at 27s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 4,
+      "persona": 3,
+      "natural": 2,
+      "flow": 2,
+      "overall": 2,
+      "note": "[Warm-up: Hoshiyumi steady-state from 48.37s; Nozomi steady-state] Severe 10-second verbatim duplication of Hoshiyumi's turn (~39-49s) plus third-person slip ('She's such a hot shot'), abruptly pushing live lag from ~4s to ~15s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 3,
+      "persona": 3,
+      "natural": 4,
+      "flow": 2,
+      "overall": 3,
+      "note": "[Steady-state] Natural translation of Nozomi's lack-of-confidence story, but ~15-17s behind original; Hoshiyumi's 58.5s interjection is misattributed to Nozomi's voice and mistranslated as 'That's true' at ~72s, coinciding with a noticeable timbre shift in Nozomi's voice."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 3,
+      "persona": 3,
+      "natural": 4,
+      "flow": 2,
+      "overall": 3,
+      "note": "[Steady-state] Lag widens to ~20s; Hoshiyumi's 'I see' (~113s) is clearly distinct, but Nozomi's voice shifts noticeably into a British-like accent with awkward 'living 24/7s' at ~101-112s before returning to an American accent at ~114s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 4,
+      "persona": 4,
+      "natural": 5,
+      "flow": 2,
+      "overall": 3,
+      "note": "[Steady-state] Clear speaker contrast (deeper Hoshiyumi at ~121s and ~143s vs brighter Nozomi at ~128s and ~144s) and highly idiomatic translation, but lag grows to ~22s behind the source track."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 2,
+      "persona": 3,
+      "natural": 3,
+      "flow": 2,
+      "overall": 2,
+      "note": "[Steady-state] Multiple speaker swaps during rapid banter (~159-169s): Hoshiyumi's voice answers her own question ('Yes. That's right.' at ~159s), Hoshiyumi's 136.7s and 139.4s lines are spoken in Nozomi's voice, Nozomi's 140.7s turn is dropped, and lag reaches ~26s."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 2,
+      "overall": 3,
+      "note": "[Steady-state] Fluent, well-acted Nozomi monologue with minor meaning slip ('from the students themselves to adult women' at ~191s) and slight turn-boundary bleed ('That's when I realized' in Hoshiyumi's voice at ~200s), while lag reaches ~29s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 1,
+      "overall": 2,
+      "note": "[Steady-state] Clean voices and natural phrasing, but cumulative lag reaches ~33-38s so the final ~32s of the 240s source conversation (208s-238.8s) miss the clip completely and spill ~38s past the end of the original audio."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "My name is, I'm a photographer. When she was in kindergarten, she became a photographer"
+    },
+    {
+      "origSec": 22.9,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "Yes, thank you. So, it's already been four years with this one, right?"
+    },
+    {
+      "origSec": 27.0,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "I mean, it feels like it's already been four years. She's such a hot shot"
+    },
+    {
+      "origSec": 40.3,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Oh, I see. Was there a specific reason that got you started?"
+    },
+    {
+      "origSec": 42.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "The reason is, well, I've always lacked confidence in myself. I wanted to be liked"
+    },
+    {
+      "origSec": 59.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Anything is fine. Yumi, what do you want to do? That's the kind of person"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "I've lived my life without any hobbies, and then my daughter was born."
+    },
+    {
+      "origSec": 85.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "I had been living 24/7s for my daughter and my hobby up until then."
+    },
+    {
+      "origSec": 93.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So, I wanted a hobby, and I've always liked cameras, so I thought I'd try"
+    },
+    {
+      "origSec": 100.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So, it wasn't really for work or anything. It was like you were looking for"
+    },
+    {
+      "origSec": 106.6,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Yes. As my daughter grows up, I want to be able to let go of"
+    },
+    {
+      "origSec": 121.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So, I first went to a DSLR photography class for moms who want to take"
+    },
+    {
+      "origSec": 127.5,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Oh, really? So at first was taking pictures of your child the main focus?"
+    },
+    {
+      "origSec": 136.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "I want to take even cuter pictures of them."
+    },
+    {
+      "origSec": 143.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "That's interesting. But now, you focus on taking photos of entrepreneurs. Where do you make"
+    },
+    {
+      "origSec": 149.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Well, when I first went to that class for moms, I realized that photography was"
+    },
+    {
+      "origSec": 175.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And when I saw the photos taken of myself, I, who used to lack confidence"
+    },
+    {
+      "origSec": 187.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "On the other hand, if my hair was a bit messy, I'd think I should"
+    },
+    {
+      "origSec": 198.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Why not turn that into a job? That's how it started."
+    },
+    {
+      "origSec": 202.6,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "I see. So the subject changed to adults, and you started practicing by taking photos"
+    },
+    {
+      "origSec": 213.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "But then, from there, it shifted again to focus on entrepreneurs. That's how it changed."
+    },
+    {
+      "origSec": 218.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Yes, that's correct. At that time, I really felt the power of photography, and I"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "But I was a stay-at-home mom, so how could I suddenly just say I'm a"
+    },
+    {
+      "origSec": 236.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "Yeah, I didn't have any connections."
+    }
+  ],
+  "strengths": [
+    "Clear two-speaker voice separation on most turns: Hoshiyumi has a consistently deeper, warmer female voice and Nozomi has a brighter, gentler female voice.",
+    "Clean, natural, distortion-free TTS audio quality throughout the entire clip.",
+    "High translation fluency and accuracy across the middle and later long monologues (42.8s-127.1s and 149.9s-235.8s)."
+  ],
+  "failures": [
+    "Severe, continuously growing latency: starts ~4s behind, jumps to ~15s after a 10-second verbatim repetition at 39-49s, and drifts to ~35-38s behind by the end, pushing the final ~32s of conversation past the 240s clip boundary.",
+    "10-second verbatim duplicate replay of Hoshiyumi's 27.0s turn ('I mean, it feels like it's already been four years... doing this for 10 years') back-to-back around 29-49s.",
+    "Speaker attribution swaps during quick exchanges: Hoshiyumi's 58.5s interjection is spoken in Nozomi's voice (~72s), Nozomi's 132.8s confirmation is spoken in Hoshiyumi's voice (~159s), Hoshiyumi's 136.7s and 139.4s lines are merged into Nozomi's voice (~164-169s), and Nozomi's 140.7s turn is dropped.",
+    "Noticeable voice/accent drift for Nozomi in the first half, especially shifting to a British-accented voice at ~101-112s (85.5s turn) and shifting timbre around ~72s.",
+    "Notable pronoun/meaning mistranslations in early and closing turns: 'she became a photographer' (0.5s), 'four years with this one' (22.9s), 'She's such a hot shot' (27.0s), and 'I didn't have any connections' (236.4s)."
+  ]
+}

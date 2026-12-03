@@ -1,0 +1,164 @@
+{
+  "candidate": "p1_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "Warm-up (0-26.53s) / steady-state (26.53-30s). Clean, intelligible female TTS voice, but ~4.5s initial latency (dub starts ~6s) grows steadily to >12s behind by 28s, with slightly literal phrasing ('振り返り', '相互接続された')."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 2,
+      "overall": 3,
+      "note": "Steady-state. Severe ~15s lag causes Segment 1's ending ('思い返すのです') to collide directly with the new extreme-weather topic starting at 41.9s; wordy redundant translation ('予測してきた'/'予測されていた') and repetitive '〜のです' endings rebuild lag past 10s by 60s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "Steady-state. Segment 2 dub trails ~13-14s past the speaker's 63.1s pause (finishing ~76s with three consecutive '〜のです' endings); wildfire dub starts ~4-5s late (~85s) and trails past the 90s end, though phrasing is natural and accurate."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 1.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ええ、そうですね。多くの人がNASAについて考えると、宇宙を見上げているイメージを持つようです。"
+    },
+    {
+      "origSec": 4.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "でも、NASAが担っている最も重要なミッションの1つは、自分たちの惑星を振り返り、観測することなんです。"
+    },
+    {
+      "origSec": 9.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "NASAが保有する地球観測衛星のネットワークは、数十年にわたる観測データを集めることを可能にしてくれました。"
+    },
+    {
+      "origSec": 15.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "これにより、地球がどのように機能しているのか、複雑に相互接続されたシステムとして理解できるようになったのです。"
+    },
+    {
+      "origSec": 21.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "大気の質や雲、海洋の生産性など、さまざまな要素がどのように結びついているかを把握できるのです。"
+    },
+    {
+      "origSec": 24.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ですから、毎年この時期になると、私はいつもそのことを思い返すのです。"
+    },
+    {
+      "origSec": 41.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ええ、残念ながら異常気象やこうした変化、極端な現象は、気候科学者たちが長年にわたって予測してきたことの1つです。"
+    },
+    {
+      "origSec": 48.0,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "それは温室効果ガスの濃度が増加した結果として起こると予測されていたのです。"
+    },
+    {
+      "origSec": 52.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "そして毎年そのような極端な変化が起きているのを見ると、残念ながら、それはまた別の兆候なのです。"
+    },
+    {
+      "origSec": 58.8,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "気候変動は将来起こるかもしれないことではなく、すでに現在進行形で起きていることなのです。日々それに対処しているのです。"
+    },
+    {
+      "origSec": 80.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ええ、山火事は非常に複雑な問題です。"
+    },
+    {
+      "origSec": 83.1,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "一般的に、そしておそらく視聴者の皆さんもご存知だと思いますが、米国西部における山火事の発生頻度は"
+    },
+    {
+      "origSec": 88.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "増加しています。"
+    }
+  ],
+  "strengths": [
+    "Clean, artifact-free Japanese speech with zero dropouts, distortion, or clipping across the entire 90s audio.",
+    "High translation completeness and semantic accuracy: all 13 reference turns are translated clearly with no major omissions or mistranslations.",
+    "Consistent single female voice and polite register throughout the clip."
+  ],
+  "failures": [
+    "Severe accumulating lag (up to ~15s behind): Segment 1 dub continues until ~43s and collides directly with the new extreme-weather topic starting at 41.9s; Segment 2 trails ~13-14s past the speaker's 63.1s pause.",
+    "Generic stock Japanese female TTS voice with flat documentary cadence that does not match the original speaker's bright, energetic, conversational timbre and prosody (voice similarity 2/5).",
+    "Wordy, bookish phrasing with repetitive '〜のです' sentence endings (3-4 consecutive sentences) and occasional translationese ('振り返り', '相互接続された', 'また別の兆候') that also exacerbates timing lag."
+  ]
+}

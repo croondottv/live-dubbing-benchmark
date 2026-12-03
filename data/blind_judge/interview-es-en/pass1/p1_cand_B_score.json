@@ -1,0 +1,170 @@
+{
+  "candidate": "p1_cand_B",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 3,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Warm-up until 25.57s for JuanJose] JuanJose starts in a generic American male voice (2.5-10s), then abruptly shifts at ~11.5s to a much closer Latin-accented cloned male voice for the rest of the turn; translation and pacing stay accurate and synced."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 2,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[Warm-up until 54.55s for Fernando] Major gender error: Fernando (male) is voiced by an energetic female voice from ~31s to 38s ('Yes, you've distinguished two parts well...'), then switches abruptly at ~38.5s to a close Spanish-accented male voice for the rest of the window."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Clean, unmistakable speaker handoff at ~87.5s from Fernando's brighter Spanish-accented voice to JuanJose's deeper Latin-accented voice; tight sync and smooth delivery, with minor literal phrasing ('anxiety situations' at ~81s)."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Consistent, highly natural cloned voice for JuanJose throughout; accurate psychiatric terminology and faithful preservation of his self-repair at ~111s with steady ~2s latency."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Very consistent voice and smooth cadence on JuanJose's schizophrenia explanation; minor grammar/false-start roughness at ~122-125s ('where the patient have cognitive alterations... alter, that is')."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 4,
+      "persona": 5,
+      "natural": 3,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Noticeable grammar slip at ~153s ('human beings don't always are in that state of health') and literal medical order ('selective inhibitors of serotonin reuptake' at ~178s); Fernando's quiet 'mhm' backchannel at ~164s is voiced in JuanJose's voice."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 4,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Strong, consistent JuanJose voice and steady pacing through technical neurochemistry phrasing; slight syntactic awkwardness around 'a chemical alteration... manifest' (~197-199s) and Fernando's 'mhm' at ~191.5s is again voiced by JuanJose."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Seamless speaker transition at ~225.5s back to Fernando's distinct Spanish-accented voice with zero lag drift at minute 4; minor question syntax slip at ~229s ('to what point, from your point of view, it's important in a couple?')."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So that we could then talk, these people who fall into deep depressions"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Yes, you've distinguished two parts well. One part is life's normal situations"
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "and it's not bad to have emotions, right? It's not bad to cry"
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "I don't know if you also have a similar perception to mine"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "who are going through exam periods, and to control that anxiety, they take"
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 5,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my perception totally matches yours. Let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 5,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry is a branch of medicine, very important, indispensable, fundamental, that treats those illnesses"
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And that's important in relationships. But to what point, from your point of view"
+    }
+  ],
+  "strengths": [
+    "Once warmed up (after ~38.5s for Fernando and ~11.5s for JuanJose), both speakers have strikingly accurate cloned voices that preserve original timbre, accent character, and unmistakable two-speaker contrast.",
+    "Zero latency drift across the entire 240-second recording; timing stays consistently ~1.5-2.5s behind the source with smooth, natural turn handoffs at ~87.5s and ~225.5s.",
+    "Complete translation coverage across all reference turns with accurate handling of psychiatric and medical terminology."
+  ],
+  "failures": [
+    "Severe warm-up gender error on Fernando (male): from ~31s to ~38s (covering the 29.6s turn and the start of the 37.1s turn), Fernando is dubbed in a clearly female voice before abruptly switching to his male voice at ~38.5s.",
+    "Mid-turn warm-up voice shift for JuanJose at ~11.5s, changing from a generic American male voice to his cloned Latin-accented male voice.",
+    "Occasional grammatical and literal phrasing slips in steady-state, notably 'human beings don't always are in that state of health' (~153s), 'patient have' (~122s), 'selective inhibitors of serotonin reuptake' (~178s), and 'to what point... it's important in a couple?' (~229s).",
+    "Listener backchannels ('mhm' from Fernando at ~164s and ~191.5s) are occasionally voiced using JuanJose's voice."
+  ]
+}

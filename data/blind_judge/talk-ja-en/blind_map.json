@@ -1,0 +1,25 @@
+{
+  "clip": "talk-ja-en",
+  "targetLang": "English",
+  "seed": 20261203,
+  "passes": {
+    "pass1": {
+      "p1_cand_A": "croon",
+      "p1_cand_B": "openai",
+      "p1_cand_C": "qwen",
+      "p1_cand_D": "gemini4"
+    },
+    "pass2": {
+      "p2_cand_A": "qwen",
+      "p2_cand_B": "openai",
+      "p2_cand_C": "gemini4",
+      "p2_cand_D": "croon"
+    },
+    "pass3": {
+      "p3_cand_A": "qwen",
+      "p3_cand_B": "croon",
+      "p3_cand_C": "gemini4",
+      "p3_cand_D": "openai"
+    }
+  }
+}

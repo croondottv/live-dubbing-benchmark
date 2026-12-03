@@ -1,0 +1,388 @@
+{
+  "clip": "interview-es-en",
+  "durationSec": 240.0,
+  "people": [
+    "Fernando",
+    "JuanJose"
+  ],
+  "origBetweenCos": 0.0113,
+  "origF0": {
+    "Fernando": 133.3,
+    "JuanJose": 125.0
+  },
+  "steadyStateBoundarySec": {
+    "Fernando": {
+      "fromSrcSec": 54.55
+    },
+    "JuanJose": {
+      "fromSrcSec": 25.57
+    }
+  },
+  "turns": [
+    {
+      "spk": "1",
+      "s": 0.57,
+      "e": 29.37,
+      "text": "Que pudiéramos entonces hablar: estas personas que caen en profundas depresiones, o personas que en un momento, en ese estado de afecto, lo manejan con mucha irritabilidad, ¿verdad? Lo manejan a veces con mucha agresividad, y entonces van por la vida sin tener control sobre su... sobre la rabia, que en un momento puede ser válida, y más bien caen en irritabilidad dura, frecuente, con muchos problemas interpersonales.",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "2",
+      "s": 29.55,
+      "e": 36.27,
+      "text": " Sí. Eh... has diferenciado bien dos partes: una parte es las situaciones normales de la vida en las cuales tienen emociones.",
+      "who": "Fernando"
+    },
+    {
+      "spk": "1",
+      "s": 36.45,
+      "e": 36.69,
+      "text": " Claro.",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "2",
+      "s": 37.11,
+      "e": 45.45,
+      "text": " Y no es malo tener emociones, ¿no? No es malo llorar, no es malo estar triste, del mismo modo que no es malo reírse o estar feliz, o tener ese tipo de emociones, ¿no?",
+      "who": "Fernando"
+    },
+    {
+      "spk": "1",
+      "s": 45.51,
+      "e": 45.75,
+      "text": " Claro.",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "2",
+      "s": 46.17,
+      "e": 62.13,
+      "text": " No sé si tienes también una percepción similar a la mía, en que hay mucha gente que se hipermedica por tener emociones. Es decir, que se sienten mal por tener emociones internas, o un estado elevado, y se tienden a medicar. Por ejemplo, personas... aquí en España hay mucha gente que",
+      "who": "Fernando"
+    },
+    {
+      "spk": "2",
+      "s": 63.99,
+      "e": 84.57,
+      "text": " está pasando por épocas de exámenes, y para controlar esa ansiedad, pues toman pastillas, ansiolíticos. O personas que las deja su pareja y, como se deprimen, toman antidepresivos. Cuando los exámenes, las situaciones de ansiedad o situación de tristeza por una ruptura, son situaciones de la vida cotidiana.",
+      "who": "Fernando"
+    },
+    {
+      "spk": "1",
+      "s": 86.31,
+      "e": 90.33,
+      "text": " Bueno, mi percepción coincide totalmente con la tuya. Vamos a ver:",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "1",
+      "s": 91.89,
+      "e": 224.31,
+      "text": " la psiquiatría es una rama de la medicina muy importante, indispensable, fundamental, que va a tratar aquellas enfermedades donde hay una base emocional. Hablo de enfermedades donde hay una base emocional y donde puede haber una... y donde hay también una base cognitiva. Por ejemplo, una esquizofrenia es un trastorno calificado como psicótico, donde el paciente tiene alteraciones cognitivas, vale decir, alteraciones de pensamiento, alteraciones en la percepción, y tiene una base emocional. No logra tener un control sobre sus emociones; sus emociones lo controlan, ya sea desde un estado de impasividad, un estado de ausencia, un estado de irritabilidad. Esas personas con esas enfermedades psiquiátricas tienen que ser medicadas. ¿Por qué? Porque están enfermos. Ahora bien, el ser humano no siempre está en ese estado de salud que traspasa la enfermedad. Y a veces estamos en bienestar y a veces estamos en malestar, ¿ok? Puede ocurrir, y favorablemente, la medicina hoy en día ha avanzado muchísimo. Por ejemplo, las medicaciones antidepresivas calificadas como los inhibidores selectivos de recaptación de serotonina, en la actualidad tienen muchos menos efectos secundarios de los que habían en los antiguos antidepresivos de hace 30, 40 años. Pero eso no quiere decir que necesariamente, si usted no tiene una enfermedad, o sea, una alteración química manifiesta, en este caso dada por la alteración de neurotransmisores cerebrales que te están originando ese comportamiento inadecuado, sino que tu comportamiento inadecuado tiene que ver por la manera como estás manejando tu vida, y donde en un momento determinado tus patrones de manejo de vida, pues no lo estamos manejando bien, y eso nos altera nuestras emociones. O sea, no manejamos nuestras emociones, sino que nuestras emociones nos manejan a nosotros.",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "2",
+      "s": 224.55,
+      "e": 238.71,
+      "text": " Y eso es importante en las relaciones interpersonales. Pero, ¿hasta qué punto, desde tu punto de vista, es importante en la pareja? Si tuviéramos que quedarnos con algunos factores concretos que garanticen que la relación de pareja dura más tiempo, sobre todo porque esto es de las cosas que.",
+      "who": "Fernando"
+    },
+    {
+      "spk": "1",
+      "s": 238.71,
+      "e": 238.89,
+      "text": " Claro que sí.",
+      "who": "JuanJose"
+    },
+    {
+      "spk": "2",
+      "s": 238.95,
+      "e": 239.55,
+      "text": " La gente que nos escucha en.",
+      "who": "Fernando"
+    }
+  ],
+  "runs": {
+    "croon": {
+      "latency": {
+        "ttfaSec": 4.41,
+        "headToVoiceP50Sec": 6.765,
+        "headToVoiceP95Sec": 13.897,
+        "endToVoiceP50Sec": 1.441,
+        "endToVoiceP95Sec": 2.256,
+        "driftSec": 0.25,
+        "tailOverrunSec": 5.44,
+        "nMatched": 102
+      },
+      "quality": {
+        "activeSec": 205.7,
+        "dbfsMedian": -17.1,
+        "dbfsStdev": 0.94,
+        "clipPpm": 0.0,
+        "microGaps": 41
+      },
+      "voiceAll": {
+        "segments": 93,
+        "ownCos": 0.4503,
+        "wrongShare": 0.0,
+        "dubBetweenCos": 0.061,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 93,
+          "sameSideShare": 0.86
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 32,
+            "ownCos": 0.35,
+            "f0MedianHz": 135.6
+          },
+          "JuanJose": {
+            "n": 61,
+            "ownCos": 0.5029,
+            "f0MedianHz": 105.3
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 65,
+        "ownCos": 0.4909,
+        "wrongShare": 0.0,
+        "dubBetweenCos": 0.0141,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 65,
+          "sameSideShare": 0.877
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 14,
+            "ownCos": 0.3825,
+            "f0MedianHz": 133.3
+          },
+          "JuanJose": {
+            "n": 51,
+            "ownCos": 0.5207,
+            "f0MedianHz": 105.3
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1011
+        },
+        "confidence_mean": 0.983,
+        "chars": 3318
+      },
+      "errors": 0
+    },
+    "gemini4": {
+      "latency": {
+        "ttfaSec": 1.18,
+        "bestLagSec": 2.6,
+        "headToVoiceP50Sec": 1.04,
+        "headToVoiceP95Sec": 2.634,
+        "endToVoiceP50Sec": -14.723,
+        "endToVoiceP95Sec": -3.471,
+        "driftSec": 2.41,
+        "tailOverrunSec": 4.37,
+        "nMatched": 8
+      },
+      "quality": {
+        "activeSec": 207.85,
+        "dbfsMedian": -19.6,
+        "dbfsStdev": 1.47,
+        "clipPpm": 0.0,
+        "microGaps": 75
+      },
+      "voiceAll": {
+        "segments": 8,
+        "ownCos": 0.1265,
+        "wrongShare": 0.625,
+        "dubBetweenCos": 0.7188,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 8,
+          "sameSideShare": 0.375
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 5,
+            "ownCos": 0.0565,
+            "f0MedianHz": 95.2
+          },
+          "JuanJose": {
+            "n": 3,
+            "ownCos": 0.2432,
+            "f0MedianHz": 95.2
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 4,
+        "ownCos": 0.1681,
+        "wrongShare": 0.5,
+        "dubBetweenCos": 0.827,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 4,
+          "sameSideShare": 0.5
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 2,
+            "ownCos": 0.0639,
+            "f0MedianHz": 97.1
+          },
+          "JuanJose": {
+            "n": 2,
+            "ownCos": 0.2723,
+            "f0MedianHz": 105.6
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 990
+        },
+        "confidence_mean": 0.99,
+        "chars": 3353
+      },
+      "errors": 0
+    },
+    "openai": {
+      "latency": {
+        "ttfaSec": 1.62,
+        "bestLagSec": 2.6,
+        "headToVoiceP50Sec": 3.527,
+        "headToVoiceP95Sec": 14.978,
+        "endToVoiceP50Sec": -13.109,
+        "endToVoiceP95Sec": 5.948,
+        "driftSec": 12.91,
+        "tailOverrunSec": 5.83,
+        "nMatched": 7
+      },
+      "quality": {
+        "activeSec": 127.0,
+        "dbfsMedian": -30.7,
+        "dbfsStdev": 3.83,
+        "clipPpm": 0.0,
+        "microGaps": 122
+      },
+      "voiceAll": {
+        "segments": 8,
+        "ownCos": -0.0048,
+        "wrongShare": 0.75,
+        "dubBetweenCos": 0.2997,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 8,
+          "sameSideShare": 0.625
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 5,
+            "ownCos": 0.0123,
+            "f0MedianHz": 129.0
+          },
+          "JuanJose": {
+            "n": 3,
+            "ownCos": -0.0334,
+            "f0MedianHz": 117.6
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 4,
+        "ownCos": 0.0009,
+        "wrongShare": 0.75,
+        "dubBetweenCos": 0.3283,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 4,
+          "sameSideShare": 0.75
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 2,
+            "ownCos": 0.032,
+            "f0MedianHz": 123.8
+          },
+          "JuanJose": {
+            "n": 2,
+            "ownCos": -0.0303,
+            "f0MedianHz": 110.1
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 958
+        },
+        "confidence_mean": 0.982,
+        "chars": 3160
+      },
+      "errors": 0
+    },
+    "qwen": {
+      "latency": {
+        "ttfaSec": 3.91,
+        "bestLagSec": 2.6,
+        "headToVoiceP50Sec": 218.594,
+        "headToVoiceP95Sec": 218.594,
+        "endToVoiceP50Sec": 16.874,
+        "endToVoiceP95Sec": 16.874,
+        "driftSec": null,
+        "tailOverrunSec": 18.5,
+        "nMatched": 1
+      },
+      "quality": {
+        "activeSec": 168.55,
+        "dbfsMedian": -25.3,
+        "dbfsStdev": 1.94,
+        "clipPpm": 0.0,
+        "microGaps": 57
+      },
+      "voiceAll": {
+        "segments": 81,
+        "ownCos": 0.3211,
+        "wrongShare": 0.062,
+        "dubBetweenCos": 0.3242,
+        "pitch": {
+          "midHz": 129.2,
+          "judged": 81,
+          "sameSideShare": 0.864
+        },
+        "perPerson": {
+          "Fernando": {
+            "n": 18,
+            "ownCos": 0.2468,
+            "f0MedianHz": 127.0
+          },
+          "JuanJose": {
+            "n": 63,
+            "ownCos": 0.3423,
+            "f0MedianHz": 94.1
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 0
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1005
+        },
+        "confidence_mean": 0.988,
+        "chars": 3380
+      },
+      "errors": 0
+    }
+  }
+}

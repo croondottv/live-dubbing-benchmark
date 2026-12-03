@@ -1,0 +1,171 @@
+{
+  "candidate": "p1_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 4,
+      "persona": 4,
+      "natural": 3,
+      "flow": 3,
+      "overall": 3,
+      "note": "[Warm-up -> Steady-state at 25.57s for JuanJose] Dub starts ~5s late at ~5.5s with a consistent male voice for JuanJose; minor mistranslations include 'in that state are affected' (~10s, for 'estado de afecto') and 'irritability. It's common' (~28s, dropping 'dura'), plus a noticeable pause before 'about the anger' (~23s)."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Warm-up -> Steady-state at 54.55s for Fernando] Clean, unmistakable voice switch to a brighter, younger-sounding Fernando at ~32s with ~2-3s lag; fluent overall with minor slips ('that kind of emotions' at ~47s, 'there is a lot of people' at ~52s, omitted 'internal') and brief mid-phrase pauses (~34s, ~45s)."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 4,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Accurate translation of Fernando's examples ('anxiolytics', 'antidepressants') and steady ~3-5s lag, but Fernando's voice abruptly shifts timbre and accent mid-turn around ~76s ('And because they get depressed...') from a brighter voice to a warmer, deeper voice; slight redundancy at ~88s ('just part of life. Everyday life.')."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Clean handoff to JuanJose at ~90s in a rich, deeper, distinctly Spanish-accented voice close to the original; slight staccato chunking ('Psychiatry. It is...' at ~94s) and an omitted clause at ~108s ('I'm talking about diseases, and where there is also a cognitive basis' drops 'where there is an emotional basis')."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Consistent JuanJose voice and authoritative clinical register with accurate psychiatric terminology (~120-145s); clear error at ~146-149s where 'Porque estan enfermos' is translated twice ('Why? Because they are sick. Now, because they are ill.')."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Smooth, unhurried delivery with consistent ~3-4s lag and accurate medical phrasing ('selective serotonin reuptake inhibitors' at ~175s); minor phrasing drift at ~153s ('It goes beyond the illness' for 'que traspasa la enfermedad')."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Voice and clinical register remain fully consistent for JuanJose with accurate technical meaning ('manifest chemical imbalance', 'brain neurotransmitters'); slightly literal phrasing ('that doesn't mean that necessarily' at ~191s) and noticeably segmented short pauses between clauses around ~192-206s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Idiomatic finish to JuanJose's monologue ('our emotions are managing us' at ~225s), followed by a crisp, unmistakable speaker switch back to Fernando's steady-state voice at ~227s with tight ~2-3s lag and fluent phrasing right up to the 240s clip cutoff."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "that we could then talk about these people who fall into deep depressions"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "You've clearly distinguished two parts. One part is the normal life situations"
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "and it's not bad to have emotions, right? It's not bad to cry."
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "I don't know if you have a similar perception to mine that there is"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "who are going through exam periods, and to control that anxiety, they take pills"
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my perception aligns completely with yours. Let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry. It is a branch of medicine that is very important. It is indispensable."
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And that is important in interpersonal relationships. But to what extent, from your point"
+    }
+  ],
+  "strengths": [
+    "Unmistakable two-speaker voice separation throughout with zero speaker swaps across all turn boundaries (~32s, ~90s, ~227s).",
+    "Strong steady-state voice resemblance for both speakers (especially JuanJose from 90s onward and Fernando at 76-89s and 227-240s).",
+    "High accuracy on medical and psychiatric terminology ('anxiolytics', 'cognitive impairments', 'selective serotonin reuptake inhibitors', 'neurotransmitters').",
+    "Stable, bounded live latency (~2-4s in steady state) with no runaway lag, audio distortion, or dropped turns."
+  ],
+  "failures": [
+    "Noticeable mid-turn voice timbre and accent shift for Fernando around ~76s ('And because they get depressed...') as his voice transitions from a brighter warm-up voice to a deeper steady-state voice.",
+    "Duplicated translation of 'Porque estan enfermos' at ~146-149s ('Because they are sick. Now, because they are ill.').",
+    "Warm-up translation blemishes in 0-30s ('in that state are affected' for 'estado de afecto'; 'irritability. It's common' dropping 'dura') and ~5s startup delay.",
+    "Omitted clause in JuanJose's explanation at ~108s ('where there is an emotional basis' dropped from 'I'm talking about diseases, and where there is also a cognitive basis') and occasional staccato/segmented pauses (~192-206s)."
+  ]
+}

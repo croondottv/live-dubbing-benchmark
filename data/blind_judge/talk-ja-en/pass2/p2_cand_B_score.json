@@ -1,0 +1,314 @@
+{
+  "candidate": "p2_cand_B",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up] Both Nozomi and Hoshiyumi share the exact same generic British female voice with zero speaker distinction at the 25s handoff; opens with a hallucinated phrase 'I do make videos' at ~4s and misrenders 'only 4 years' as 'has it been four years?' at ~28s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 1,
+      "natural": 2,
+      "flow": 2,
+      "overall": 1,
+      "note": "[warm-up Hoshiyumi / steady-state Nozomi] Single British female voice reads both speakers and speaks fabricated speaker tags aloud ('Rio', 'Can I A') at 38-44s and 56-60s, then abruptly flips to a British MALE voice mid-sentence for Nozomi at ~48-55s; delivery feels rushed and crammed."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Single British female voice reads both speakers plus spoken fake labels ('Can I A', 'Rio') and inline 'mhm' backchannels at 60-72s; third-person pronoun error ('they were the kind of person') at ~61s, though 74-90s translation and timing are clear."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Complete single-voice collapse in the same British female narrator voice; relies on reciting hallucinated names ('Kanae', 'Rio') aloud at ~92s, ~101s, ~107s, and ~119s to mark speaker changes, though underlying English meaning and lag (~3-4s) remain decent."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 1,
+      "natural": 2,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Abrupt global voice/accent shift from British female to American female at ~138-140s while still collapsing both speakers into one voice; drops Hoshiyumi's 136.7s line, garbles 140.7s banter, hallucinates 'mainly photographers' at ~145s, and keeps speaking fake tags ('Kanae'/'Can I', 'Rio')."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 1,
+      "natural": 3,
+      "flow": 2,
+      "overall": 1,
+      "note": "[steady-state] Egregious gender flip mid-monologue: Nozomi switches from American female to an American MALE voice at ~155-162s ('I discovered cameras were fun... advanced classes') before snapping back to American female at ~163s, which also speaks Hoshiyumi's backchannel and fake 'Rio' tag."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Smooth delivery and low lag (~2-3s) in the American female voice, but total single-voice collapse makes Hoshiyumi's entry at ~204s completely indistinguishable from Nozomi; speaks fake 'Rio' tag at ~188s and mistranslates 'taking photos of each other' as 'moving over with the work' at ~206s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Clean pacing and low lag through the end of the clip, but all three speaker turns stay in the exact same American female voice with a leaked 'Rio' tag at ~219s and an ending mistranslation of 'connections' (setten) as 'there wasn't really any setup yet' at ~238s."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "I do make videos. I work as a photographer and I live in Nagoya"
+    },
+    {
+      "origSec": 22.9,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Yes, thank you very much. I see, so it's already been four years"
+    },
+    {
+      "origSec": 27.0,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "or rather, has it been four years? And still it's amazing, you're already such"
+    },
+    {
+      "origSec": 40.3,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Can I A, I see, I see. Was there some kind of trigger for that?"
+    },
+    {
+      "origSec": 42.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Rio, the reason was I'd always lacked confidence. And because I wanted to be liked"
+    },
+    {
+      "origSec": 59.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "Rio, even something like anything's fine, Yumi-chan, what do you want to do, because they"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "So I went through life with no hobbies at all, and when my daughter"
+    },
+    {
+      "origSec": 85.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Until then, for 24 hours I'd lived for my daughter, but while she was"
+    },
+    {
+      "origSec": 93.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, I wanted a hobby and I'd long liked cameras so I thought I'd try"
+    },
+    {
+      "origSec": 100.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Kanae, oh, so really it wasn't for work. You were just looking for a hobby"
+    },
+    {
+      "origSec": 106.6,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, yeah. So that when my daughter grows up I can let go, I wanted"
+    },
+    {
+      "origSec": 121.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, as a hobby. I first went to a DSLR class for moms, focused on"
+    },
+    {
+      "origSec": 127.5,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Kanae, I see. So at first was the main thing photographing your child?"
+    },
+    {
+      "origSec": 136.7,
+      "speaker": "Hoshiyumi",
+      "found": false,
+      "voice": 1,
+      "wrongPerson": false,
+      "translation": 1,
+      "heard": ""
+    },
+    {
+      "origSec": 143.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "Can I, oh I see, yeah, yeah, yeah, but now it's mainly photographers, photos of"
+    },
+    {
+      "origSec": 149.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Rio, mhm, mhm. Well, about cameras, at first when I went to a class"
+    },
+    {
+      "origSec": 175.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, and looking at photos taken of me, I who had no confidence would think"
+    },
+    {
+      "origSec": 187.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, on the other hand, my hair was kind of messy, so I really loved"
+    },
+    {
+      "origSec": 198.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So I wanted to photograph adult women, and if I made it my job"
+    },
+    {
+      "origSec": 202.6,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "So when the subjects became adults it was like practice, moving over with the work."
+    },
+    {
+      "origSec": 213.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see, I see. But then after that, this kind of feels like it shifted"
+    },
+    {
+      "origSec": 218.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Rio, ah, yes, that's right. Right around then, I felt how powerful photography was"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "But since I was a homemaker, saying Starting today I'm a photographer, I knew no"
+    },
+    {
+      "origSec": 236.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 2,
+      "heard": "Mhm, mhm. Ah, you know, there wasn't really any setup yet, yeah."
+    }
+  ],
+  "strengths": [
+    "High utterance coverage (23 of 24 turns >= 2.0s audible) with consistently low latency (~2-4s) and clean completion at 240s without growing lag or audio distortion.",
+    "Core semantic meaning of most longer Japanese explanations is conveyed fluently and understandably in English."
+  ],
+  "failures": [
+    "Total single-voice collapse across the entire 240s clip: Nozomi and Hoshiyumi are never distinguished vocally (both voiced by the same generic British female voice from 0-138s and the same generic American female voice from 138-240s).",
+    "Verbatim recitation of fabricated speaker labels ('Rio' and 'Kanae'/'Can I A') inline throughout the dub, breaking immersion and misnaming both speakers.",
+    "Two severe mid-sentence gender flips on female speaker Nozomi: switches to a British male voice at ~48-55s and an American male voice at ~155-162s.",
+    "Abrupt global voice and accent change from British female to American female around ~138-140s.",
+    "Notable hallucinations and mistranslations: opens with hallucinated 'I do make videos' (~4s), pronoun error 'they were' (~61s), omitted/garbled banter around 136-142s, hallucinated 'mainly photographers' (~145s), 'moving over with the work' for taking photos of each other (~206s), and 'setup' for connections (~238s)."
+  ]
+}

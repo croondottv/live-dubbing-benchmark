@@ -1,0 +1,164 @@
+{
+  "candidate": "p2_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 3,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "Warm-up (steady-state starts at 26.53s): Uses a male voice for the female speaker LesleyOtt throughout. Opens with an overly casual/theatrical 'ええ、ほら' (~3.5s) before shifting to formal register, uses awkward '地球観測衛星の部隊' (~13s), and has a mid-sentence pause plus slight audio clipping at 'どう機能するのかが分かります' (~18-21s), though latency stays steady (~2.5-3.5s)."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 4,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "Steady-state: Still uses a wrong-gender male voice over the female speaker. Flow and ~2.5s latency are smooth from 44s to 59.5s with a consistent male tone, but hallucinates 'この時期の' (~44s, not in source) and exhibits slight synthetic muffling on '気候科学者' and '温室効果ガス濃度' (~47-53s), pausing mid-sentence at ~59.5s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 3,
+      "persona": 1,
+      "natural": 2,
+      "flow": 3,
+      "overall": 2,
+      "note": "Steady-state: Wrong-gender male voice persists with jarring loudness and timbre shifts - abruptly booming into theatrical delivery at ~63s ('私たちが直面しているしょうでもあるのです', misreading 証 as 'しょう') and ~83s ('山火事は本当に複雑な話です'), then shifting to a noticeably lighter, flatter male voice at ~85.5s where 'Western U.S.' is distorted as 'アメリカねいぶ' (~87.5s)."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 1.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "ええ、ほら、多くの人はNASAといえば宇宙を見上げてると思うでしょう。"
+    },
+    {
+      "origSec": 4.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "でもNASAの最も重要な任務の一つは、自分たちの惑星を振り返って観測することです。"
+    },
+    {
+      "origSec": 9.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "そしてNASAが運用する地球観測衛星の部隊のおかげで、何十年もの観測を積み重ねられました。"
+    },
+    {
+      "origSec": 15.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "地球が複雑で相互につながったシステムとしてどう機能するのかが分かります。大気の質や"
+    },
+    {
+      "origSec": 21.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "雲、海洋生産力などがすべてつながっているのです。"
+    },
+    {
+      "origSec": 24.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "だからこれはこの季節に私が毎年思い返すことの一つです。"
+    },
+    {
+      "origSec": 41.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "ええ、残念ながらこの時期の奇妙な天候や変化、極端な現象は、気候科学者が"
+    },
+    {
+      "origSec": 48.0,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "何十年も前から起こると予測していたものの一つです。温室効果ガス濃度の増加が原因です。"
+    },
+    {
+      "origSec": 52.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "そしてそうした極端な変化が年々見られると、残念ながらそれは気候変動が"
+    },
+    {
+      "origSec": 58.8,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "未来の出来事ではなく、今まさに日々、私たちが直面しているしょうでもあるのです。"
+    },
+    {
+      "origSec": 80.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "山火事は本当に複雑な話です。"
+    },
+    {
+      "origSec": 83.1,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "一般的に多分視聴者の多くもご存知のように、アメリカねいぶでの山火事の発生頻度は"
+    },
+    {
+      "origSec": 88.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "増えています。"
+    }
+  ],
+  "strengths": [
+    "Controlled, consistent live latency (~2-3.5s) across the full 90s clip with no runaway lag or dropped turns (all 13 reference turns are covered).",
+    "Preserves core scientific meaning well across most utterances, including technical terms such as ocean productivity and greenhouse gas concentrations."
+  ],
+  "failures": [
+    "Completely wrong speaker gender throughout the entire clip: uses a male voice for female speaker LesleyOtt in all 13 turns (including steady-state).",
+    "Jarring shifts in vocal energy, volume, and timbre - abruptly spiking into booming, theatrical delivery (~3.5s, ~63s, ~83s) and switching to a noticeably lighter, flatter male voice at ~85.5s.",
+    "Notable Japanese misreadings, pronunciation errors, and hallucinations: adds 'この時期の' (~44s), misreads 証 as 'しょう' ('直面しているしょうでもあるのです', ~64s), and distorts 'Western U.S.' into 'アメリカねいぶ' (~87.5s).",
+    "Awkward phrasing and synthetic TTS artifacts, including patronizing 'ええ、ほら' (~3.5s), military-sounding '衛星の部隊' (~13s), clunky '一般的に多分' (~85.5s), and mid-sentence pauses/clipping (~18s, ~59.5s, ~62s)."
+  ]
+}

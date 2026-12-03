@@ -1,0 +1,166 @@
+{
+  "candidate": "p1_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "Warm-up (0-26.53s) / steady-state (26.53-30s): Consistent female voice and polite register starting ~5s (~3.5-4s lag); fluent overall, with literal phrasing '地球観測衛星の群れ' around 15s and '地球を振り返り' around 11s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "Steady-state: Harsh ~0.5s distorted glitch/vocal static burst occurs in the silence around 32-33s right after the first segment ends; second segment begins around 46s (~4s lag) with slight translationese ('奇妙な天候', 'こういった変化や極端な状況')."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "Steady-state: Awkward ~0.8s mid-sentence pause after '気候変動が' around 62s, followed by a breathy drawn-out delivery shift on '山火事はー' around 84s and a sharp breath/hiss artifact before '米国西部での' around 87s (~4s lag)."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 1.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そうですね、多くの人がNASAと言うと、私たちが宇宙を見ていると思っていますが"
+    },
+    {
+      "origSec": 4.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "NASAの最も重要なミッションの1つは、私たちの地球を振り返り、観測することです。"
+    },
+    {
+      "origSec": 9.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "NASAが保有する地球観測衛星の群れは、何十年にもわたる観測を可能にしました。"
+    },
+    {
+      "origSec": 15.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "これにより地球がどのように複雑で相互に関連したシステムとして機能しているのか、大気質や"
+    },
+    {
+      "origSec": 21.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "雲、海洋生産性といったものがどのように関連しているのかを理解することができます。"
+    },
+    {
+      "origSec": 24.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ですからこれは毎年この時期に私が振り返ることの1つです。"
+    },
+    {
+      "origSec": 41.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "はい、それで、残念ながら奇妙な天候、こういった変化や極端な状況は、気候科学者が"
+    },
+    {
+      "origSec": 48.0,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "予測していたことの1つで、何十年にもわたって温室効果ガスの濃度の増加の結果として起こるとされていました。"
+    },
+    {
+      "origSec": 52.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そしてそのような極端な変化を年々目にすると、残念ながら、それは気候変動が"
+    },
+    {
+      "origSec": 58.8,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "将来起こることではないという別の兆候です。それは私たちが今日常的に対処していることなのです。"
+    },
+    {
+      "origSec": 80.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "山火事は本当に複雑な問題です。"
+    },
+    {
+      "origSec": 83.1,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "一般的に、おそらく視聴者の皆さんもご存知でしょうが、米国西部での山火事の頻度は"
+    },
+    {
+      "origSec": 88.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "増加しています。"
+    }
+  ],
+  "strengths": [
+    "High semantic coverage and accuracy across all 13 turns with no dropped sentences.",
+    "Consistent female speaker identity and polite Japanese register (です/ます) throughout the clip.",
+    "Latency stays bounded around 4 seconds without runaway drift across segments."
+  ],
+  "failures": [
+    "Jarring ~0.5s distorted glitch/static burst during the silent gap around 32-33s.",
+    "Awkward ~0.8s mid-sentence pause after '気候変動が' around 62s disrupting sentence flow.",
+    "Noticeable breathy delivery shift ('山火事はー') around 84s and sharp intake/hiss artifact around 87s.",
+    "Occasional literal translationese such as '地球観測衛星の群れ' (15s), '地球を振り返り' (11s), and '奇妙な天候' (47s).",
+    "Voice matches gender and general pitch/vibe but sounds more like a generic Japanese female voice than a close clone of the original speaker."
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "candidate": "p2_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Warm-up; Cassie enters steady-state at 25.69s, Jake still warm-up] Distinct male/female voices from the start and good rendering of 'write-only syntax' as 書きっぱなしの構文 (~20s), but 'Parts' is mistranslated as 広場 (~1.5s), both speakers noticeably shift voice timbre mid-window (~18s Jake, ~29s Cassie), and 'Just like a bit more' sounds slightly repetitive as もう、ほんの少しだけ (~29s)."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state; Jake enters steady-state at 31.87s] Clear steady-state separation including short overlaps (期待値を伝える at ~33s) and Jake's backchannel うん (~57s); however, Cassie's explanation has choppy repeated 〜からです endings (36-44s), slightly awkward 人間にも読み書きできるように、コンピューターにも読み書きできて (45-49s), and mild non-native accent on katakana terms."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Very natural, well-paced delivery of Jake's XML spec discussion (65-83s) with Cassie's うん backchannel preserved (~78s); minor issues include abrupt 巨大 for 'Huge' (~83s), slight English accent on SVGファイル (~85s), and Jake's faint 'Mm' around 88s heard as a female うん."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Lively, tightly synced turn-taking with Cassie's backchannels (うん at ~109s, ああ at ~116s) cleanly separated and accurate Squoosh explanation; minor blemishes are translating 'hand-coded' as 手書き (~92s), inserting an extraneous 本当に？ before Cassie's 1-to-10 question (~96s), and slight mispronunciation of クリック as クルック (~113s)."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 5,
+      "overall": 4,
+      "note": "[Steady-state] Smooth pacing and engaging delivery of Jake's Photoshop story (120-141s), but Jake's trailing 'I' leaks into Cassie's interjection as 私、得意げ (~133s), 'Absolutely not' shifts slightly to 絶対見ない (~142s), 'hand-code' is again 手書き (~145s), and 方眼紙 is noticeably misread as ほうがんがみ (~149s)."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Clean speaker separation including Jake's うん backchannels (~150s, ~177s) and accurate rendering of マークアップと線が似ているところがあるんです。見た目が。 (~172-176s); however, 方眼紙 is misread as ほうがんがみ a second time (~156s) and 'hand-coding SVG' comes out as accented エズブイジー手書き (~161s)."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Strongest window in the clip: Jake's flustered realization (四隅の…待って、何？…一瞬頭が混乱しました at 180-191s), Cassie's teasing response (ジェイクが混乱してるなら、いいスタートですね at 191-196s), and Jake's lunch excuse (昼食を取ったばかりで、まだ頭が起きてないんです…難しい回になりそうです at 196-205s) are all idiomatic, expressive, and tightly synced."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 5,
+      "note": "[Steady-state] Clear, accurate technical explanation with idiomatic SVGの世界はxとyの座標だらけです (~222-224s), clean separation of Jake's はい (~225s) and うん (~228s), and a natural ending 今回はそこまではやりません (~238-240s); only minor redundancy at 217-221s and slight foreign accent on ビューボックス/ベジェ."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.7,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "広場。今日はSVGパスを分かりやすく解説していきます。でも、えっと"
+    },
+    {
+      "origSec": 6.9,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "良かった。というのもSVGパスは書いたことがあるんです…書きっぱなしの構文"
+    },
+    {
+      "origSec": 21.0,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "うん。SVGパスを少し分かりやすくしようと思います。"
+    },
+    {
+      "origSec": 26.9,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ほんの、ほんの少しだけ。もう、ほんの少しだけ。"
+    },
+    {
+      "origSec": 30.0,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "期待値は伝えておくといい。"
+    },
+    {
+      "origSec": 33.8,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "SVGパスは複雑だからです…グラフィックエディターが吐き出したものを見ると、すごく混乱します。"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい。どこかで仕様の議論があったんでしょうね…たぶん正しい結論だったと思います。"
+    },
+    {
+      "origSec": 78.1,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そうでなければ、一番簡単なものでも100キロバイトとかになっちゃいますから。"
+    },
+    {
+      "origSec": 82.1,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "巨大。昔SVGファイルでもう巨大なものがあったんです…SVGを手書きしたことありますか？"
+    },
+    {
+      "origSec": 94.0,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、あります。"
+    },
+    {
+      "origSec": 96.3,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "本当に？1から10で言うと、どれくらい得意げでした？"
+    },
+    {
+      "origSec": 99.7,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ええ、本当に。僕が持ってるのはスクーシュのやつです…ピクセル化した円に変わります。"
+    },
+    {
+      "origSec": 116.1,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "で、アイコンはSVGなんです…Photoshopで円を縮小して…それをパスとして書きました。"
+    },
+    {
+      "origSec": 129.5,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "まさに、まさにその通り。言った通り、後で思ったんです。"
+    },
+    {
+      "origSec": 132.5,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "世界一のプログラマーかもしれないって…もう二度と触らないぞって思います。絶対見ない。"
+    },
+    {
+      "origSec": 139.8,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "最初はよく分かっていない人もいると思います…無限に続くほうがんがみみたいに考えています。"
+    },
+    {
+      "origSec": 171.4,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "マークアップと線が似ているところがあるんです。見た目が。"
+    },
+    {
+      "origSec": 178.1,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "なるほど。で、それはつまり四隅の…待って、何？あ、分かった…一瞬頭が混乱しました。"
+    },
+    {
+      "origSec": 191.1,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "でもイージーモードなので、ジェイクが混乱してるなら、いいスタートですね。"
+    },
+    {
+      "origSec": 196.9,
+      "speaker": "Jake",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "昼食を取ったばかりで、まだ頭が起きてないんです…難しい回になりそうです。"
+    },
+    {
+      "origSec": 203.4,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "SVGにはそういうのがたくさんあります…SVGの世界はxとyの座標だらけです。"
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Cassie",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "でも、曲線はもう少し複雑です。ベジェのハンドルが出てくるからです…今回はそこまではやりません。"
+    }
+  ],
+  "strengths": [
+    "Zero wrong-speaker swaps across all 22 turns; Cassie and Jake remain unmistakably distinct throughout, including short backchannels (うん, ああ, はい).",
+    "Consistent low latency (~1.5-2.5s) with smooth turn-taking, zero dropouts, and no runaway lag or end-of-clip cutoffs.",
+    "Strong steady-state voice likeness for both speakers (especially Jake's warm, expressive conversational delivery in 64-83s and 178-205s).",
+    "High semantic accuracy and lively, idiomatic phrasing on technical and comedic banter (e.g., 書きっぱなしの構文, 一瞬頭が混乱しました, SVGの世界はxとyの座標だらけです)."
+  ],
+  "failures": [
+    "Misreads 方眼紙 as ほうがんがみ twice during Cassie's explanation (~149s and ~156s).",
+    "Translates 'hand-code / hand-coding' repeatedly as 手書き (~92s, ~145s, ~161s), which suggests hand-drawing rather than coding by hand.",
+    "Opening mistranslation of 'Parts' as 広場 (~1.5s) and noticeable warm-up-to-steady-state voice timbre shifts for Jake (~18s) and Cassie (~29s).",
+    "Minor edge artifacts: extraneous 本当に？ (~96s), Jake's 'I' leaking into Cassie's interjection as 私、得意げ (~133s), 'Absolutely not' rendered as 絶対見ない (~142s), and slight non-native accent on katakana/English acronyms (SVG, ビューボックス, クリック -> クルック)."
+  ]
+}

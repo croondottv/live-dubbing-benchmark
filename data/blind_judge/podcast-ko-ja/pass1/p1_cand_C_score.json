@@ -1,0 +1,350 @@
+{
+  "candidate": "p1_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 3,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "Warm-up window (Didi steady-state at 28.99s, Taewoong at 31.99s). Clean audio and ~3-4s lag, but Taewoong's first reply at ~6.5s ('いいえ、最近仕事がなくて') is spoken in Didi's female voice before the male voice enters at ~13s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "Transition to steady-state (Taewoong at 31.99s). Clear female/male separation including backchannels at ~38s, but Taewoong says 'YouTubeまでやっているんですね' at ~50s (sounds like addressing someone else) and lag grows from ~3.5s to ~6s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 3,
+      "overall": 4,
+      "note": "Steady-state. Fluent, consistent male narration throughout Taewoong's monologue with minor added elaboration ('調べてみたんです') around ~88s, while lag gradually drifts to ~8s."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "Steady-state. Mostly natural narration, but Taewoong inserts an odd standalone 'そうでした' at ~106s, lag reaches ~9-10s, and the trailing connector 'それで' at ~119.5s abruptly swaps to Didi's female voice."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 2,
+      "overall": 3,
+      "note": "Steady-state. Distinct and accurate speaker turns across rapid exchanges, with minor phrasing flaws ('働きたかったんですか' past tense at ~136s; 'どこの国かにいて' at ~148s), but lag peaks at ~11-12s causing dubbed turns to clash with background speakers."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 2,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 2,
+      "note": "Steady-state. Lag eases to ~6-7s and phrasing is natural, but a severe speaker swap occurs at ~170.5s where Taewoong's 'はい。ちょっと考えが変わってしまいました' is spoken in Didi's female voice right before Didi's own question."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 3,
+      "overall": 4,
+      "note": "Steady-state. Very natural, accurate Japanese and unmistakable male/female distinction across turns and backchannels (e.g., ~190-204s), though lag remains heavy at ~7-9s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 3,
+      "overall": 4,
+      "note": "Steady-state. Excellent translation and clear turn separation on quick exchanges (~218-235s), but persistent ~7-9s lag causes Taewoong's final turn to overrun well past the 240s end of the original audio."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "初めまして。今日は仕事でしたか？"
+    },
+    {
+      "origSec": 3.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "いいえ、最近仕事がなくて。"
+    },
+    {
+      "origSec": 7.3,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そうですか。今、韓国語の先生をしているんですよね？"
+    },
+    {
+      "origSec": 9.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "今は別に授業はやっていません。最後の授業、つまり仕事の契約は去年の7月に終わりました。"
+    },
+    {
+      "origSec": 20.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい。海外にいたんですが、帰ってきて今は特に正規の授業はやっていません。"
+    },
+    {
+      "origSec": 25.9,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "韓国語の先生はいつから始められたんですか？"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "資格を取ったのは3年前くらいだったかな…たまたまそうなっただけなんです。YouTubeまでやっているんですね。"
+    },
+    {
+      "origSec": 45.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "たまたまって、どういう経緯でそうなったんですか？"
+    },
+    {
+      "origSec": 49.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "昔20代半ばを過ぎた頃ですね…調べてみたんです…韓国人がやればきっと簡単だろうと思いました。"
+    },
+    {
+      "origSec": 89.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ちょうどその頃母の妹である叔母がポーランドで…そうでした…まさに私が望んでいた生活じゃないかと。"
+    },
+    {
+      "origSec": 111.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "その時から勉強を頑張って、資格を取って、授業をするようになりました。そして今に至っています。"
+    },
+    {
+      "origSec": 116.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "あの、テウンさんと呼んでもいいですか？"
+    },
+    {
+      "origSec": 120.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、もちろんです。お呼び方は自由です。"
+    },
+    {
+      "origSec": 123.8,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "テウンさんは外国で働きたかったんですか？それとも世界を旅しながら、行きたい国があるんですか？"
+    },
+    {
+      "origSec": 132.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "行きたい国は特にないんですが、韓国語の先生に"
+    },
+    {
+      "origSec": 137.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "なろうと思った当時は1、2年ぐらいはどこの国かにいて…バングラデシュで辛い経験をたくさんしたから"
+    },
+    {
+      "origSec": 163.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "はい。ちょっと考えが変わってしまいました。"
+    },
+    {
+      "origSec": 166.7,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "異国での生活は大変でしたか？それとも仕事が大変でしたか？"
+    },
+    {
+      "origSec": 171.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "異国での生活が少し大変でした。文化の違いとか面白い部分も多いんですけど合わない部分もあって"
+    },
+    {
+      "origSec": 182.4,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "何がダメだったんですか？良い点と悪い点、どちらでも構いません。"
+    },
+    {
+      "origSec": 186.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "バングラデシュはイスラム教徒が圧倒的に多い国なので、イスラムの戒律では豚肉が食べられないんです。"
+    },
+    {
+      "origSec": 197.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "だから普段から豚肉が大好きというわけではなかったんですが…食べられないものがあるとちょっと大変でしたね。"
+    },
+    {
+      "origSec": 209.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "あー、食べ物がね。"
+    },
+    {
+      "origSec": 211.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そうですね。食べ物がかなり違っていましたし、あと"
+    },
+    {
+      "origSec": 217.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "その国は12ヶ月のうち11ヶ月が夏なんです。"
+    },
+    {
+      "origSec": 223.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "でも夏でも外で半ズボンを履くことができなかったんです。"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "私は知りませんでした。でもそうだったんですよ。足をそんなに露出してはいけないと言われたので"
+    },
+    {
+      "origSec": 235.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "外国人でも履けないようにしていたので、その暑さを少し"
+    }
+  ],
+  "strengths": [
+    "Clear, distortion-free Japanese TTS audio with zero dropped turns across all 28 utterances (including short backchannels).",
+    "High translation fluency and accuracy overall, with natural idiomatic phrasing such as '長期的な視野を持って' (~158s) and 'イスラムの戒律では豚肉が食べられないんです' (~200s).",
+    "Consistent male/female voice separation across most of the 240s clip, including rapid back-and-forth turns in 120-150s and 180-240s."
+  ],
+  "failures": [
+    "Wrong-gender speaker swaps on two full turns plus one connector: Taewoong's turn at 3.6s (~6.5s dub, warm-up) and steady-state turn at 163.9s (~170.5s dub, 'はい。ちょっと考えが変わってしまいました') are spoken in Didi's female voice, and Taewoong's connector 'それで' at ~119.5s also flips to female.",
+    "Substantial live-dub lag that grows from ~3-4s in 0-30s to a peak of ~11-12s in 120-150s and remains ~7-9s through the end, causing the final utterance to trail ~8-10s past the 240s source end.",
+    "Generic Japanese male/female TTS voices match gender and general pitch vibe (voice=3) rather than closely cloning the original speakers' distinct timbres.",
+    "Occasional awkward phrasing/perspective slips: 'YouTubeまでやっているんですね' (~50s, sounds like talking about another person), extraneous standalone 'そうでした' (~106s), and unidiomatic 'どこの国かにいて' (~148s)."
+  ]
+}

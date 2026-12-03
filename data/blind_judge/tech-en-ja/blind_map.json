@@ -1,0 +1,25 @@
+{
+  "clip": "tech-en-ja",
+  "targetLang": "Japanese",
+  "seed": 20261203,
+  "passes": {
+    "pass1": {
+      "p1_cand_A": "gemini4",
+      "p1_cand_B": "qwen",
+      "p1_cand_C": "croon",
+      "p1_cand_D": "openai"
+    },
+    "pass2": {
+      "p2_cand_A": "openai",
+      "p2_cand_B": "gemini4",
+      "p2_cand_C": "qwen",
+      "p2_cand_D": "croon"
+    },
+    "pass3": {
+      "p3_cand_A": "gemini4",
+      "p3_cand_B": "croon",
+      "p3_cand_C": "openai",
+      "p3_cand_D": "qwen"
+    }
+  }
+}

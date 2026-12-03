@@ -1,0 +1,164 @@
+{
+  "candidate": "p3_cand_B",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 2,
+      "persona": 3,
+      "natural": 3,
+      "flow": 3,
+      "overall": 3,
+      "note": "Warm-up window (steady-state starts at 26.53s). Abrupt mid-sentence voice switch around 15.5s from a deeper, breathy generic female voice (with audible sigh inhalations at ~4.5s and ~12s) to a lighter cloned voice much closer to LesleyOtt; translation is faithful with steady ~3-4s lag, though literal in spots ('振り返って', '衛星の群れ') and slightly foreign-accented after 15.5s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 4,
+      "note": "Steady-state window. Clean silence during the 32-45s gap with no hallucinations; consistent cloned female voice closely matching LesleyOtt and steady ~3.5-4.5s lag, though Japanese prosody has noticeable English-accented pitch patterns and repetitive casual '〜なの' endings for a formal science interview."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 4,
+      "note": "Steady-state window. Consistent cloned voice, clean 67-84s silence handling, and responsive ~2-4s lag translating right up to the 89.5s clip cutoff ('それが'); docked for vowel elision in '将来[お]きることじゃないって' (~61.5s), slight mispronunciation of '山火事' as 'やまかじょ' (~84.5s), and ongoing non-native Japanese prosody."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 1.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "えっと、多くの人は思ってるんだけど、NASAって宇宙を眺めてるってイメージでしょ？"
+    },
+    {
+      "origSec": 4.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "でも、NASAがやってる一番大事な任務の一つに、自分たちの地球を振り返って観測するっていうのがあるの。"
+    },
+    {
+      "origSec": 9.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "それで、NASAが持ってる地球観測衛星の群れが、何十年もの観測を可能にしてきたの。おかげで本当に理解できるの。"
+    },
+    {
+      "origSec": 15.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "地球が複雑で繋がり合った一つの仕組みとしてどう働いてるか、大気の質や"
+    },
+    {
+      "origSec": 21.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "雲、海の生産性がみんな繋がってるってこと。"
+    },
+    {
+      "origSec": 24.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そういうのを私はよく考えるの。毎年この時期になるとね。"
+    },
+    {
+      "origSec": 41.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ええ、残念なことに異常な天気、こういう極端な変化は、気候科学者たちが予測してきたことの一つなの。"
+    },
+    {
+      "origSec": 48.0,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "温室効果ガスの濃度が上がった結果、何十年も前から起きると言われてきたの。"
+    },
+    {
+      "origSec": 52.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "で、そういう極端な変化を見ると、毎年毎年、残念だけど、気候変動が"
+    },
+    {
+      "origSec": 58.8,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "将来きることじゃないって、また一つの証拠なの。もう今、毎日向き合ってる問題なの。"
+    },
+    {
+      "origSec": 80.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ええ、山火事ってすごく複雑な話で"
+    },
+    {
+      "origSec": 83.1,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "一般的には、たぶん見てる人の多くも知ってると思うけど、アメリカ西部で山火事の頻度が"
+    },
+    {
+      "origSec": 88.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "増えてるってこと。それが"
+    }
+  ],
+  "strengths": [
+    "After warm-up switches around 15.5s, the cloned voice stays completely consistent across steady-state windows and closely matches LesleyOtt's timbre and pitch.",
+    "All 13 reference turns are translated accurately with zero dropped utterances, including right up to the final partial turn at 88.5-89.5s.",
+    "Lag stays tightly controlled (~2-4.5s) throughout the entire 90s clip with clean silence handling during both long pauses (32-45s and 67-84s)."
+  ],
+  "failures": [
+    "Jarring mid-sentence voice switch around 15.5s during warm-up from a deeper, breathier generic female voice to the cloned voice.",
+    "Noticeable English-accented Japanese prosody throughout the cloned segments, with minor pronunciation slips at ~61.5s ('起きること' elided to 'きること') and ~84.5s ('山火事' slurred toward 'やまかじょ').",
+    "Consistently uses casual sentence-final '〜なの / 〜の' register, which sounds slightly informal and repetitive for a NASA scientist interview, plus audible breathy inhalations at ~4.5s and ~12s."
+  ]
+}

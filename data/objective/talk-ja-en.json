@@ -1,0 +1,646 @@
+{
+  "clip": "talk-ja-en",
+  "durationSec": 240.0,
+  "people": [
+    "Hoshiyumi",
+    "Nozomi"
+  ],
+  "origBetweenCos": 0.1988,
+  "origF0": {
+    "Hoshiyumi": 222.2,
+    "Nozomi": 250.0
+  },
+  "steadyStateBoundarySec": {
+    "Hoshiyumi": {
+      "fromSrcSec": 48.37
+    },
+    "Nozomi": {
+      "fromSrcSec": 25.45
+    }
+  },
+  "turns": [
+    {
+      "spk": "1",
+      "s": 0.45,
+      "e": 22.59,
+      "text": "と申します。えー、フォトグラファーをしております。名古屋在住で、えー、10、今年10歳になる娘がいるんですが、えー、娘が幼稚園のときにカメラマンになって、もうすぐ4年になります。起業家さんのプロフィール写真ですとか、えー、セミナー、イベントの撮影を中心にさせていただいています。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 22.95,
+      "e": 26.61,
+      "text": " はい、ありがとうございます。そうか、もうちょ、もう4年なんですね。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 26.73,
+      "e": 27.03,
+      "text": " はい。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 27.03,
+      "e": 38.61,
+      "text": " ていうか、もうというか、まだ4年なんだ。でもすごい、なんか、超売れっ子だから、もっと10年ぐらいやってるはず。ということは、お子さんが6歳ぐらいのときに始めた感じ？",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 38.61,
+      "e": 40.29,
+      "text": " あ、6歳。うん、そうです、そうです。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 40.29,
+      "e": 42.51,
+      "text": " そっか、そっか。なんか、そのきっかけって、なんかあったんですか。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 42.81,
+      "e": 58.47,
+      "text": " きっかけは、えっと、私、昔から、あの、ひと、自分に自信がなくて、人に好かれたかったから、人に合わせたキャラ設定をして生きてきて。自分の好きなこととか、やったことがなかったんですよ。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 58.53,
+      "e": 59.67,
+      "text": " うん、そうなんだ。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 59.67,
+      "e": 62.97,
+      "text": " なんでもいいよ、ゆみちゃんは何やりたいの、っていう人だったから。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 63.03,
+      "e": 63.99,
+      "text": " あー、はいはいはい。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 63.99,
+      "e": 84.39,
+      "text": " なんにも趣味もないまま生きてきて。で、娘が生まれたときに、初めて、なんか、趣味、娘みたいな、初めてできた趣味が、子育てみたいな感じで。で、えっと、娘が幼稚園に入ったときに、ぽっかり自分の時間が空いて、急に、なんか、あの、虚無感っていうか。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 84.45,
+      "e": 85.47,
+      "text": " うんうんうん。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 85.47,
+      "e": 92.37,
+      "text": " それまで24時間、娘趣味で生きてたのに、娘が幼稚園に行ってる間、私やることがないってなっちゃって。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 92.43,
+      "e": 93.27,
+      "text": " あー、なるほど。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 93.45,
+      "e": 100.59,
+      "text": " で、趣味がほしくて、カメラ昔から好きだったから、習ってみようと思って、最初習い始めたんですよ。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 100.71,
+      "e": 106.59,
+      "text": " へー、じゃあ、もうほんとにお仕事とかではなく、とりあえず、もう、娘の代わりの趣味を探すわけだね、みたいな。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 106.59,
+      "e": 120.69,
+      "text": " そう。あの、娘が今後大きくなっていったときに、えっと、私も子離れできるように、自分なりの生きがいを見つけとかないと、娘に依存しちゃって、やばい母親になると思って。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 120.81,
+      "e": 121.47,
+      "text": " なるほど。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 121.89,
+      "e": 127.11,
+      "text": " 趣味、あの、子どもをかわいく撮れるママのための一眼レフ講座に最初行きました。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 127.53,
+      "e": 132.81,
+      "text": " そうなんだ。じゃあ、最初はあれなの、その、お子さんを撮るのがメインでやってたって感じ？",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 132.81,
+      "e": 134.01,
+      "text": " あ、そうそうそうそう。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 134.01,
+      "e": 134.73,
+      "text": " あー、そうなんだ。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 135.03,
+      "e": 136.59,
+      "text": " そう、趣味我が子だから。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 136.65,
+      "e": 138.87,
+      "text": " 趣味我が子だから、よりかわいく。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 138.87,
+      "e": 139.41,
+      "text": " そうそうそう。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 139.41,
+      "e": 140.67,
+      "text": " 被写体も我が子みたいな。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 140.67,
+      "e": 141.75,
+      "text": " そこからは離れられて。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 141.75,
+      "e": 142.95,
+      "text": " あー、そっかそっかそっか。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 143.07,
+      "e": 143.61,
+      "text": " うんうん。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 143.67,
+      "e": 149.79,
+      "text": " そうなんだ。え、でも今は起業家さんの、えっと、写真が中心ってことで、どこでそれは転換機があったんですか。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 149.91,
+      "e": 174.27,
+      "text": " えっと、その、カメラ、その、最初ママのための講座に行ったときに、カメラ楽しいってなって、もっと、もっと上手になりたいって、こう、上級講座に進んでいくにつれて、この被写体が、こういう生徒同士で大人の女性になったときに、大人の女性の魅力を切り取るのってすごい楽しいなって思って。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 174.45,
+      "e": 175.11,
+      "text": " なるほど。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 175.47,
+      "e": 186.57,
+      "text": " で、自分自身も撮ってもらった写真を見て、その、自信がなかった私が、あ、なんかちょっと私かわいいんじゃないとか、あの、自信をもらえるのもいいなって思ったし。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 186.69,
+      "e": 187.65,
+      "text": " うんうんうん。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 187.65,
+      "e": 198.21,
+      "text": " 逆に、なんかちょっと髪の毛ボサボサだから、もうちょっと整えよって、意識が高まっていくのも、すごいすてきだから、大人の女性を撮りたい。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 198.27,
+      "e": 198.75,
+      "text": " うん。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 198.81,
+      "e": 202.35,
+      "text": " それを仕事にしたらいいじゃないかっていう感じでした。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 202.59,
+      "e": 212.25,
+      "text": " うんうん。なるほど。じゃあ、その被写体が大人の人に変わって、ま、練習というか、一緒に撮りっこして、そっから、なんか、大人の女性のすてきさをもっと引き出したい、みたいな。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 212.25,
+      "e": 213.45,
+      "text": " うんうん、そうなんですよ。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 213.45,
+      "e": 218.73,
+      "text": " そっかそっか。でも、そ、そっからまた、今度は起業家さん向けっていう感じに変わっていった、ですかね。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 218.91,
+      "e": 228.15,
+      "text": " そうですね。ちょうど、そのときに、写真の力ってすごい、写真を撮ることを仕事にしたいって思ったんだけれども。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 228.21,
+      "e": 228.69,
+      "text": " うんうん。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 228.69,
+      "e": 235.77,
+      "text": " 専業主婦だったから、専業主婦の私が、いきなり、今日からカメラマンですって言っても、お客さん絶対来ない。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 236.37,
+      "e": 238.77,
+      "text": " あー、ね、ちょっとね、接点もないしね。",
+      "who": "Hoshiyumi"
+    },
+    {
+      "spk": "1",
+      "s": 238.77,
+      "e": 239.07,
+      "text": " そうですね。",
+      "who": "Nozomi"
+    },
+    {
+      "spk": "2",
+      "s": 239.07,
+      "e": 239.55,
+      "text": " うんうんうん。",
+      "who": "Hoshiyumi"
+    }
+  ],
+  "runs": {
+    "croon": {
+      "latency": {
+        "ttfaSec": 2.0,
+        "headToVoiceP50Sec": 3.086,
+        "headToVoiceP95Sec": 10.622,
+        "endToVoiceP50Sec": 1.637,
+        "endToVoiceP95Sec": 2.187,
+        "driftSec": -0.24,
+        "tailOverrunSec": 19.52,
+        "nMatched": 108
+      },
+      "quality": {
+        "activeSec": 247.55,
+        "dbfsMedian": -16.4,
+        "dbfsStdev": 0.62,
+        "clipPpm": 0.0,
+        "microGaps": 128
+      },
+      "voiceAll": {
+        "segments": 100,
+        "ownCos": 0.2251,
+        "wrongShare": 0.05,
+        "dubBetweenCos": 0.2719,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 100,
+          "sameSideShare": 0.4
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 38,
+            "ownCos": 0.2315,
+            "f0MedianHz": 190.5
+          },
+          "Nozomi": {
+            "n": 62,
+            "ownCos": 0.2211,
+            "f0MedianHz": 200.0
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 83,
+        "ownCos": 0.2374,
+        "wrongShare": 0.036,
+        "dubBetweenCos": 0.2601,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 83,
+          "sameSideShare": 0.373
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 29,
+            "ownCos": 0.2426,
+            "f0MedianHz": 190.5
+          },
+          "Nozomi": {
+            "n": 54,
+            "ownCos": 0.2346,
+            "f0MedianHz": 200.0
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1285
+        },
+        "confidence_mean": 0.981,
+        "chars": 3825
+      },
+      "errors": 0
+    },
+    "gemini4": {
+      "latency": {
+        "ttfaSec": 2.33,
+        "bestLagSec": 2.3,
+        "headToVoiceP50Sec": 1.671,
+        "headToVoiceP95Sec": 3.454,
+        "endToVoiceP50Sec": -4.443,
+        "endToVoiceP95Sec": -0.1,
+        "driftSec": -0.35,
+        "tailOverrunSec": 3.42,
+        "nMatched": 27
+      },
+      "quality": {
+        "activeSec": 206.8,
+        "dbfsMedian": -18.9,
+        "dbfsStdev": 1.64,
+        "clipPpm": 0.0,
+        "microGaps": 114
+      },
+      "voiceAll": {
+        "segments": 27,
+        "ownCos": 0.0474,
+        "wrongShare": 0.63,
+        "dubBetweenCos": 0.9531,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 27,
+          "sameSideShare": 0.444
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 11,
+            "ownCos": 0.0861,
+            "f0MedianHz": 235.3
+          },
+          "Nozomi": {
+            "n": 16,
+            "ownCos": 0.0207,
+            "f0MedianHz": 222.2
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 23,
+        "ownCos": 0.0375,
+        "wrongShare": 0.652,
+        "dubBetweenCos": 0.9417,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 23,
+          "sameSideShare": 0.391
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 8,
+            "ownCos": 0.0868,
+            "f0MedianHz": 235.3
+          },
+          "Nozomi": {
+            "n": 15,
+            "ownCos": 0.0112,
+            "f0MedianHz": 222.2
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1186
+        },
+        "confidence_mean": 0.988,
+        "chars": 3659
+      },
+      "errors": 0
+    },
+    "openai": {
+      "latency": {
+        "ttfaSec": 2.3,
+        "bestLagSec": 2.1,
+        "headToVoiceP50Sec": 4.396,
+        "headToVoiceP95Sec": 6.441,
+        "endToVoiceP50Sec": -8.503,
+        "endToVoiceP95Sec": -2.232,
+        "driftSec": null,
+        "tailOverrunSec": 2.24,
+        "nMatched": 2
+      },
+      "quality": {
+        "activeSec": 159.75,
+        "dbfsMedian": -35.9,
+        "dbfsStdev": 2.98,
+        "clipPpm": 0.0,
+        "microGaps": 272
+      },
+      "voiceAll": {
+        "segments": 27,
+        "ownCos": 0.0533,
+        "wrongShare": 0.593,
+        "dubBetweenCos": 0.8868,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 27,
+          "sameSideShare": 0.407
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 11,
+            "ownCos": 0.1365,
+            "f0MedianHz": 200.0
+          },
+          "Nozomi": {
+            "n": 16,
+            "ownCos": -0.0039,
+            "f0MedianHz": 200.0
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 23,
+        "ownCos": 0.0396,
+        "wrongShare": 0.652,
+        "dubBetweenCos": 0.8708,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 23,
+          "sameSideShare": 0.348
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 8,
+            "ownCos": 0.1279,
+            "f0MedianHz": 200.0
+          },
+          "Nozomi": {
+            "n": 15,
+            "ownCos": -0.0074,
+            "f0MedianHz": 200.0
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1266
+        },
+        "confidence_mean": 0.98,
+        "chars": 3776
+      },
+      "errors": 0
+    },
+    "qwen": {
+      "latency": {
+        "ttfaSec": 3.91,
+        "bestLagSec": 1.1,
+        "headToVoiceP50Sec": 32.391,
+        "headToVoiceP95Sec": 131.056,
+        "endToVoiceP50Sec": 1.081,
+        "endToVoiceP95Sec": 3.107,
+        "driftSec": 0.97,
+        "tailOverrunSec": 41.37,
+        "nMatched": 23
+      },
+      "quality": {
+        "activeSec": 199.75,
+        "dbfsMedian": -26.9,
+        "dbfsStdev": 3.05,
+        "clipPpm": 0.0,
+        "microGaps": 89
+      },
+      "voiceAll": {
+        "segments": 90,
+        "ownCos": 0.1926,
+        "wrongShare": 0.167,
+        "dubBetweenCos": 0.7155,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 90,
+          "sameSideShare": 0.278
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 26,
+            "ownCos": 0.1395,
+            "f0MedianHz": 210.5
+          },
+          "Nozomi": {
+            "n": 64,
+            "ownCos": 0.2142,
+            "f0MedianHz": 210.5
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 68,
+        "ownCos": 0.1978,
+        "wrongShare": 0.088,
+        "dubBetweenCos": 0.6827,
+        "pitch": {
+          "midHz": 236.1,
+          "judged": 68,
+          "sameSideShare": 0.206
+        },
+        "perPerson": {
+          "Hoshiyumi": {
+            "n": 14,
+            "ownCos": 0.1693,
+            "f0MedianHz": 216.3
+          },
+          "Nozomi": {
+            "n": 54,
+            "ownCos": 0.2052,
+            "f0MedianHz": 210.5
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "en",
+        "languages": {
+          "en": 1290
+        },
+        "confidence_mean": 0.99,
+        "chars": 3935
+      },
+      "errors": 0
+    }
+  }
+}

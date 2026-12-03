@@ -1,0 +1,315 @@
+{
+  "candidate": "p2_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up] Fluent, synced intro for Nozomi, but at ~23-29s Hoshiyumi speaks in the exact same female voice as Nozomi, with Nozomi's overlapping 'Yes' fused inline."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[warm-up until 48.37s for Hoshiyumi] Rapid Q&A at 38-43s uses one identical voice, sounding like self-dialogue; hallucinated 'I've always been interested in people' at ~45s and literal 'setting a character' at ~52s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Strongest window due to long Nozomi monologue with clear, accurate translation and steady sync, though Hoshiyumi's 'I see' at ~60s uses the exact same voice and her 84.5s backchannel is omitted."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Nozomi's camera motivation and parenting fears translate well, but Hoshiyumi's turn at ~101-107s uses the same voice and reverses perspective ('replaced my daughter' instead of 'your daughter')."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 1,
+      "natural": 3,
+      "flow": 2,
+      "overall": 2,
+      "note": "[steady-state] Rapid 8-turn banter at 127-149s collapses into one voice with confusing merged 'I see'/'Yes' interjections, wrong perspective ('my subject is also my child' at ~140s), and dropped Nozomi turn at 140.7s."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Smoothly paced monologue, but mistranslates subject shift as 'when they became adults' at ~167s, and Hoshiyumi's 'I see' at ~175s blends into Nozomi's next sentence in the same voice."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 2,
+      "natural": 2,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Clear translation through 202s, but at ~203-210s Hoshiyumi speaks in Nozomi's voice with a major mistranslation ('we did tricks together' for 一緒に撮りっこして) and first-person error ('I wanted to bring out')."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Rapid turns at 212-220s ('That's right. I see... is that right? That's right.') all sound like one speaker; 220-236s housewife explanation is fluent and stays synced to 240s, ending with abrupt 'Yeah, yeah, yeah, yeah'."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "My name is, I'm a photographer. I live in Nagoya, and this year"
+    },
+    {
+      "origSec": 22.9,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Yes, thank you very much. Oh, so it's already been four years, No-chan."
+    },
+    {
+      "origSec": 27.0,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Or rather, is it only four years? It's amazing, you're so popular"
+    },
+    {
+      "origSec": 40.3,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. Was there any particular reason for that?"
+    },
+    {
+      "origSec": 42.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "The reason was, well, I've always been interested in people. I lacked confidence"
+    },
+    {
+      "origSec": 59.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Anything is fine. What do you want to do, Yumi-chan, was the kind"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So I lived my life without any hobbies, and then my daughter was born."
+    },
+    {
+      "origSec": 85.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Up until then I had been living 24 hours a day with my daughter"
+    },
+    {
+      "origSec": 93.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So I wanted a hobby. And I've always liked cameras, so I decided"
+    },
+    {
+      "origSec": 100.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "just to find a hobby that replaced my daughter, something like that."
+    },
+    {
+      "origSec": 106.6,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "My daughter was growing up, and I also wanted to be able to"
+    },
+    {
+      "origSec": 121.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So a hobby, a hobby for moms to take cute pictures of their children."
+    },
+    {
+      "origSec": 127.5,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. So at first was your main focus to take pictures of your children?"
+    },
+    {
+      "origSec": 136.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "My hobby is my child, even cuter."
+    },
+    {
+      "origSec": 143.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "But now you're mainly taking pictures of entrepreneurs, so where was the turning point?"
+    },
+    {
+      "origSec": 149.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "Well, at first, the camera, when I went to a course for moms"
+    },
+    {
+      "origSec": 175.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "and I also saw the pictures that were taken of me, and I"
+    },
+    {
+      "origSec": 187.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "And conversely, my hair was a bit messy, so I thought I should"
+    },
+    {
+      "origSec": 198.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And to do that, I should make it my job. That's how I felt."
+    },
+    {
+      "origSec": 202.6,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 2,
+      "heard": "it was like practice, or rather we did tricks together, and from there"
+    },
+    {
+      "origSec": 213.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. But then it changed to be for entrepreneurs, is that right?"
+    },
+    {
+      "origSec": 218.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "That's right. At that time, the power of photography was amazing, and taking pictures"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "But I was a full-time housewife, so as a full-time housewife, if I"
+    },
+    {
+      "origSec": 236.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Oh, I see. There's no connection. Yeah, yeah, yeah, yeah."
+    }
+  ],
+  "strengths": [
+    "Consistent real-time pacing and tight synchronization (~2-4s latency) across the full 240s clip with no runaway lag or end-of-clip cutoffs.",
+    "High utterance coverage: all 24 reference turns >= 2.0s are translated and audible.",
+    "Clear, intelligible American English delivery that translates most of Nozomi's longer monologues accurately and naturally (e.g., 0-22s, 64-100s, 106-127s, 219-236s)."
+  ],
+  "failures": [
+    "Total single-voice collapse: both Nozomi and Hoshiyumi are voiced by the exact same generic American female voice throughout all 240s, making speaker turns and backchannels ('I see', 'Yes', 'That's right') impossible to separate by voice.",
+    "No voice cloning to either original speaker (neither Nozomi's soft tone nor Hoshiyumi's deeper, huskier voice is preserved).",
+    "Repeated pronoun/perspective errors on Hoshiyumi's turns due to lack of speaker tracking: 'replaced my daughter' (~105s), 'my subject is also my child' (~140s), and 'I wanted to bring out' (~209s).",
+    "Notable mistranslations: 'we did tricks together' for 一緒に撮りっこして (~207s), hallucinated 'I've always been interested in people' (~45s), and 'when they became adults' for subjects changing to adult women (~167s).",
+    "Distracting loud breath-inhale artifacts before many phrases, plus omission of Nozomi's short turn at 140.7s."
+  ]
+}

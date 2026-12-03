@@ -1,0 +1,313 @@
+{
+  "candidate": "p1_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[warm-up: Nozomi steady-state from 25.45s, Hoshiyumi warm-up] Clean, steady ~3s lag through Nozomi's intro (minor awkward opening 'My name is, I'm a photographer' and 'this year' repetition), but when Hoshiyumi enters at ~26s she is spoken in the exact same female voice as Nozomi."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[mixed: Nozomi steady-state, Hoshiyumi warm-up until 48.37s] Rapid four-turn exchange at ~30-45s uses one identical voice, sounding like one person talking to herself; at ~48s Nozomi's false start 'hito...' is mistranslated as 'I've always been interested in people' followed by awkward 'setting a character' at ~53s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Hoshiyumi's 'I see.' at ~61s uses the exact same voice and merges seamlessly into Nozomi's 'Anything is fine. What do you want to do, Yumi-chan? was the kind of person I was'; Nozomi's monologue from ~66-90s is otherwise fluent, accurate, and smooth at ~3-4s lag."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Single-voice collapse causes severe perspective confusion at ~104-110s when Hoshiyumi speaks in Nozomi's voice and says 'a hobby that replaced my daughter' instead of 'your daughter'; smooth audio with ~3-4s lag and minor repetition ('try learning... started learning') at ~101s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 1,
+      "natural": 3,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Rapid back-and-forth from ~131-146s collapses completely into one voice with repeated wrong pronouns on Hoshiyumi's echoes ('My hobby is my child, even cuter. I see, so my subject is also my child') and drops Nozomi's short 140.7s turn; stiff split phrasing for DSLR course at ~125-130s."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Mostly Nozomi's monologue with steady ~3-4s lag, but includes clumsy 'advanced to an advanced course' at ~163s, mistranslation 'when they became adults' at ~170s (meaning when subjects shifted to adult women), and Hoshiyumi's 'I see.' merging seamlessly into Nozomi's sentence in the same voice at ~177s."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Nozomi's stretch through ~204s is clear (slightly vague 'my awareness increased' at ~195s for beauty consciousness), then speaker switch to Hoshiyumi at ~205s has zero voice change and produces a glaring mistranslation 'we did tricks together' (for taking photos of each other) around ~210s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Hoshiyumi's turn finishes with wrong first-person 'I wanted to bring out...' at ~212s followed by rapid same-voice switches ('That's right. I see... That's right.') through ~221s; Nozomi's housewife segment at ~221-236s is accurate and smooth, and Hoshiyumi closes cleanly in the same voice at ~237-239s with lag tightening to ~2s."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "My name is, I'm a photographer. I live in Nagoya, and this year..."
+    },
+    {
+      "origSec": 22.9,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Yes, thank you very much. Oh, so it's already been four years, No-chan?"
+    },
+    {
+      "origSec": 27.0,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Or rather, is it only four years? It's amazing. You're so popular..."
+    },
+    {
+      "origSec": 40.3,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. Was there any particular reason for that?"
+    },
+    {
+      "origSec": 42.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "The reason was, well, I've always been interested in people. I lacked confidence..."
+    },
+    {
+      "origSec": 59.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Anything is fine. What do you want to do, Yumi-chan? was the kind..."
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So I lived my life without any hobbies, and then my daughter was born."
+    },
+    {
+      "origSec": 85.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Up until then I had been living 24 hours a day with my daughter..."
+    },
+    {
+      "origSec": 93.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "So I wanted a hobby, and I've always liked cameras, so I decided..."
+    },
+    {
+      "origSec": 100.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "wasn't really for work, but just to find a hobby that replaced my daughter"
+    },
+    {
+      "origSec": 106.6,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "My daughter was growing up, and I also wanted to be able to..."
+    },
+    {
+      "origSec": 121.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "So a hobby, a hobby for moms to take cute pictures of their children."
+    },
+    {
+      "origSec": 127.5,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. So at first, was your main focus to take pictures of your children?"
+    },
+    {
+      "origSec": 136.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 3,
+      "heard": "My hobby is my child, even cuter."
+    },
+    {
+      "origSec": 143.7,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "But now you're mainly taking pictures of entrepreneurs, so where was the turning point?"
+    },
+    {
+      "origSec": 149.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Well, at first, the camera, when I went to a course for moms..."
+    },
+    {
+      "origSec": 175.5,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "and I also saw the pictures that were taken of me, and I..."
+    },
+    {
+      "origSec": 187.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "And conversely, my hair was a bit messy, so I thought I should fix..."
+    },
+    {
+      "origSec": 198.8,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And to do that, I should make it my job. That's how I felt."
+    },
+    {
+      "origSec": 202.6,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 2,
+      "heard": "I see. So the subject changed to adults... or rather we did tricks together..."
+    },
+    {
+      "origSec": 213.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I see. But then it changed to be for entrepreneurs, is that right?"
+    },
+    {
+      "origSec": 218.9,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "That's right. At that time, the power of photography was amazing..."
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Nozomi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "But I was a full-time housewife... customers definitely wouldn't come."
+    },
+    {
+      "origSec": 236.4,
+      "speaker": "Hoshiyumi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "Oh, I see. There's no connection. Yeah, yeah, yeah, yeah."
+    }
+  ],
+  "strengths": [
+    "Consistent, clean audio quality with steady ~2-4s latency, zero dropouts or distortion, and complete coverage of all 24 turns >= 2.0s through 240s.",
+    "Fluent, natural-sounding English delivery during extended single-speaker stretches (e.g., 66-100s and 221-236s), even accurately catching the nickname 'No-chan' at ~28s."
+  ],
+  "failures": [
+    "Complete single-voice collapse across the entire 240s clip: both Nozomi and Hoshiyumi are voiced by the exact same generic bright female voice, making speaker transitions indistinguishable and rapid exchanges (30-45s, 131-146s, 210-221s) sound like one person talking to herself.",
+    "No voice matching to either original speaker (neither Nozomi's soft tone nor Hoshiyumi's deeper, huskier voice is preserved) and noticeable repetitive synthetic inhale breaths between clauses.",
+    "Speaker-blind translation causes repeated pronoun/perspective errors on Hoshiyumi's turns ('replaced my daughter' at ~108s, 'my hobby is my child / my subject is also my child' at ~139-143s, 'I wanted to bring out' at ~212s).",
+    "Concrete mistranslations and hallucinations: 'I've always been interested in people' from a false start at ~48s, 'when they became adults' at ~170s, and 'we did tricks together' for taking photos of each other (torikko) at ~210s, plus dropping Nozomi's short 140.7s turn."
+  ]
+}

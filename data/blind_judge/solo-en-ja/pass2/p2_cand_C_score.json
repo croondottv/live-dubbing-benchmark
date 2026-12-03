@@ -1,0 +1,163 @@
+{
+  "candidate": "p2_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 2,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up until 26.53s, steady-state after] Dub starts around 4.5s in a deep male voice using feminine particles ('あるの'), then abruptly switches mid-sentence at ~17.5s ('何十年もの観測を') to a female voice matching LesleyOtt; translation is faithful aside from literal '地球観測衛星の群れ' and overly casual '〜の' endings, with steady ~3-4.5s lag."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[steady-state] Consistent female voice closely resembling LesleyOtt throughout; tail of prior sentence finishes cleanly at ~31.5s, and climate change segment (45.5-60s) is accurate and smooth with ~3.5-5s lag, though repetitive casual feminine endings ('1つなの', '言われてきたの') feel slightly informal for a scientist interview."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Voice consistency and pacing remain solid (lag drops to ~2.5-3s in the 80.9-89.5s wildfire segment, cutting off at 90s on 'それが' matching source cut-off), but two clear pronunciation glitches hurt clarity: '将来きることじゃないって' (~63s, missing 'お' in 起きること) and 'やまかじょって' (~84s for 山火事)."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 1.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "えーっと、多くの人は思ってるんだけど、NASAって宇宙を眺めてるってイメージでしょ？"
+    },
+    {
+      "origSec": 4.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "でも、NASAがやってる一番大事な任務の1つに、自分たちの地球を振り返って観測するっていうのがあるの。"
+    },
+    {
+      "origSec": 9.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "それで、NASAが持ってる地球観測衛星の群れが、何十年もの観測を可能にしてきたの。"
+    },
+    {
+      "origSec": 15.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "おかげで本当に理解できるの。地球が複雑で繋がり合った1つの仕組みとしてどう働いてるか、大気の質や"
+    },
+    {
+      "origSec": 21.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "雲、海の生産性がみんな繋がってるってこと。"
+    },
+    {
+      "origSec": 24.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "そういうのを私はよく考えるの。毎年この時期になるとね。"
+    },
+    {
+      "origSec": 41.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "ええ、残念なことに異常な天気、こういう極端な変化は、気候科学者たちが予測してきたことの1つなの。"
+    },
+    {
+      "origSec": 48.0,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "温室効果ガスの濃度が上がった結果、何十年も前から起きると言われてきたの。"
+    },
+    {
+      "origSec": 52.6,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "で、そういう極端な変化を見ると、毎年毎年、残念だけど、気候変動が"
+    },
+    {
+      "origSec": 58.8,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "将来きることじゃないって、また1つの証拠なの。もう今、毎日向き合ってる問題なの。"
+    },
+    {
+      "origSec": 80.9,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ええ、やまかじょってすごく複雑な話で、"
+    },
+    {
+      "origSec": 83.1,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "一般的には、たぶん見てる人の多くも知ってると思うけど、アメリカ西部で山火事の頻度が増えてるってこと。"
+    },
+    {
+      "origSec": 88.5,
+      "speaker": "LesleyOtt",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "増えてるってこと。それが"
+    }
+  ],
+  "strengths": [
+    "Once stabilized after ~17.5s, the female voice closely resembles LesleyOtt's pitch and timbre and stays completely consistent through 90s.",
+    "High semantic coverage across all 13 turns with no dropped clauses, clean audio quality, and controlled ~2.5-5s live lag that never snowballs."
+  ],
+  "failures": [
+    "Severe warm-up gender mismatch: ~4.5-17.5s is spoken in a deep male voice using feminine Japanese particles ('〜あるの'), then abruptly flips mid-sentence to a female voice at ~17.5s.",
+    "Two noticeable Japanese mispronunciations in steady-state: '将来きることじゃないって' (~63s, dropping 'お' in 起きること) and 'やまかじょって' (~84s instead of 山火事って).",
+    "Overly casual feminine register ('〜なの' / '〜の' on almost every sentence) and literal '地球観測衛星の群れ' feel unnatural for a NASA scientist interview."
+  ]
+}

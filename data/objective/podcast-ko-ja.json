@@ -1,0 +1,562 @@
+{
+  "clip": "podcast-ko-ja",
+  "durationSec": 240.0,
+  "people": [
+    "Didi",
+    "Taewoong"
+  ],
+  "origBetweenCos": 0.2262,
+  "origF0": {
+    "Didi": 210.5,
+    "Taewoong": 111.1
+  },
+  "steadyStateBoundarySec": {
+    "Didi": {
+      "fromSrcSec": 28.99
+    },
+    "Taewoong": {
+      "fromSrcSec": 31.99
+    }
+  },
+  "turns": [
+    {
+      "spk": "1",
+      "s": 0.45,
+      "e": 3.27,
+      "text": "반갑습니다. 오늘은 일하셨어요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 3.57,
+      "e": 5.85,
+      "text": " 아니요, 제가 요즘 일이 없어가지고.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 5.97,
+      "e": 6.45,
+      "text": " 아, 그래요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 6.69,
+      "e": 7.29,
+      "text": " 네, 일이 없어서요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 7.29,
+      "e": 9.51,
+      "text": " 지금 한국어 선생님 하고 계시는 거 맞나요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 9.87,
+      "e": 18.69,
+      "text": " 지금은 따로 수업을 하고 있진 않아요. 마지막 수업이 계약이, 그러니까 일 계약이 작년 7월에 끝나서.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 19.23,
+      "e": 19.59,
+      "text": " 아.",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 20.01,
+      "e": 25.41,
+      "text": " 네, 외국에 있다가 돌아와서 지금 딱히 정규 수업을 하고 있지는 않아요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 25.89,
+      "e": 29.01,
+      "text": " 한국어 선생님은 혹시 언제부터 하셨어요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 29.61,
+      "e": 44.97,
+      "text": " 자격을 딴 건 한 3년 전인가? 3년쯤 됐을 거예요. 네, 얼마 안 됐어요. 뭐 옛날부터 한국어 선생님이 되려고 준비했던 사람은 아니고, 그냥 어쩌다 보니까 하게 돼서 유튜브까지 하고 있네요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 45.51,
+      "e": 47.67,
+      "text": " 어쩌다 보니까가 어떻게 된 거예요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 49.35,
+      "e": 87.75,
+      "text": " 아, 어... 옛날에 20대 중반쯤 넘어갈 때 한창 뭐 해먹고 살지 고민을 많이 했었어요. 딱히 뭐 꿈도 없고 뭐 열정도 없고 뭐 많이 좋아하던 것 중에 하나가 여러 나라 다녀보고 새로운 곳 가보고 뭐 나랑 다른 사람들이랑 이야기해보고 그런 걸 좋아해서 그 외국에서 살면서 일을 할 수 있으면 참 좋겠다 싶어서 어떤 일이 있지 생각을 했는데 그 한국어 선생님은 한국인이 하기에 좀 쉬울 거라고 생각을 했어요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 89.37,
+      "e": 109.65,
+      "text": " 그리고 마침 이모가, 제 어머니의 여동생인 이모가 폴란드에서 한국어 선생님을 하고 계셨어요. 그때 여행을 가서 폴란드에서 이모가 어떻게 사는지 봤는데 어, 이거 내가 원하는 생활인데? 싶은 거예요. 그래서 그때부터",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 111.15,
+      "e": 116.01,
+      "text": " 공부를 열심히 해서 자격을 따고 수업을 하고 지금까지 왔네요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 116.61,
+      "e": 119.97,
+      "text": " 그 태웅? 태웅님이라고 불러도 될까요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 120.21,
+      "e": 122.79,
+      "text": " 네네, 어떻게 부르셔도 좋습니다.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 123.81,
+      "e": 132.39,
+      "text": " 태웅님은 외국에서 일하고 싶으신 건가요? 아니면 약간 세계를 돌아다니면서? 원하시는 나라가 있으세요? 가고 싶은 나라?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 132.69,
+      "e": 135.27,
+      "text": " 가고 싶은 나라는 없는데 한국어 선생님을",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 137.07,
+      "e": 162.87,
+      "text": " 해야겠다고 생각할 당시에는 뭐 2년은 2년, 1년 2년 정도는 어떤 나라에 있다가 또 뭐 1년 2년 정도는 또 다른 나라에 있다가 그렇게 인생이 길잖아요. 기니까 좀 호흡을 길게 가지고 뭐 이 나라 저 나라 좀 오랫동안 살아보면서 여러 나라를 돌아다녀 보고 싶었어요. 근데 그게 방글라데시에서 좀 힘든 경험을 많이 해서 그런가.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 163.05,
+      "e": 163.65,
+      "text": " 아, 진짜요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 163.95,
+      "e": 166.35,
+      "text": " 네, 좀 생각이 바뀌기도 하더라고요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 166.71,
+      "e": 170.67,
+      "text": " 타지 생활이 힘드셨나요? 아니면 일이 힘드셨나요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 171.09,
+      "e": 182.25,
+      "text": " 타지 생활이 좀 힘들었어요. 다른 문화나 그런 게 재밌는 부분도 많지만 안 맞는 부분이 좀 힘들 때도 있으니까.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 182.37,
+      "e": 185.49,
+      "text": " 어떤 게 안 좋았어요? 좋은 거나 안 좋은 거?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 186.15,
+      "e": 195.51,
+      "text": " 방글라데시가 이슬람 신자분들이 압도적으로 많은 나라라서 이슬람 율법상 돼지고기를 못 먹어요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 197.73,
+      "e": 208.41,
+      "text": " 그래서 제가 돼지고기를 막 평소에 좋아하던 사람은 아니었는데, 그러니까 막 엄청 좋아하던 사람은 아니었는데 못 먹는 게 있으니까 좀 힘들더라고요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 209.61,
+      "e": 211.23,
+      "text": " 아, 먹을 게.",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 211.53,
+      "e": 215.37,
+      "text": " 네, 먹을 게 좀 많이 달랐고 그리고",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 216.99,
+      "e": 222.39,
+      "text": " 그 나라는 12개월 중에 한 11개월이 여름인데.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 222.69,
+      "e": 223.17,
+      "text": " 아, 그래요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 223.47,
+      "e": 227.31,
+      "text": " 네. 근데 여름에 반바지를 밖에서 못 입더라고요.",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "1",
+      "s": 227.79,
+      "e": 228.45,
+      "text": " 아, 진짜요?",
+      "who": "Didi"
+    },
+    {
+      "spk": "2",
+      "s": 228.69,
+      "e": 233.91,
+      "text": " 네. 저는 몰랐는데 그렇더라고요. 다리를 그렇게 드러내면 안 된다라고 해서",
+      "who": "Taewoong"
+    },
+    {
+      "spk": "2",
+      "s": 235.41,
+      "e": 239.55,
+      "text": " 외국인도 좀 못 입게 해서 그 더위를 좀.",
+      "who": "Taewoong"
+    }
+  ],
+  "runs": {
+    "croon": {
+      "latency": {
+        "ttfaSec": 3.07,
+        "headToVoiceP50Sec": 3.522,
+        "headToVoiceP95Sec": 7.664,
+        "endToVoiceP50Sec": 1.606,
+        "endToVoiceP95Sec": 2.218,
+        "driftSec": -0.13,
+        "tailOverrunSec": 3.85,
+        "nMatched": 80
+      },
+      "quality": {
+        "activeSec": 179.55,
+        "dbfsMedian": -16.2,
+        "dbfsStdev": 0.58,
+        "clipPpm": 0.0,
+        "microGaps": 79
+      },
+      "voiceAll": {
+        "segments": 73,
+        "ownCos": 0.5236,
+        "wrongShare": 0.041,
+        "dubBetweenCos": 0.2153,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 73,
+          "sameSideShare": 0.945
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 18,
+            "ownCos": 0.4327,
+            "f0MedianHz": 246.3
+          },
+          "Taewoong": {
+            "n": 55,
+            "ownCos": 0.5533,
+            "f0MedianHz": 111.1
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 61,
+        "ownCos": 0.5751,
+        "wrongShare": 0.016,
+        "dubBetweenCos": 0.2011,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 61,
+          "sameSideShare": 0.984
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 13,
+            "ownCos": 0.5529,
+            "f0MedianHz": 222.2
+          },
+          "Taewoong": {
+            "n": 48,
+            "ownCos": 0.5811,
+            "f0MedianHz": 108.8
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1150
+        },
+        "confidence_mean": 0.986,
+        "chars": 1365
+      },
+      "errors": 0
+    },
+    "gemini4": {
+      "latency": {
+        "ttfaSec": 2.59,
+        "bestLagSec": 2.7,
+        "headToVoiceP50Sec": 2.291,
+        "headToVoiceP95Sec": 4.319,
+        "endToVoiceP50Sec": -2.22,
+        "endToVoiceP95Sec": 0.164,
+        "driftSec": -1.04,
+        "tailOverrunSec": 3.35,
+        "nMatched": 27
+      },
+      "quality": {
+        "activeSec": 180.85,
+        "dbfsMedian": -16.5,
+        "dbfsStdev": 1.69,
+        "clipPpm": 0.0,
+        "microGaps": 100
+      },
+      "voiceAll": {
+        "segments": 28,
+        "ownCos": 0.2448,
+        "wrongShare": 0.643,
+        "dubBetweenCos": 0.9313,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 27,
+          "sameSideShare": 0.333
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 9,
+            "ownCos": 0.3488,
+            "f0MedianHz": 210.5
+          },
+          "Taewoong": {
+            "n": 19,
+            "ownCos": 0.1955,
+            "f0MedianHz": 200.0
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 21,
+        "ownCos": 0.2259,
+        "wrongShare": 0.667,
+        "dubBetweenCos": 0.9236,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 20,
+          "sameSideShare": 0.3
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 6,
+            "ownCos": 0.299,
+            "f0MedianHz": 200.0
+          },
+          "Taewoong": {
+            "n": 15,
+            "ownCos": 0.1967,
+            "f0MedianHz": 190.5
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1222
+        },
+        "confidence_mean": 0.981,
+        "chars": 1522
+      },
+      "errors": 0
+    },
+    "openai": {
+      "latency": {
+        "ttfaSec": 5.41,
+        "bestLagSec": 5.1,
+        "headToVoiceP50Sec": 5.16,
+        "headToVoiceP95Sec": 6.52,
+        "endToVoiceP50Sec": 1.197,
+        "endToVoiceP95Sec": 2.94,
+        "driftSec": -0.89,
+        "tailOverrunSec": 5.71,
+        "nMatched": 28
+      },
+      "quality": {
+        "activeSec": 145.55,
+        "dbfsMedian": -27.8,
+        "dbfsStdev": 3.49,
+        "clipPpm": 0.0,
+        "microGaps": 67
+      },
+      "voiceAll": {
+        "segments": 28,
+        "ownCos": 0.1659,
+        "wrongShare": 0.214,
+        "dubBetweenCos": 0.7224,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 28,
+          "sameSideShare": 0.75
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 9,
+            "ownCos": 0.1215,
+            "f0MedianHz": 181.8
+          },
+          "Taewoong": {
+            "n": 19,
+            "ownCos": 0.1869,
+            "f0MedianHz": 148.1
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 21,
+        "ownCos": 0.1587,
+        "wrongShare": 0.19,
+        "dubBetweenCos": 0.6852,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 21,
+          "sameSideShare": 0.762
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 6,
+            "ownCos": 0.1267,
+            "f0MedianHz": 188.9
+          },
+          "Taewoong": {
+            "n": 15,
+            "ownCos": 0.1715,
+            "f0MedianHz": 137.9
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1144
+        },
+        "confidence_mean": 0.978,
+        "chars": 1396
+      },
+      "errors": 0
+    },
+    "qwen": {
+      "latency": {
+        "ttfaSec": 2.77,
+        "bestLagSec": 2.8,
+        "headToVoiceP50Sec": 5.403,
+        "headToVoiceP95Sec": 88.084,
+        "endToVoiceP50Sec": 0.206,
+        "endToVoiceP95Sec": 2.849,
+        "driftSec": 2.08,
+        "tailOverrunSec": 15.28,
+        "nMatched": 28
+      },
+      "quality": {
+        "activeSec": 162.45,
+        "dbfsMedian": -25.6,
+        "dbfsStdev": 2.41,
+        "clipPpm": 0.0,
+        "microGaps": 54
+      },
+      "voiceAll": {
+        "segments": 87,
+        "ownCos": 0.5635,
+        "wrongShare": 0.138,
+        "dubBetweenCos": 0.5024,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 87,
+          "sameSideShare": 0.862
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 21,
+            "ownCos": 0.4819,
+            "f0MedianHz": 210.5
+          },
+          "Taewoong": {
+            "n": 66,
+            "ownCos": 0.5895,
+            "f0MedianHz": 102.6
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 67,
+        "ownCos": 0.5748,
+        "wrongShare": 0.134,
+        "dubBetweenCos": 0.4912,
+        "pitch": {
+          "midHz": 160.8,
+          "judged": 67,
+          "sameSideShare": 0.866
+        },
+        "perPerson": {
+          "Didi": {
+            "n": 16,
+            "ownCos": 0.4904,
+            "f0MedianHz": 200.0
+          },
+          "Taewoong": {
+            "n": 51,
+            "ownCos": 0.6013,
+            "f0MedianHz": 103.9
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1244
+        },
+        "confidence_mean": 0.988,
+        "chars": 1528
+      },
+      "errors": 0
+    }
+  }
+}

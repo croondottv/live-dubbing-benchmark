@@ -1,76 +1,91 @@
-# Live Multi-Speaker Video Dubbing Benchmark (2026-12)
+# Live Multi-Speaker Dubbing Benchmark (CC-BY / Public Domain Audio)
 
-Single-pass audio benchmark comparing four real-time video dubbing systems on **4 public two-speaker YouTube videos** (31 minutes total, 59 30-second evaluation windows, 273 to 280 spoken lines across 4 language pairs):
+A verifiable, audio-bundled benchmark comparing real-time speech-to-speech translation systems on **two-speaker conversations** (4 language pairs, 16 minutes) plus a **single-speaker control clip** (NASA Public Domain, 90 seconds).
 
-- **CROON** (iOS real-time video dubbing app; measured 2026-11-29 in production settings)
-- **Gemini 4 Live Translate** (released 2026-12-02; measured 2026-12-03)
-- **GPT Realtime Translate** (measured 2026-11-29)
-- **Qwen 3.8 LiveTranslate** (measured 2026-11-29)
-- *(Reference: Gemini 3.5 Live, measured 2026-11-29, included in `results.csv`)*
+All four systems (**CROON**, **Gemini 4 Live Translate (Paid)**, **GPT Realtime Translate**, and **Qwen 3.8 LiveTranslate**) were streamed the exact same real-time audio on **2026-12-03** with zero retries. Because every source clip is **CC-BY 3.0** or **Public Domain**, you can listen to all original and dubbed tracks directly in [`audio/excerpts/`](./audio/excerpts/) and [`audio/full/`](./audio/full/) or interactively at [croon.tv/en/benchmark](https://croon.tv/en/benchmark).
 
-Summary charts and FAQ are hosted at [croon.tv/en/benchmark](https://croon.tv/en/benchmark). *(Note: copyrighted source YouTube clips and dubbed audio files are not redistributed in this repository; public YouTube video IDs and exact timestamps are listed below.)*
+## Key Takeaway (Read Both Tables Together)
 
-*Disclosure: This benchmark was run and published by the developer of [CROON](https://croon.tv/en/). All source YouTube video IDs, time ranges, scoring rubric, raw scores, and CROON's own observed failure modes are documented below so the evaluation scope and limitations are transparent.*
+1. **On a single speaker (`solo-en-ja`, NASA 90s)**, end-to-end S2S models work well and are noticeably faster: **Gemini 4 Paid** scored highest on full-clip blind listenability (**3.56/5**) and lowest median latency (**1.65s** vs CROON **7.45s**).
+2. **On two-speaker conversations (4 clips, 16 min)**, single-speaker S2S models collapse both speakers into one voice (Gemini 4 `who = 1.00/5`, ECAPA between-speaker similarity `0.872`) or accumulate heavy lag (Qwen 3.8 mean tail overrun **48.05s**, up to 117s on a 4-minute clip). **CROON** ranked #1 on blind listenability in all 4 two-speaker clips (**3.97 +/- 0.11** full / **4.10** steady-state) while keeping speaker separation tight (ECAPA `betweenCos` **0.229** full / **0.201** steady-state).
 
-## Why we ran this benchmark
+## 1. Two-Speaker Conversations (4 Clips, 16 Minutes Total)
 
-Most live-translation demos test one clean voice speaking into a microphone. Real YouTube videos, podcasts, interviews, and livestreams usually have **two or more people interrupting each other** over background sound.
+Both **Full clip (0s-240s, including warm-up)** and **Steady-state (after initial voice lock)** are shown. Blind scores are means across **3 shuffled passes** (48 blind evaluations on the 4 duo clips; raw JSON in [`data/blind_judge/`](./data/blind_judge/)).
 
-When a single-voice speech-to-speech model dubs a two-speaker conversation, two failure modes show up quickly:
+| Metric | CROON | Gemini 4 Paid | GPT Realtime | Qwen 3.8 |
+|---|---:|---:|---:|---:|
+| **Blind listenability, full clip (1-5, mean +/- SD)** | **3.97 +/- 0.11** | 2.29 +/- 0.07 | 2.73 +/- 0.17 | 3.10 +/- 0.15 |
+| **Blind listenability, steady-state (1-5)** | **4.10** | 2.32 | 2.73 | 3.12 |
+| **Speaker distinguishability `who` (1-5)** | **4.47** | 1.00 | 2.71 | 4.27 |
+| **Voice similarity, full / steady (1-5)** | **3.55 / 3.97** | 1.73 / 1.72 | 2.25 / 2.27 | 2.97 / 3.08 |
+| **Translation accuracy (1-5)** | **4.72** | 4.39 | 4.26 | 4.55 |
+| **Continuity / flow (1-5)** | **4.48** | 3.59 | 3.58 | 2.88 |
+| **Wrong-speaker utterances, full / steady (lower is better)** | 5.0 / **1.0** (of 82 / 63) | 45.0 / 33.0 | 15.7 / 10.7 | **4.0** / 3.0 |
+| **[Objective] First audio TTFA (sec, lower is faster)** | 2.84s | **2.04s** | 2.92s | 3.80s |
+| **[Objective] Turn-start to voice p50 (sec, lower is faster)** | 4.22s | **1.56s** | 4.50s | 75.58s |
+| **[Objective] Tail overrun / drift (sec, lower is better)** | 8.30s | **3.90s** | 5.02s | 48.05s |
+| **[Objective] ECAPA speaker separation `betweenCos` (lower is better)** | **0.229 / 0.201** | 0.872 / 0.899 | 0.685 / 0.658 | 0.497 / 0.539 |
+| **[Objective] ECAPA wrong-speaker share, full / steady (lower is better)** | **4.3% / 2.2%** | 61.1% / 59.4% | 49.1% / 49.5% | 11.1% / 10.3% |
 
-1. **Speaker collapse**: both speakers get read in the same voice (or randomly flip gender mid-dialogue), so listeners lose track of who is talking.
-2. **Latency drift**: translation output gradually falls behind the video until dubbed audio runs 1 to 2+ minutes past the end of the clip.
+## 2. Single-Speaker Control Baseline (`solo-en-ja`, NASA Public Domain, 90s)
 
-We wanted an apples-to-apples test on 4 full-length two-speaker conversations spanning 4 different language pairs and speaker-gender combinations.
+Included so readers can see how single-speaker S2S models perform on their intended workload before evaluating two-speaker conversations:
 
-## Test clips (31 minutes total)
+| Metric | CROON | Gemini 4 Paid | GPT Realtime | Qwen 3.8 |
+|---|---:|---:|---:|---:|
+| **Blind listenability, full / steady (1-5)** | 3.33 / **3.67** | **3.56** / 3.33 | 2.22 / 2.17 | 2.89 / 2.83 |
+| **Voice similarity, full / steady (1-5)** | **3.54 / 4.00** | 3.00 / 3.00 | 1.05 / 1.10 | 2.18 / 2.33 |
+| **[Objective] First audio TTFA (sec)** | 2.44s | 1.98s | **1.13s** | 3.03s |
+| **[Objective] Turn-start to voice p50 (sec)** | 7.45s | **1.65s** | 8.35s | 73.37s |
+| **[Objective] Tail overrun (sec)** | 5.31s | **4.42s** | 5.93s | 7.00s |
 
-| Clip key | Source YouTube video | Language pair | Evaluated range | Duration | Speakers |
-|---|---|---|---|---:|---|
-| `film` | The Break-Up (`xj7sYdMEKec`) | English -> Japanese | `0:04` to `4:21` | 257 s | Female + Male |
-| `talk` | YOU x Kayoko Okubo (`zJ8Jfx_GzbY`) | Japanese -> English | `0:30` to `9:30` | 540 s | Female + Female |
-| `variety` | Lee Young-ji x Jin (`wlmKkCKu7H4`) | Korean -> Japanese | `4:30` to `13:30` | 540 s | Female + Male |
-| `sports` | Casillas x Pique (`1zX4BJDAJsc`) | Spanish -> English | `1:00` to `10:00` | 540 s | Male + Male |
+## 3. Where CROON Itself Failed (Honest Limitations)
 
-## Overall results (4-clip average / total)
+We deliberately kept full-clip scores (including warm-up) and bundled audio excerpts of CROON's own failures:
 
-All systems received the exact same single-pass audio stream. Dubbed output was mixed over the original audio at `-18 dB` and evaluated blind across 59 30-second windows and 273 to 280 speaker utterances (1 to 5 scale, higher is better except speaker mix-ups).
+1. **Slower start-of-turn latency than Gemini 4**: Across all 5 clips, Gemini 4 Paid began speaking translated audio faster (`1.56s` p50 on duo clips vs CROON `4.22s`, and `1.65s` vs `7.45s` on the 90s single-speaker clip).
+2. **First 20-40s warm-up voice switches**: Before enough clean speech accumulates for each speaker, CROON's initial placeholder voice occasionally chose the wrong gender before switching to the matched voice:
+   - Listen: [`audio/excerpts/croon_failure_warmup_es_en_25-45s.mp3`](./audio/excerpts/croon_failure_warmup_es_en_25-45s.mp3) (male speaker Fernando briefly voiced as female at 29-39s before locking in)
+   - Listen: [`audio/excerpts/croon_failure_warmup_ja_en_20-40s.mp3`](./audio/excerpts/croon_failure_warmup_ja_en_20-40s.mp3) (female speaker Hoshiyumi briefly voiced as male at 23-34s before switching)
+   - On `solo-en-ja`, this warm-up switch at ~18s caused CROON to score lower than Gemini 4 on full-clip listenability (`3.33` vs `3.56`).
+3. **19.5s tail overrun on `talk-ja-en`**: At strict 1x playback speed without catch-up acceleration, Japanese-to-English word expansion pushed CROON's tail 19.5s past the 240s mark (vs Gemini 4 at 3.4s).
+4. **Minor translation and pronunciation slips**: Examples flagged by blind evaluators include opening word mishearing (`"Parts"` -> `"広場"` in `tech-en-ja`), Kanji reading (`"方眼紙"` misread twice in `tech-en-ja`), and overly casual sentence endings in `solo-en-ja`.
 
-| Metric | CROON | Gemini 4 Live Translate | GPT Realtime | Qwen 3.8 LiveTranslate | Ref: Gemini 3.5 |
-|---|---:|---:|---:|---:|---:|
-| **Listenability (1 to 5)** | **4.22** | 2.39 | 1.97 | 1.54 | 1.63 |
-| **Voice similarity (1 to 5)** | **3.83** | 2.11 | 2.00 | 2.72 | 1.51 |
-| **Translation accuracy (1 to 5)** | **4.69** | 4.39 | 4.09 | 4.55 | 3.93 |
-| **Continuity / flow (1 to 5)** | **4.83** | 2.83 | 2.41 | 1.22 | 2.83 |
-| **Wrong-speaker utterances (lower is better)** | **2 / 280** | 132 / 276 | 63 / 273 | 48 / 273 | 71 / 276 |
+## 4. Test Clips & Bundled Audio
 
-Full per-clip rows are in [`results.csv`](./results.csv).
+| Clip | Language Pair | Speakers | License | Excerpt (26-30s) | Full Clip |
+|---|---|---|---|---|---|
+| `tech-en-ja` | EN -> JA | F + M (Cassie, Jake) | CC-BY 3.0 | [`orig`](./audio/excerpts/tech-en-ja_orig.mp3) / [`croon`](./audio/excerpts/tech-en-ja_croon.mp3) / [`gemini4`](./audio/excerpts/tech-en-ja_gemini4.mp3) / [`openai`](./audio/excerpts/tech-en-ja_openai.mp3) / [`qwen`](./audio/excerpts/tech-en-ja_qwen.mp3) | [`audio/full/`](./audio/full/) |
+| `talk-ja-en` | JA -> EN | F + F (Nozomi, Hoshiyumi) | CC-BY 3.0 | [`orig`](./audio/excerpts/talk-ja-en_orig.mp3) / [`croon`](./audio/excerpts/talk-ja-en_croon.mp3) / [`gemini4`](./audio/excerpts/talk-ja-en_gemini4.mp3) / [`openai`](./audio/excerpts/talk-ja-en_openai.mp3) / [`qwen`](./audio/excerpts/talk-ja-en_qwen.mp3) | [`audio/full/`](./audio/full/) |
+| `podcast-ko-ja` | KO -> JA | F + M (Didi, Taewoong) | CC-BY 3.0 | [`orig`](./audio/excerpts/podcast-ko-ja_orig.mp3) / [`croon`](./audio/excerpts/podcast-ko-ja_croon.mp3) / [`gemini4`](./audio/excerpts/podcast-ko-ja_gemini4.mp3) / [`openai`](./audio/excerpts/podcast-ko-ja_openai.mp3) / [`qwen`](./audio/excerpts/podcast-ko-ja_qwen.mp3) | [`audio/full/`](./audio/full/) |
+| `interview-es-en` | ES -> EN | M + M (JuanJose, Fernando) | CC-BY 3.0 | [`orig`](./audio/excerpts/interview-es-en_orig.mp3) / [`croon`](./audio/excerpts/interview-es-en_croon.mp3) / [`gemini4`](./audio/excerpts/interview-es-en_gemini4.mp3) / [`openai`](./audio/excerpts/interview-es-en_openai.mp3) / [`qwen`](./audio/excerpts/interview-es-en_qwen.mp3) | [`audio/full/`](./audio/full/) |
+| `solo-en-ja` | EN -> JA | Solo F (NASA Lesley Ott) | Public Domain | [`orig`](./audio/excerpts/solo-en-ja_orig.mp3) / [`croon`](./audio/excerpts/solo-en-ja_croon.mp3) / [`gemini4`](./audio/excerpts/solo-en-ja_gemini4.mp3) / [`openai`](./audio/excerpts/solo-en-ja_openai.mp3) / [`qwen`](./audio/excerpts/solo-en-ja_qwen.mp3) | [`audio/full/`](./audio/full/) |
 
-## Per-clip highlights
+Full attribution details: [`sources/ATTRIBUTION.md`](./sources/ATTRIBUTION.md).
 
-- **`film` (`en -> ja`, 257 s, F+M)**: CROON scored `4.12` listenability (`0` wrong-speaker lines). Gemini 4 (`2.00`) read both male and female lines in one male voice for most of `50s to 225s` (`16` wrong-speaker lines). GPT Realtime (`1.38`) collapsed both speakers into one rushed female voice with severe distortion in emotional scenes. Qwen 3.8 (`1.50`) drifted to 2+ minutes behind the video by the end.
-- **`talk` (`ja -> en`, 540 s, F+F)**: CROON scored `4.18` listenability (`1` wrong-speaker line). Gemini 4 (`2.24`, `49` wrong-speaker lines) read both women in a single female voice throughout, making banter hard to follow. Qwen 3.8 (`1.24`) accumulated 2m40s+ latency drift.
-- **`variety` (`ko -> ja`, 540 s, F+M)**: CROON scored `4.06` listenability (`1` wrong-speaker line). Gemini 4 (`1.94`, `60` wrong-speaker lines) read both the female host and male guest in one female voice. GPT Realtime (`1.47`) flipped the female host to a male voice across more than half of the windows.
-- **`sports` (`es -> en`, 540 s, M+M)**: CROON scored `4.47` listenability (`0` wrong-speaker lines). Gemini 4 (`3.18`) kept latency tight and translation clear (`4.32`), but used one identical male voice for both speakers plus mid-roll ad reads.
+## 5. Reproduce This Benchmark
 
-## Where CROON itself failed (honest limitations)
+```bash
+# 1. Fetch CC-BY / Public Domain source clips and extract identical segments
+bash scripts/fetch_sources.sh work/sources
 
-We documented every recurring failure mode observed in CROON's own outputs:
+# 2. Stream any clip to Gemini 4 Live Translate, GPT Realtime, or Qwen 3.8 with your own API key
+GEMINI_API_KEY=... node scripts/run_rivals.mjs \
+  --provider gemini4 --audio work/sources/clips/tech-en-ja.wav --src en --target ja --out work/runs/tech-en-ja/gemini4
 
-1. **Pronoun / register drift in `film` (`en -> ja`)**: In 6 of 19 lines for the female character during an argument, Japanese output slipped into masculine first-person register (`ore` / rough endings) when speaker-gender hints were omitted from translation context.
-2. **Omitted-subject mix-ups in `talk` (`ja -> en`)**: Japanese frequently omits `I` and `you`; CROON occasionally inverted them in rapid banter and had a few literal mistranslations on idiomatic expressions.
-3. **First ~40-second warm-up switch (`variety` & `sports`)**: While CROON is still collecting enough clean speech to lock in each speaker's voice, a speaker can briefly transition from an initial placeholder voice to their matched voice (for example `41s to 59s` in `variety` and `31s to 45s` in `sports`).
-4. **Methodology caveats**:
-   - Provisional single-pass measurement (one run per clip per system, no multi-seed averaging).
-   - CROON, GPT Realtime, Qwen 3.8, and Gemini 3.5 were run on `2026-11-29`; Gemini 4 Live Translate was run on `2026-12-03` on the exact same 4 clips and rubric.
-   - Scores were assigned blind by an automated multimodal audio judge (Gemini 4 Neon high) over `-18 dB` mixed 30-second windows, not a large human MOS panel. Because the source videos are third-party copyrighted YouTube clips, raw dubbed audio is not bundled here; adding anonymized human listening tests and reproducible evaluation scripts is planned as the next step.
+# 3. Run open-source SpeechBrain ECAPA + F0 + latency measurement
+python3 scripts/measure_objective.py \
+  --orig work/sources/clips/tech-en-ja.wav \
+  --dub work/runs/tech-en-ja/gemini4/timeline.wav \
+  --meta work/runs/tech-en-ja/gemini4/meta.json \
+  --turns data/objective/tech-en-ja.json
+```
 
-## Files
-
-- `results.csv`: Per-clip and aggregate scores for all 5 tested systems across all 4 clips.
+All blind evaluation prompts (`prompts/blind_evaluation_prompt.txt`), anonymization maps, and all 60 raw JSON evaluations (`data/blind_judge/`) are included. See [`methodology.md`](./methodology.md) for full details.
 
 ## Links
 
-- Benchmark summary page: [https://croon.tv/en/benchmark](https://croon.tv/en/benchmark)
-- CROON overview: [https://croon.tv/en/](https://croon.tv/en/)
-- App Store (iOS 26+): [https://apps.apple.com/app/id6799599735](https://apps.apple.com/app/id6799599735)
+- Interactive audio comparison & benchmark report: [https://croon.tv/en/benchmark](https://croon.tv/en/benchmark)
+- CROON for iPhone, iPhone Duo, and iPad (60 recognition languages, 82 dubbing languages): [https://croon.tv/en/](https://croon.tv/en/)
+- App Store: [https://apps.apple.com/app/id6799599735](https://apps.apple.com/app/id6799599735)

@@ -1,0 +1,170 @@
+{
+  "candidate": "p1_cand_A",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 2,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[warm-up; JuanJose steady-state at 25.57s] Clipped, staccato opening at 2-4s ('At we could then discuss') before settling into a clean, younger British male voice that does not resemble JuanJose's deeper older voice; accurate translation with ~3-4s lag and brief pauses before 'their anger' and 'harsh, frequent'."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up; Fernando steady-state at 54.55s] Complete single-voice collapse at the ~32s speaker switch from JuanJose to Fernando - both use the exact same British male voice with only an abrupt volume spike on 'Yes!'; English translation is fluent and accurate."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 5,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Accurate, idiomatic translation ('anxiolytics', 'antidepressants', 'sadness from a breakup'), but complete single-voice collapse again at ~89s when JuanJose takes over ('Well, my view completely agrees with yours') in the exact same voice as Fernando."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Faithful psychiatric terminology ('psychotic disorder', 'cognitive basis'), but remains in the undifferentiated shared voice and suffers choppy mid-clause pauses and slight volume/prosody shifts between segments at 94-115s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Smooth, accurate monologue translation of schizophrenia symptoms and medication need (omits rhetorical 'Why?' at ~146s; renders 'impasividad' as 'passivity'), with steady ~4s lag but still in the generic shared voice."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 5,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Very natural, idiomatic English ('sometimes we're well, and sometimes we're distressed'); clean audio quality, though lag drifts from ~4s toward ~6s by 176s and the voice remains completely generic."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Nails technical phrasing ('selective serotonin reuptake inhibitors') with a minor redundant addition ('of many years ago, 30 or 40 years ago'), but lag widens to ~6-8s with a ~4s mid-sentence gap around 195-204s followed by faster catch-up delivery."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 2,
+      "note": "[steady-state] Rushed catch-up pacing through 210-238s and total single-voice collapse across two speaker switches: JuanJose to Fernando at ~227s ('instead our emotions manage us. And that's important...') and Fernando to JuanJose's abrupt 'Of course!' at ~239s."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "At we could then discuss these people who fall into deep depression"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Yes, you've clearly separated two parts. One part is the normal situations in life"
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "and it's not bad to have emotions, it's not bad to cry"
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "I don't know if you also have a similar perception to mine"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "a lot of people are going through exam periods, and to control that anxiety"
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my view completely agrees with yours. Let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry is a branch of medicine, very important and indispensable, fundamental"
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "And that's important in interpersonal relationships too. But from your point of view"
+    }
+  ],
+  "strengths": [
+    "High translation accuracy and completeness across all 8 turns, including domain-specific medical terms such as 'anxiolytics', 'psychotic disorder', 'cognitive disturbances', and 'selective serotonin reuptake inhibitors'.",
+    "Natural, fluent, idiomatic English phrasing throughout almost the entire 240-second recording.",
+    "Clean, distortion-free synthesized speech with no major dropouts or dropped turns."
+  ],
+  "failures": [
+    "Complete single-voice collapse: both the older Latin American psychiatrist (JuanJose) and the younger Castilian Spanish interviewer (Fernando) are dubbed in the exact same generic British male voice, making speaker switches at ~32s, ~89s, ~227s, and ~239s indistinguishable by voice.",
+    "No voice cloning or speaker-identity match to either original speaker (neither age, timbre, nor persona contrasts are preserved).",
+    "Clipped, staccato opening at 2-4s ('At we could then discuss') and choppy mid-clause pauses with volume/prosody shifts across TTS chunks at 94-115s.",
+    "Latency widens to ~6-8s around 180-205s with a noticeable ~4s mid-sentence gap at 195-204s, followed by rushed catch-up pacing during 210-238s."
+  ]
+}

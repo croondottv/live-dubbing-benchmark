@@ -1,0 +1,111 @@
+[
+  {
+    "key": "tech-en-ja",
+    "pair": "en->ja",
+    "srcLang": "en",
+    "targetLang": "ja",
+    "speakersType": "Female + Male",
+    "speakers": [
+      "Cassie",
+      "Jake"
+    ],
+    "isDuo": true,
+    "title": "Demystifyingish SVG paths | HTTP 203",
+    "author": "Chrome for Developers (Google)",
+    "url": "https://www.youtube.com/watch?v=9qen5CKjUe8",
+    "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+    "fromSec": 60,
+    "toSec": 300,
+    "durationSec": 240,
+    "excerptFromSec": 80,
+    "excerptDurSec": 28,
+    "retrievedAt": "2026-12-03"
+  },
+  {
+    "key": "talk-ja-en",
+    "pair": "ja->en",
+    "srcLang": "ja",
+    "targetLang": "en",
+    "speakersType": "Female + Female",
+    "speakers": [
+      "Nozomi",
+      "Hoshiyumi"
+    ],
+    "isDuo": true,
+    "title": "Mirai History Interview with Nozomi Kito",
+    "author": "Hoshiyumi Channel",
+    "url": "https://www.youtube.com/watch?v=0XuIyg2mi4E",
+    "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+    "fromSec": 30,
+    "toSec": 270,
+    "durationSec": 240,
+    "excerptFromSec": 85,
+    "excerptDurSec": 30,
+    "retrievedAt": "2026-12-03"
+  },
+  {
+    "key": "podcast-ko-ja",
+    "pair": "ko->ja",
+    "srcLang": "ko",
+    "targetLang": "ja",
+    "speakersType": "Female + Male",
+    "speakers": [
+      "Didi",
+      "Taewoong"
+    ],
+    "isDuo": true,
+    "title": "Natural Korean Conversation with Taewoong (Part 1)",
+    "author": "Didi's Korean Culture Podcast",
+    "url": "https://www.youtube.com/watch?v=Ux-TMWnmntM",
+    "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+    "fromSec": 60,
+    "toSec": 300,
+    "durationSec": 240,
+    "excerptFromSec": 125,
+    "excerptDurSec": 30,
+    "retrievedAt": "2026-12-03"
+  },
+  {
+    "key": "interview-es-en",
+    "pair": "es->en",
+    "srcLang": "es",
+    "targetLang": "en",
+    "speakersType": "Male + Male",
+    "speakers": [
+      "JuanJose",
+      "Fernando"
+    ],
+    "isDuo": true,
+    "title": "Emociones y relaciones entre personas (Interview with Dr. Juan Jose Moles)",
+    "author": "Fernando Pena",
+    "url": "https://www.youtube.com/watch?v=iJ6oqlq95SU",
+    "license": "CC-BY 3.0 (YouTube Creative Commons Attribution license, reuse allowed)",
+    "fromSec": 660,
+    "toSec": 900,
+    "durationSec": 240,
+    "excerptFromSec": 74,
+    "excerptDurSec": 30,
+    "retrievedAt": "2026-12-03"
+  },
+  {
+    "key": "solo-en-ja",
+    "pair": "en->ja",
+    "srcLang": "en",
+    "targetLang": "ja",
+    "speakersType": "Single speaker (Female, control baseline)",
+    "speakers": [
+      "LesleyOtt"
+    ],
+    "isDuo": false,
+    "title": "NASA Interview Opportunity: Celebrate our Dynamic Planet (Lesley Ott, 2023 Earth Day)",
+    "author": "NASA Scientific Visualization Studio (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Celebrate_our_Dynamic_Planet_with_a_NASA_Expert_this_Earth_Day_(SVS14327_-_Lesley_Ott_2023EarthDay_Interview).webm",
+    "license": "Public Domain (U.S. Government Work / NASA)",
+    "fromSec": 24,
+    "toSec": 114,
+    "durationSec": 90,
+    "excerptFromSec": 40,
+    "excerptDurSec": 26,
+    "retrievedAt": "2026-12-03"
+  }
+]

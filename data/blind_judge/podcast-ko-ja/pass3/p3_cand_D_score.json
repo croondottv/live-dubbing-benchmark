@@ -1,0 +1,352 @@
+{
+  "candidate": "p3_cand_D",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 4,
+      "persona": 4,
+      "natural": 3,
+      "flow": 3,
+      "overall": 3,
+      "note": "[Warm-up] Opening Didi greeting (0.5-3.3s) is completely dropped (~6s initial silence). From ~6s onward M/F voices are distinct and polite, but '韓国語' glitches slightly at ~11s and ~28s and phrasing like '定期の授業' (~26s) is literal."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 3,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Warm-up to steady-state] At ~31s Taewoong's opening phrase '資格を取ったのは' leaks into Didi's female voice; at ~54s '20대 중반쯤 넘어갈 때' is mistranslated as '20代半ばくらい、かなり過ぎてから', plus literal '準備していた人ではなく' (~42s)."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 4,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Consistent male monologue tracking Taewoong smoothly (~2-4s lag aligned to pauses); Japanese is fluent and faithful with only minor literalness at ~88s ('少し簡単だろう')."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Steady-state] Clear M/F separation including Didi's backchannel at ~107s, but mistranslates Poland as 'オランダ' at ~96s before saying 'ポーランド' at ~102s, and renders Taewoong's name as 'テモンさん' at ~117-119s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 4,
+      "note": "[Steady-state] Clean M/F turn-taking (~121s, ~124s, ~134s) and smooth pacing, but Didi's turn switches the name to 'テヨンさん' (~125s) and produces ungrammatical '世界を回りたい国がありますか？' (~129s)."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 5,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Steady-state] Clear M/F voice separation and smooth ~2-3s lag with idiomatic '長い目で' (~152s), but repeatedly mistranslates '타지 생활' (living abroad/away from home) as '単身赴任' at ~170s and ~175s."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 2,
+      "persona": 2,
+      "natural": 2,
+      "flow": 3,
+      "overall": 2,
+      "note": "[Steady-state] Major voice swap at ~184-188s: Didi's entire question ('どこが良くなかったですか？いいところや悪いところ') is spoken in Taewoong's male voice; also corrupts '食べられない' into '喋られないものがあると' at ~208s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 4,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[Steady-state] Good M/F separation on Didi's reactions (~211s, ~230s), though her '그렇죠' is absorbed into male voice (~215s); TTS slurs '11ヶ月' at ~222s and uses wrong verb '着させず' for shorts at ~239s."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Didi",
+      "found": false,
+      "voice": 1,
+      "wrongPerson": false,
+      "translation": 1,
+      "heard": ""
+    },
+    {
+      "origSec": 3.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "いや、最近仕事がなくて"
+    },
+    {
+      "origSec": 7.3,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "今、韓国語の先生をしているんですよね"
+    },
+    {
+      "origSec": 9.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "今は特に授業はしていません。最後の契約、つまり仕事の契約が去年7月に終わって"
+    },
+    {
+      "origSec": 20.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "はい、外国にいて戻ってきて、今は特に定期の授業はしていません"
+    },
+    {
+      "origSec": 25.9,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "韓国語の先生はいつからされてたんですか？"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "資格を取ったのは、3年前かな？3年くらい前だったと思います…YouTubeまでやるようになりました"
+    },
+    {
+      "origSec": 45.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "あ、なんでそうなったんですか？"
+    },
+    {
+      "origSec": 49.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "えっと、昔20代半ばくらい、かなり過ぎてから…韓国人にとって少し簡単だろうと思いました"
+    },
+    {
+      "origSec": 89.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "ちょうど母の妹で、その叔母がオランダで…旅行してポーランドで…これが自分の望む生活だなと思ったんです"
+    },
+    {
+      "origSec": 111.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "一生懸命勉強して資格を取って、授業をして今まで来ました"
+    },
+    {
+      "origSec": 116.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "テモンさん、テモンさんと呼んでいいですか？"
+    },
+    {
+      "origSec": 120.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、はい、どう呼んでいただいても大丈夫です"
+    },
+    {
+      "origSec": 123.8,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "えー、テヨンさん、海外で働きたいんですか？それとも世界を回りたい国がありますか？"
+    },
+    {
+      "origSec": 132.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "行きたい国は特にないけど、韓国語の先生を"
+    },
+    {
+      "origSec": 137.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "やろうと考えた時には、まあ1年2年くらいある国にいて…大変な経験をたくさんしてきたからかも"
+    },
+    {
+      "origSec": 163.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "考えが少し変わったりもしました"
+    },
+    {
+      "origSec": 166.7,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "単身赴任の暮らしは大変でしたか？それとも仕事が大変でしたか？"
+    },
+    {
+      "origSec": 171.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "単身赴任の生活はちょっと大変でした。違う文化とか楽しい面も多いけど合わない部分もあるから"
+    },
+    {
+      "origSec": 182.4,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 1,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "どこが良くなかったですか？えっと、いいところや悪いところ"
+    },
+    {
+      "origSec": 186.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "バングラデシュはイスラム教徒の方が圧倒的に多い国なので、イスラム法では豚肉は食べられません"
+    },
+    {
+      "origSec": 197.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 2,
+      "heard": "普段から豚肉が大好きだったわけじゃないんですが…喋られないものがあるとちょっと辛かったです"
+    },
+    {
+      "origSec": 209.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "あ、食べるもの"
+    },
+    {
+      "origSec": 211.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、食べ物はかなり違ってて、そうですね、そして"
+    },
+    {
+      "origSec": 217.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "その国には12ヶ月のうち11ヶ月が夏で"
+    },
+    {
+      "origSec": 223.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "でも夏に外では短パンを履けないんですよ"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "はい、私は知らなかったんですが、そうみたいです。ああいう風に足を晒してはいけないと言って"
+    },
+    {
+      "origSec": 235.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "外国人にもあまり着させず、その暑さを少し"
+    }
+  ],
+  "strengths": [
+    "Consistent, low-latency live pacing (~2-4s lag) with no runaway lag accumulation across the full 240s clip.",
+    "Clear male/female voice separation across most turns and even short host backchannels (~37s, ~107s, ~169s, ~211s, ~230s).",
+    "Maintains polite conversational Japanese register (desu/masu) steadily for both speakers.",
+    "Long narrative stretches by Taewoong (60-90s, 132-166s) are generally fluent, natural, and faithful to the original."
+  ],
+  "failures": [
+    "Opening Didi greeting (0.5-3.3s) is completely dropped, leaving ~6 seconds of silence at the start.",
+    "Full speaker voice swap at ~184-188s: Didi's entire turn (182.4-185.5s) is spoken in Taewoong's male voice.",
+    "Partial speaker boundary leak at ~31s: Taewoong's opening phrase '資格を取ったのは' is spoken in Didi's female voice; Didi's '그렇죠' is also absorbed into male voice at ~215s.",
+    "Severe word/mistranslation errors: '食べられない' becomes '喋られない' (~208s), '폴란드' (Poland) becomes 'オランダ' (~96s) before switching to 'ポーランド' (~102s), '타지 생활' is mistranslated as '単身赴任' (~170s, ~175s), and '20대 중반쯤 넘어갈 때' becomes 'かなり過ぎてから' (~54s).",
+    "Inconsistent/wrong proper name rendering for Taewoong ('テモンさん' at ~117s, 'テヨンさん' at ~125s), ungrammatical phrasing ('世界を回りたい国がありますか？' at ~129s, '着させず' for shorts at ~239s), and occasional TTS pronunciation glitches ('韓国語' at ~11s/~28s, '11ヶ月' at ~222s)."
+  ]
+}

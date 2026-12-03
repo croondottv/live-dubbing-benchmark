@@ -1,0 +1,569 @@
+{
+  "clip": "tech-en-ja",
+  "durationSec": 240.0,
+  "people": [
+    "Cassie",
+    "Jake"
+  ],
+  "origBetweenCos": 0.2644,
+  "origF0": {
+    "Cassie": 200.0,
+    "Jake": 129.0
+  },
+  "steadyStateBoundarySec": {
+    "Cassie": {
+      "fromSrcSec": 25.69
+    },
+    "Jake": {
+      "fromSrcSec": 31.87
+    }
+  },
+  "turns": [
+    {
+      "spk": "1",
+      "s": 0.69,
+      "e": 6.69,
+      "text": "Parts. Um, so we're going to be demystifying SVG paths today, but like - ",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 6.87,
+      "e": 20.85,
+      "text": " That's good, because I have written SVG paths before, and I feel like, yep, that's it. And then I close my eyes for five seconds and open them again, and I'm like, I don't understand a word of this. I wrote it, but it's write-only, write-only syntax.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 21.03,
+      "e": 26.01,
+      "text": " Mm-hm. So I think it's demystifying SVG paths a bit, because - ",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 26.13,
+      "e": 26.49,
+      "text": " Huh?",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 26.85,
+      "e": 29.91,
+      "text": " Just a bit. Just like a bit more.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 29.97,
+      "e": 31.23,
+      "text": " It's good to set expectations.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 31.41,
+      "e": 32.25,
+      "text": " Setting expectations.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 32.43,
+      "e": 32.67,
+      "text": " Yep.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 33.81,
+      "e": 63.57,
+      "text": " Just because SVG paths are complicated, because they're made to be read by computers and put together in graphics editors, and to be as concise as possible. So they can be read and written by humans, but they can also be read and written by computers, and that's where, like, the disconnect comes, I think. And I'll often see SVG paths that are written by humans, and you can read them to some degree, and then you see something that a graphics editor spits out, and it gets really, really confusing.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 64.05,
+      "e": 77.31,
+      "text": " Yes. There would have been a spec discussion at some point where someone was saying the path should be done in XML, with every instruction being a separate tag, and then the other person arguing that it should be this concise thing that we have now. And I still, I think, probably the right thing happened.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 77.49,
+      "e": 77.91,
+      "text": " Mm-hm.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 78.09,
+      "e": 81.45,
+      "text": " Otherwise, you know, even the simplest thing is going to be like 100K or whatever.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 81.57,
+      "e": 81.81,
+      "text": " Huge.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 81.87,
+      "e": 82.05,
+      "text": " Yeah.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 82.11,
+      "e": 93.39,
+      "text": " Yeah. And I have had some SVG files in the past that have been huge already, so. So a question for you, Jake. Have you ever hand-coded an SVG?",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 93.99,
+      "e": 95.31,
+      "text": " Yes, I have.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 96.27,
+      "e": 98.85,
+      "text": " On a scale of 1 to 10, how smug did you feel?",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 99.69,
+      "e": 115.59,
+      "text": " Yeah, really. So the one I've got is on Squoosh. There's a little button for toggling pixelated versus smoothed when you zoom in, and the icon is a circle. And then when you click on it, it turns into a pixelated circle.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 115.77,
+      "e": 116.01,
+      "text": " Oh.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 116.13,
+      "e": 129.39,
+      "text": " And our icons are SVG and stuff. So the way I did it was, I scaled down a circle in Photoshop to find out where it would put all of the pixels, and then I did that as a path. And yeah, exactly.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 129.39,
+      "e": 129.51,
+      "text": " Got it.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 129.51,
+      "e": 131.43,
+      "text": " Exactly. As you said, afterwards, I was like, I.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 132.15,
+      "e": 132.45,
+      "text": " Smug.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 132.51,
+      "e": 139.65,
+      "text": " I think I might be the best programmer in the world. But again, I have looked at that code since, and I'm like, I'm never touching that again. Absolutely not.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 139.83,
+      "e": 169.83,
+      "text": " I think that some people start off not quite sure how to hand-code an SVG, and I always like to think about SVG as, like, an infinite piece of grid paper that you can just plot things onto. And then the view box is kind of letting you know how big that piece of grid paper is. This is like easy mode hand-coding SVG, like a little hamburger. I like it because, like, it kind of,",
+      "who": "Cassie"
+    },
+    {
+      "spk": "1",
+      "s": 171.39,
+      "e": 176.19,
+      "text": " there's a similarity between the markup and the lines. It looks.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 176.43,
+      "e": 176.67,
+      "text": " Yeah.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 177.81,
+      "e": 177.99,
+      "text": " Um.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 178.05,
+      "e": 188.55,
+      "text": " I see. So then it's just the four corners of the... hang on. What? Oh, OK. OK, it's x and y, and then x and y, so it's a line. Yeah. OK. I had a breakdown for a second there.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 191.13,
+      "e": 194.25,
+      "text": " Well, we're on easy mode, so if Jake's having a breakdown, we're off to a good start.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 194.43,
+      "e": 195.39,
+      "text": " We just had lunch, and",
+      "who": "Jake"
+    },
+    {
+      "spk": "2",
+      "s": 196.89,
+      "e": 202.71,
+      "text": " my brain hasn't woken up yet. All right, yes. A line is x, y, and x, y. Yeah. OK. This is going to be a difficult episode.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 203.43,
+      "e": 223.17,
+      "text": " So there's a lot of that in SVG. There's x and y coordinates. So the view box, you've got the x and y coordinates of the starting point, and then you've got the width and height, and then the lines, you've got x and y coordinates for the starting point, x and y coordinates for the end points. Lots of x and y coordinates in SVG land.",
+      "who": "Cassie"
+    },
+    {
+      "spk": "2",
+      "s": 223.41,
+      "e": 223.65,
+      "text": " Yes.",
+      "who": "Jake"
+    },
+    {
+      "spk": "1",
+      "s": 224.55,
+      "e": 239.55,
+      "text": " But curves are a little bit more complicated, because you start getting Bezier handles and a bit more maths and stuff involved. So for this episode, we're not going to.",
+      "who": "Cassie"
+    }
+  ],
+  "runs": {
+    "croon": {
+      "latency": {
+        "ttfaSec": 1.89,
+        "headToVoiceP50Sec": 3.519,
+        "headToVoiceP95Sec": 12.686,
+        "endToVoiceP50Sec": 1.357,
+        "endToVoiceP95Sec": 2.16,
+        "driftSec": 0.04,
+        "tailOverrunSec": 4.38,
+        "nMatched": 133
+      },
+      "quality": {
+        "activeSec": 211.25,
+        "dbfsMedian": -16.7,
+        "dbfsStdev": 0.73,
+        "clipPpm": 0.0,
+        "microGaps": 154
+      },
+      "voiceAll": {
+        "segments": 99,
+        "ownCos": 0.3282,
+        "wrongShare": 0.081,
+        "dubBetweenCos": 0.3685,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 99,
+          "sameSideShare": 0.98
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 54,
+            "ownCos": 0.303,
+            "f0MedianHz": 207.9
+          },
+          "Jake": {
+            "n": 45,
+            "ownCos": 0.3585,
+            "f0MedianHz": 133.3
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 86,
+        "ownCos": 0.3486,
+        "wrongShare": 0.035,
+        "dubBetweenCos": 0.3298,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 86,
+          "sameSideShare": 0.977
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 49,
+            "ownCos": 0.327,
+            "f0MedianHz": 210.5
+          },
+          "Jake": {
+            "n": 37,
+            "ownCos": 0.3772,
+            "f0MedianHz": 129.0
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1394
+        },
+        "confidence_mean": 0.973,
+        "chars": 1718
+      },
+      "errors": 0
+    },
+    "gemini4": {
+      "latency": {
+        "ttfaSec": 2.06,
+        "bestLagSec": 2.5,
+        "headToVoiceP50Sec": 1.226,
+        "headToVoiceP95Sec": 2.211,
+        "endToVoiceP50Sec": -5.675,
+        "endToVoiceP95Sec": 0.016,
+        "driftSec": -3.78,
+        "tailOverrunSec": 4.47,
+        "nMatched": 22
+      },
+      "quality": {
+        "activeSec": 190.65,
+        "dbfsMedian": -20.5,
+        "dbfsStdev": 2.5,
+        "clipPpm": 0.0,
+        "microGaps": 107
+      },
+      "voiceAll": {
+        "segments": 22,
+        "ownCos": 0.1693,
+        "wrongShare": 0.545,
+        "dubBetweenCos": 0.886,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 22,
+          "sameSideShare": 0.5
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 11,
+            "ownCos": 0.1876,
+            "f0MedianHz": 181.8
+          },
+          "Jake": {
+            "n": 11,
+            "ownCos": 0.1511,
+            "f0MedianHz": 181.8
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 18,
+        "ownCos": 0.163,
+        "wrongShare": 0.556,
+        "dubBetweenCos": 0.9024,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 18,
+          "sameSideShare": 0.5
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 9,
+            "ownCos": 0.1774,
+            "f0MedianHz": 181.8
+          },
+          "Jake": {
+            "n": 9,
+            "ownCos": 0.1485,
+            "f0MedianHz": 173.9
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1507
+        },
+        "confidence_mean": 0.973,
+        "chars": 1936
+      },
+      "errors": 0
+    },
+    "openai": {
+      "latency": {
+        "ttfaSec": 2.35,
+        "bestLagSec": 2.3,
+        "headToVoiceP50Sec": 4.916,
+        "headToVoiceP95Sec": 11.787,
+        "endToVoiceP50Sec": -1.443,
+        "endToVoiceP95Sec": 7.045,
+        "driftSec": 0.39,
+        "tailOverrunSec": 6.3,
+        "nMatched": 21
+      },
+      "quality": {
+        "activeSec": 170.9,
+        "dbfsMedian": -31.6,
+        "dbfsStdev": 2.89,
+        "clipPpm": 0.0,
+        "microGaps": 180
+      },
+      "voiceAll": {
+        "segments": 22,
+        "ownCos": 0.1495,
+        "wrongShare": 0.409,
+        "dubBetweenCos": 0.8328,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 22,
+          "sameSideShare": 0.591
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 11,
+            "ownCos": 0.1106,
+            "f0MedianHz": 222.2
+          },
+          "Jake": {
+            "n": 11,
+            "ownCos": 0.1884,
+            "f0MedianHz": 181.8
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 18,
+        "ownCos": 0.1515,
+        "wrongShare": 0.389,
+        "dubBetweenCos": 0.7471,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 18,
+          "sameSideShare": 0.611
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 9,
+            "ownCos": 0.1041,
+            "f0MedianHz": 222.2
+          },
+          "Jake": {
+            "n": 9,
+            "ownCos": 0.1989,
+            "f0MedianHz": 173.9
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1311
+        },
+        "confidence_mean": 0.958,
+        "chars": 1687
+      },
+      "errors": 0
+    },
+    "qwen": {
+      "latency": {
+        "ttfaSec": 4.62,
+        "bestLagSec": 3.7,
+        "headToVoiceP50Sec": 45.944,
+        "headToVoiceP95Sec": 187.895,
+        "endToVoiceP50Sec": -72.757,
+        "endToVoiceP95Sec": -1.235,
+        "driftSec": null,
+        "tailOverrunSec": 117.07,
+        "nMatched": 23
+      },
+      "quality": {
+        "activeSec": 214.0,
+        "dbfsMedian": -27.3,
+        "dbfsStdev": 1.78,
+        "clipPpm": 0.0,
+        "microGaps": 140
+      },
+      "voiceAll": {
+        "segments": 105,
+        "ownCos": 0.2904,
+        "wrongShare": 0.076,
+        "dubBetweenCos": 0.4451,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 105,
+          "sameSideShare": 0.771
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 61,
+            "ownCos": 0.2998,
+            "f0MedianHz": 210.5
+          },
+          "Jake": {
+            "n": 44,
+            "ownCos": 0.2774,
+            "f0MedianHz": 156.9
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 80,
+        "ownCos": 0.2972,
+        "wrongShare": 0.087,
+        "dubBetweenCos": 0.4441,
+        "pitch": {
+          "midHz": 164.5,
+          "judged": 80,
+          "sameSideShare": 0.812
+        },
+        "perPerson": {
+          "Cassie": {
+            "n": 55,
+            "ownCos": 0.3044,
+            "f0MedianHz": 210.5
+          },
+          "Jake": {
+            "n": 25,
+            "ownCos": 0.2816,
+            "f0MedianHz": 153.8
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 1599
+        },
+        "confidence_mean": 0.983,
+        "chars": 2029
+      },
+      "errors": 0
+    }
+  }
+}

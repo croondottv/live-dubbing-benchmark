@@ -1,0 +1,170 @@
+{
+  "candidate": "p3_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 2,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[warm-up: JuanJose until 25.57s] Abrupt voice/volume shift between louder staccato 'That we could then discuss' (~3s) and smooth British male voice from ~6s onward; choppy phrasing gaps around 24-29s ('harsh, frequent'), though translation is accurate."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[warm-up: Fernando until 54.55s; JuanJose steady-state] Single-voice collapse at the ~31s speaker handoff: after a brief loud 'Yes!', Fernando uses the exact same British male voice as JuanJose. Translation is fluent and accurate with slight catch-up speedup around 41-45s."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Complete single-voice collapse at the ~88s turn change from Fernando to JuanJose ('Well, my view completely agrees with yours' uses the exact same British voice). Clean timing and accurate English, aside from literal fragment 'When exams, anxiety, or sadness from a breakup are situations of everyday life' (~83s)."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Jarring voice/loudness jump on 'Psychiatry is a branch of medicine' (~93-95s) before snapping back to the same generic British male voice shared with Fernando; choppy 1-2s mid-sentence pauses across 100-118s."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Steady British narration without timbre jumps, accurate medical translation, and smooth pacing with brief speedup around 128-131s; however, the voice remains identical to Fernando's and does not resemble JuanJose."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Same single British male voice throughout. Accurate handling of 'selective serotonin reuptake inhibitors' (~177s), minor nuance slip 'goes beyond illness' for 'traspasa la enfermedad' (~156s), and noticeable 3-5s buffering gaps around 163-168s and 171-175s."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Same generic British male voice. Long ~5-6s buffering gaps at 186-191s and 195-201s lead to rushed, dense catch-up delivery over 'chemical imbalance... brain neurotransmitters' (201-210s), though medical meaning remains accurate."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Severe single-voice collapse at the ~226s speaker handoff: Fernando's question enters immediately in JuanJose's exact British voice, sounding like one person talking to himself; then 'Of course!' (~239s) pops abruptly in a louder, different timbre. Lag recovers well to ~2s."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "That we could then discuss, these people who fall into deep depression, or people"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Yes, you've clearly separated two parts. One part is the normal situations in life"
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And it's not bad to have emotions. It's not bad to cry, it's not"
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "I don't know if you also have a similar perception to mine, that there"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "A lot of people are going through exam periods, and to control that anxiety"
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my view completely agrees with yours. Let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry is a branch of medicine, very important and indispensable, fundamental for treating those"
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "And that's important in interpersonal relationships too. But from your point of view, how"
+    }
+  ],
+  "strengths": [
+    "High translation accuracy and completeness across all 8 turns, including clinical/medical terminology such as 'anxiolytics', 'psychotic disorder', 'cognitive disturbances', 'selective serotonin reuptake inhibitors', and 'brain neurotransmitters'.",
+    "Clean, intelligible English speech synthesis with natural prosody and no audio distortion or dropped turns.",
+    "Latency stays bounded (~2-5s) across the full 240s interview without runaway drift, recovering promptly after long dense sentences."
+  ],
+  "failures": [
+    "Complete single-voice collapse: both JuanJose and Fernando are dubbed in the exact same generic British male voice, making speaker transitions at ~31s, ~88s, and ~226s impossible to distinguish by voice alone.",
+    "No voice cloning or speaker timbre matching; the smooth youngish British voice does not resemble either speaker, especially mismatching JuanJose's older, deeper, warmer voice.",
+    "Random, jarring loudness and timbre shifts on isolated opening phrases (~3s 'That we could then discuss', ~31s 'Yes!', ~93s 'Psychiatry is a branch of medicine', ~239s 'Of course!') that briefly sound like a different speaker before snapping back.",
+    "Choppy mid-sentence pauses (~96-118s) and multi-second buffering gaps (~186-201s) followed by sped-up catch-up delivery (~201-210s)."
+  ]
+}

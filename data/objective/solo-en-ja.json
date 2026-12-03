@@ -1,0 +1,327 @@
+{
+  "clip": "solo-en-ja",
+  "durationSec": 90.0,
+  "people": [
+    "LesleyOtt"
+  ],
+  "origBetweenCos": null,
+  "origF0": {
+    "LesleyOtt": 228.8
+  },
+  "steadyStateBoundarySec": {
+    "LesleyOtt": {
+      "fromSrcSec": 26.53
+    }
+  },
+  "turns": [
+    {
+      "spk": "1",
+      "s": 1.53,
+      "e": 4.47,
+      "text": "Yeah, you know, a lot of people think NASA, they think of us looking out into space.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 4.47,
+      "e": 9.45,
+      "text": " But one of the most important missions that NASA has is looking back and observing our own planet.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 9.63,
+      "e": 15.57,
+      "text": " And the fleet of Earth-observing satellites that NASA has has allowed us to take decades of observations that really allow us to under",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 15.57,
+      "e": 21.27,
+      "text": "stand how the Earth functions as a complex, interconnected system, and how things like air quality",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 21.51,
+      "e": 24.27,
+      "text": " and clouds and ocean productivity are all connected.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 24.57,
+      "e": 27.87,
+      "text": " So that's one of the things I reflect on at this time of year, every year.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 41.91,
+      "e": 47.85,
+      "text": " Yeah, so unfortunately, bizarre weather, these kinds of changes in extremes, are one of the things that climate scientists have",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 47.97,
+      "e": 52.47,
+      "text": " predicted would happen for decades as a result of increases in greenhouse gas concentrations.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 52.65,
+      "e": 58.59,
+      "text": " And when we see those changes of extremes year after year, unfortunately, it's another sign that climate",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 58.77,
+      "e": 63.09,
+      "text": " change isn't something that's going to happen in the future. That's something we're dealing with on a daily basis right now.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 80.91,
+      "e": 83.01,
+      "text": " Yeah, wildfires are a really complicated story.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 83.07,
+      "e": 88.41,
+      "text": " We know that in general, and probably most of your viewers know, that wildfire frequency in the Western U.S.",
+      "who": "LesleyOtt"
+    },
+    {
+      "spk": "1",
+      "s": 88.47,
+      "e": 89.55,
+      "text": " has been increasing. There's been.",
+      "who": "LesleyOtt"
+    }
+  ],
+  "runs": {
+    "croon": {
+      "latency": {
+        "ttfaSec": 2.44,
+        "headToVoiceP50Sec": 7.454,
+        "headToVoiceP95Sec": 13.027,
+        "endToVoiceP50Sec": 1.298,
+        "endToVoiceP95Sec": 2.367,
+        "driftSec": 1.34,
+        "tailOverrunSec": 5.31,
+        "nMatched": 26
+      },
+      "quality": {
+        "activeSec": 66.7,
+        "dbfsMedian": -17.2,
+        "dbfsStdev": 0.62,
+        "clipPpm": 0.0,
+        "microGaps": 33
+      },
+      "voiceAll": {
+        "segments": 25,
+        "ownCos": 0.2207,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 25,
+            "ownCos": 0.2207,
+            "f0MedianHz": 216.4
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 13,
+        "ownCos": 0.2581,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 13,
+            "ownCos": 0.2581,
+            "f0MedianHz": 222.2
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 410
+        },
+        "confidence_mean": 0.974,
+        "chars": 504
+      },
+      "errors": 0
+    },
+    "gemini4": {
+      "latency": {
+        "ttfaSec": 1.98,
+        "bestLagSec": 3.3,
+        "headToVoiceP50Sec": 1.645,
+        "headToVoiceP95Sec": 2.202,
+        "endToVoiceP50Sec": -3.537,
+        "endToVoiceP95Sec": -0.421,
+        "driftSec": 0.86,
+        "tailOverrunSec": 4.42,
+        "nMatched": 12
+      },
+      "quality": {
+        "activeSec": 58.3,
+        "dbfsMedian": -23.4,
+        "dbfsStdev": 1.75,
+        "clipPpm": 0.0,
+        "microGaps": 22
+      },
+      "voiceAll": {
+        "segments": 12,
+        "ownCos": 0.1494,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 12,
+            "ownCos": 0.1494,
+            "f0MedianHz": 210.5
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 6,
+        "ownCos": 0.1682,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 6,
+            "ownCos": 0.1682,
+            "f0MedianHz": 222.2
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 376
+        },
+        "confidence_mean": 0.985,
+        "chars": 488
+      },
+      "errors": 0
+    },
+    "openai": {
+      "latency": {
+        "ttfaSec": 1.13,
+        "bestLagSec": 3.9,
+        "headToVoiceP50Sec": 8.352,
+        "headToVoiceP95Sec": 12.6,
+        "endToVoiceP50Sec": 5.302,
+        "endToVoiceP95Sec": 7.437,
+        "driftSec": -0.96,
+        "tailOverrunSec": 5.93,
+        "nMatched": 7
+      },
+      "quality": {
+        "activeSec": 36.85,
+        "dbfsMedian": -38.7,
+        "dbfsStdev": 3.93,
+        "clipPpm": 0.0,
+        "microGaps": 81
+      },
+      "voiceAll": {
+        "segments": 12,
+        "ownCos": 0.1205,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 12,
+            "ownCos": 0.1205,
+            "f0MedianHz": 235.3
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 6,
+        "ownCos": 0.1168,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 6,
+            "ownCos": 0.1168,
+            "f0MedianHz": 242.7
+          }
+        }
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 374
+        },
+        "confidence_mean": 0.976,
+        "chars": 469
+      },
+      "errors": 0
+    },
+    "qwen": {
+      "latency": {
+        "ttfaSec": 3.03,
+        "bestLagSec": 2.5,
+        "headToVoiceP50Sec": 73.373,
+        "headToVoiceP95Sec": 73.373,
+        "endToVoiceP50Sec": -2.827,
+        "endToVoiceP95Sec": -2.827,
+        "driftSec": null,
+        "tailOverrunSec": 7.0,
+        "nMatched": 1
+      },
+      "quality": {
+        "activeSec": 69.7,
+        "dbfsMedian": -25.2,
+        "dbfsStdev": 2.29,
+        "clipPpm": 0.0,
+        "microGaps": 27
+      },
+      "voiceAll": {
+        "segments": 30,
+        "ownCos": 0.2725,
+        "wrongShare": 0.0,
+        "dubBetweenCos": null,
+        "pitch": null,
+        "perPerson": {
+          "LesleyOtt": {
+            "n": 30,
+            "ownCos": 0.2725,
+            "f0MedianHz": 210.5
+          }
+        }
+      },
+      "voiceSteady": {
+        "segments": 0
+      },
+      "asrRecheck": {
+        "language": "ja",
+        "languages": {
+          "ja": 469
+        },
+        "confidence_mean": 0.993,
+        "chars": 594
+      },
+      "errors": 0
+    }
+  }
+}

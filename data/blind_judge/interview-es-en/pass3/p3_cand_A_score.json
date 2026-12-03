@@ -1,0 +1,170 @@
+{
+  "candidate": "p3_cand_A",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up; JuanJose steady-state starts 25.57s] Generic mid-pitched male voice does not match JuanJose's older deeper timbre; starts awkwardly with elongated 'That... we could then talk' (~2.5s), mistranslates 'estado de afecto' as 'state of affection' (~10s), and uses literal 'hard irritability' (~26s), though lag stays steady around 2-3s."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[warm-up until 54.55s; steady-state after] Complete single-voice collapse at the speaker switch (~31.5s): Fernando's turn ('You have well differentiated two parts') uses the exact same voice as JuanJose with no pause, sounding like one person praising himself; omits 'Yes', minor splice on 'they have emotions' (~37s), accurate meaning."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 1,
+      "persona": 2,
+      "natural": 3,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Single-voice collapse persists past warm-up: JuanJose's return at ~87s ('Well, my perception totally coincides with yours') uses the exact same voice as Fernando, making the handoff invisible; literal calque 'When the exams... are situations of daily life' (~80-86s) reads as an awkward English fragment, with choppy micro-pauses at 87-90s."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 3,
+      "overall": 3,
+      "note": "[steady-state] Single generic voice continues into JuanJose's monologue without matching his older authoritative timbre; delivery is noticeably choppy/staccato in 92-105s ('Psychiatry [pause] is a branch [pause] of medicine [pause] very important') with a minor splice click around 'emotional basis' (~104s), though medical meaning is accurate."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Smoother delivery and consistent ~2-3s lag across JuanJose's explanation of schizophrenia and emotional control, with a brief chunk pause before 'psychiatric illnesses' (~143s); phrasing is slightly literal ('cognitive alterations', 'state of impassivity') and still lacks speaker distinction or voice match."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 1,
+      "persona": 3,
+      "natural": 4,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Accurate, intelligible translation including 'selective serotonin reuptake inhibitors' (~177s) with steady ~2-3s lag; a few noticeable chunked pauses around 151-158s and 172s, and the generic single male voice remains flat relative to JuanJose's original warm older voice."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 1,
+      "persona": 3,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "[steady-state] Steady ~2-3s lag and clean audio with no dropouts; slightly awkward English phrasing ('many fewer side effects' at ~183s, literal 'doesn't mean that necessarily' at ~193s) and omits 'manifiesta' ('manifest') around 199s; still single generic male voice."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 1,
+      "persona": 2,
+      "natural": 4,
+      "flow": 4,
+      "overall": 2,
+      "note": "[steady-state] Another invisible speaker switch at ~226s: Fernando's question ('And that is important in interpersonal relationships, but to what extent, from your point of view...') plays in the exact same voice immediately after JuanJose finishes, confusing speaker identity; translation is accurate and stays close to real time right to the 240s clip end."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.6,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 3,
+      "heard": "That we could then talk, these people who fall into deep depressions"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "You have well differentiated two parts, one part is the normal situations in life"
+    },
+    {
+      "origSec": 37.1,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "and it's not bad to have emotions, right? It's not bad to cry"
+    },
+    {
+      "origSec": 46.2,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "Uh, I don't know if you also have a similar perception to mine"
+    },
+    {
+      "origSec": 64.0,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 4,
+      "heard": "are going through exam periods, and to control that anxiety, they take anxiolytic pills."
+    },
+    {
+      "origSec": 86.3,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "Well, my perception totally coincides with yours. Let's see."
+    },
+    {
+      "origSec": 91.9,
+      "speaker": "JuanJose",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "Psychiatry is a branch of medicine, very important and indispensable, fundamental, that will treat"
+    },
+    {
+      "origSec": 224.6,
+      "speaker": "Fernando",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": true,
+      "translation": 5,
+      "heard": "And that is important in interpersonal relationships, but to what extent, from your point"
+    }
+  ],
+  "strengths": [
+    "Consistent low latency (~2-3s lag) throughout the full 240s clip with zero dropouts, hallucinations, or runaway delay.",
+    "High translation coverage (all 8 turns audible and complete) with accurate handling of psychiatric terminology including schizophrenia and selective serotonin reuptake inhibitors.",
+    "Clean, clearly articulated English audio free of heavy background bleed or severe distortion."
+  ],
+  "failures": [
+    "Complete single-voice collapse across both warm-up and steady-state: JuanJose and Fernando are voiced by the exact same generic mid-pitched male voice, making speaker switches at ~31.5s, ~87s, and ~226s impossible to follow by voice alone.",
+    "No voice similarity/cloning to either speaker, notably losing JuanJose's older, deeper, warm timbre and flattening interviewer/guest persona cues.",
+    "Literal Spanish-to-English calques and occasional mistranslations, including 'state of affection' for 'estado de afecto' (~10s), 'hard irritability' (~26s), sentence fragment 'When the exams... are situations of daily life' (~80-86s), and 'many fewer side effects' (~183s).",
+    "Noticeable choppy chunking/micro-pauses and minor splice artifacts around 87-105s."
+  ]
+}

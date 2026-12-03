@@ -1,0 +1,351 @@
+{
+  "candidate": "p3_cand_C",
+  "windows": [
+    {
+      "fromSec": 0,
+      "toSec": 30,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "Warm-up window (steady-state starts at 28.99s/31.99s). Clear male/female speaker separation using initial non-cloned voices; Didi sounds overly bright/anime-like vs. the calm original host, lag stays ~2.5-4s, and ~29s uses slightly awkward past tense ('いつからされたんですか？')."
+    },
+    {
+      "fromSec": 30,
+      "toSec": 60,
+      "who": 5,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "Steady-state boundary passed (31.99s) but both speakers still use initial default voices. Strong idiomatic phrasing ('成り行きでやることになって' at ~44s), but Didi's ~33s backchannel ('얼마 안 됐네요') is mistranslated as '3年前？' at ~35s and ~56s 'なんで食べていくか' is slightly literal."
+    },
+    {
+      "fromSec": 60,
+      "toSec": 90,
+      "who": 3,
+      "persona": 4,
+      "natural": 4,
+      "flow": 4,
+      "overall": 4,
+      "note": "Steady-state monologue by Taewoong. At ~69s ('そういうのが好きで'), Taewoong's voice noticeably shifts mid-monologue from the initial clean studio male voice to a deeper, huskier cloned voice much closer to the original speaker; meaning is accurate and fluent throughout."
+    },
+    {
+      "fromSec": 90,
+      "toSec": 120,
+      "who": 4,
+      "persona": 4,
+      "natural": 3,
+      "flow": 4,
+      "overall": 3,
+      "note": "Steady-state. Noticeable pronunciation garble at ~94s ('母の妹のおばが' comes out sounding like 'おぼだ') and particle stutter at ~108s ('生活だなと、と思ったんです'). At ~118s, Didi's voice shifts abruptly from the earlier bright anime-like voice to a calm, realistic cloned voice closely matching original Didi."
+    },
+    {
+      "fromSec": 120,
+      "toSec": 150,
+      "who": 4,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "Steady-state. Both speakers now use well-matched, distinct cloned voices with smooth ~1.5-2.5s lag and natural phrasing, except at ~124s where Didi's overlapping '네네, 태웅' bleeds into Taewoong's voice as an orphaned 'はい、テウン'."
+    },
+    {
+      "fromSec": 150,
+      "toSec": 180,
+      "who": 5,
+      "persona": 5,
+      "natural": 5,
+      "flow": 5,
+      "overall": 5,
+      "note": "Steady-state. Top-quality live dubbing: unmistakably distinct and realistic cloned voices for both Taewoong and Didi (including Didi's ~164s '本当ですか？'), idiomatic Japanese ('少し長い目で見て', '慣れない土地での生活'), and smooth low-lag flow."
+    },
+    {
+      "fromSec": 180,
+      "toSec": 210,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "Steady-state. Consistent voices and accurate religious/cultural translation ('イスラムの戒律で豚肉が食べられないんです' at ~193s) with smooth flow, marred only by clunky verbatim clause repetition ('すごく好きな人ではなかったんですが' twice) around 202-207s."
+    },
+    {
+      "fromSec": 210,
+      "toSec": 240,
+      "who": 5,
+      "persona": 5,
+      "natural": 4,
+      "flow": 5,
+      "overall": 4,
+      "note": "Steady-state. Stable low lag (~1.5-2.5s) and distinct voices to the end. Minor blemishes: Didi's ~222.5s '아 그래요?' is skipped leaving Taewoong's '夏で、はい。でも...' slightly hanging at ~224s, and ~238s uses wrong clothing verb '着られなくて' instead of '履けなくて' for shorts."
+    }
+  ],
+  "utterances": [
+    {
+      "origSec": 0.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "こんにちは。今日は仕事だったんですか？"
+    },
+    {
+      "origSec": 3.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "いいえ、最近仕事がなくて"
+    },
+    {
+      "origSec": 7.3,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "今、韓国語の先生をされてるんですよね"
+    },
+    {
+      "origSec": 9.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "今は別に授業はしてないです。最後の授業の契約が去年の7月に終わって"
+    },
+    {
+      "origSec": 20.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "外国にいて戻ってきて、今は特に正規の授業はしてないです"
+    },
+    {
+      "origSec": 25.9,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "韓国語の先生はいつからされたんですか？"
+    },
+    {
+      "origSec": 29.6,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "資格を取ったのは3年ぐらい前かな。成り行きでやることになってYouTubeまでやってますね"
+    },
+    {
+      "origSec": 45.5,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 2,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "成り行きって、どういうことなんですか？"
+    },
+    {
+      "origSec": 49.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 3,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "昔20代半ばぐらいの時、なんで食べていくかすごく悩んでました…少し楽だろうと"
+    },
+    {
+      "origSec": 89.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "ちょうど母の妹のおぼだポーランドで韓国語の先生をしてたんです…望んでた生活だなと"
+    },
+    {
+      "origSec": 111.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "それでその時から勉強を頑張って資格を取って授業をして今に至りますね"
+    },
+    {
+      "origSec": 116.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "あの、テウンさんって呼んでもいいですか？"
+    },
+    {
+      "origSec": 120.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "はい、はい。どう呼んでもらってもいいです。はい、テウン"
+    },
+    {
+      "origSec": 123.8,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "テウンさんは外国で働きたいんですか？世界を回りながら？希望の国はありますか？"
+    },
+    {
+      "origSec": 132.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "行きたい国はないんですけど、韓国語の先生をやろうと"
+    },
+    {
+      "origSec": 137.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "考えた当時は1年2年ぐらいはどこかの国にいて…バングラデシュで大変な経験をたくさんしたからか"
+    },
+    {
+      "origSec": 163.9,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、少し考えも変わったりして"
+    },
+    {
+      "origSec": 166.7,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "慣れない土地での生活は大変でしたか？それとも仕事が大変でしたか？"
+    },
+    {
+      "origSec": 171.1,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "慣れない土地での生活が少し大変でした。面白い部分も多いけど合わない部分がしんどい時もあるから"
+    },
+    {
+      "origSec": 182.4,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "何が嫌だったんですか？いいこととか悪いこととか"
+    },
+    {
+      "origSec": 186.2,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "バングラデシュはイスラム教徒の人が圧倒的に多い国なので、イスラムの戒律で豚肉が食べられないんです"
+    },
+    {
+      "origSec": 197.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "豚肉がすごく好きな人ではなかったんですが、すごく好きな人ではなかったんですが、少ししんどくて"
+    },
+    {
+      "origSec": 209.6,
+      "speaker": "Didi",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "あ、食べるものが"
+    },
+    {
+      "origSec": 211.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい、食べるものが結構違って"
+    },
+    {
+      "origSec": 217.0,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "それにその国は12ヶ月のうち11ヶ月ぐらいが夏で"
+    },
+    {
+      "origSec": 223.5,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい。でも夏に外で半ズボンが履けないんです"
+    },
+    {
+      "origSec": 228.7,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 5,
+      "heard": "はい。自分は知らなかったんですが、そうなんです。足をそんなに出してはいけないということで"
+    },
+    {
+      "origSec": 235.4,
+      "speaker": "Taewoong",
+      "found": true,
+      "voice": 4,
+      "wrongPerson": false,
+      "translation": 4,
+      "heard": "外国人もあまり着られなくて、その暑さをちょっと"
+    }
+  ],
+  "strengths": [
+    "Zero missed reference turns (28/28 found) and zero full-turn wrong-speaker voice swaps across the entire 240s conversation.",
+    "Once cloned voices activate (Taewoong from ~69s, Didi from ~118s), both speakers closely resemble the original Korean speakers' timbre, pitch, and calm podcast persona.",
+    "Consistently accurate and often highly idiomatic Japanese translations (e.g., '成り行きでやることになって', '少し長い目で見て', '慣れない土地での生活', 'イスラムの戒律で豚肉が食べられないんです').",
+    "Steady, comfortable live lag (~1.5-4s) with no runaway drift, cut-offs, or audio distortion across the full 4-minute clip."
+  ],
+  "failures": [
+    "Delayed and abrupt mid-clip voice transitions: Taewoong switches voice timbre mid-monologue at ~69s, and Didi remains in a mismatched high-pitched anime-like voice through ~48s before switching to her calm cloned voice at ~118s.",
+    "Pronunciation and prosody glitches right after Taewoong's voice switch: '母の妹のおばが' is garbled as 'おぼだ' (~94s) and '生活だなと、と思ったんです' stutters on 'と' (~108s).",
+    "Minor speaker-attribution bleed at ~124s where Didi's overlapping '네네, 태웅' is spoken in Taewoong's voice ('はい、テウン').",
+    "Minor translation/collocation blemishes: Didi's ~33s backchannel ('얼마 안 됐네요') mistranslated as '3年前？', verbatim clause repetition around 202-207s, and wrong verb '着られなくて' instead of '履けなくて' for shorts at ~238s."
+  ]
+}
