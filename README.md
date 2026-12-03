@@ -2,18 +2,18 @@
 
 A verifiable, audio-bundled benchmark comparing real-time speech-to-speech translation systems on **two-speaker conversations** (4 language pairs, 16 minutes) plus a **single-speaker control clip** (NASA Public Domain, 90 seconds).
 
-All four systems (**CROON**, **Gemini 4 Live Translate (Paid)**, **GPT Realtime Translate**, and **Qwen 3.8 LiveTranslate**) were streamed the exact same real-time audio on **2026-12-03** with zero retries. Because every source clip is **CC-BY 3.0** or **Public Domain**, you can listen to all original and dubbed tracks directly in [`audio/excerpts/`](./audio/excerpts/) and [`audio/full/`](./audio/full/) or interactively at [croon.tv/en/benchmark](https://croon.tv/en/benchmark).
+All four systems (**CROON**, **Gemini 4 Live Translate**, **GPT Realtime Translate**, and **Qwen 3.8 LiveTranslate**) were streamed the exact same real-time audio on **2026-12-03** with zero retries. Because every source clip is **CC-BY 3.0** or **Public Domain**, you can listen to all original and dubbed tracks directly in [`audio/excerpts/`](./audio/excerpts/) and [`audio/full/`](./audio/full/) or interactively at [croon.tv/en/benchmark](https://croon.tv/en/benchmark).
 
 ## Key Takeaway (Read Both Tables Together)
 
-1. **On a single speaker (`solo-en-ja`, NASA 90s)**, end-to-end S2S models work well and are noticeably faster: **Gemini 4 Paid** scored highest on full-clip blind listenability (**3.56/5**) and lowest median latency (**1.65s** vs CROON **7.45s**).
+1. **On a single speaker (`solo-en-ja`, NASA 90s)**, end-to-end S2S models work well and are noticeably faster: **Gemini 4 Live Translate** scored highest on full-clip blind listenability (**3.56/5**) and lowest median latency (**1.65s** vs CROON **7.45s**).
 2. **On two-speaker conversations (4 clips, 16 min)**, single-speaker S2S models collapse both speakers into one voice (Gemini 4 `who = 1.00/5`, ECAPA between-speaker similarity `0.872`) or accumulate heavy lag (Qwen 3.8 mean tail overrun **48.05s**, up to 117s on a 4-minute clip). **CROON** ranked #1 on blind listenability in all 4 two-speaker clips (**3.97 +/- 0.11** full / **4.10** steady-state) while keeping speaker separation tight (ECAPA `betweenCos` **0.229** full / **0.201** steady-state).
 
 ## 1. Two-Speaker Conversations (4 Clips, 16 Minutes Total)
 
 Both **Full clip (0s-240s, including warm-up)** and **Steady-state (after initial voice lock)** are shown. Blind scores are means across **3 shuffled passes** (48 blind evaluations on the 4 duo clips; raw JSON in [`data/blind_judge/`](./data/blind_judge/)).
 
-| Metric | CROON | Gemini 4 Paid | GPT Realtime | Qwen 3.8 |
+| Metric | CROON | Gemini 4 | GPT Realtime | Qwen 3.8 |
 |---|---:|---:|---:|---:|
 | **Blind listenability, full clip (1-5, mean +/- SD)** | **3.97 +/- 0.11** | 2.29 +/- 0.07 | 2.73 +/- 0.17 | 3.10 +/- 0.15 |
 | **Blind listenability, steady-state (1-5)** | **4.10** | 2.32 | 2.73 | 3.12 |
@@ -32,7 +32,7 @@ Both **Full clip (0s-240s, including warm-up)** and **Steady-state (after initia
 
 Included so readers can see how single-speaker S2S models perform on their intended workload before evaluating two-speaker conversations:
 
-| Metric | CROON | Gemini 4 Paid | GPT Realtime | Qwen 3.8 |
+| Metric | CROON | Gemini 4 | GPT Realtime | Qwen 3.8 |
 |---|---:|---:|---:|---:|
 | **Blind listenability, full / steady (1-5)** | 3.33 / **3.67** | **3.56** / 3.33 | 2.22 / 2.17 | 2.89 / 2.83 |
 | **Voice similarity, full / steady (1-5)** | **3.54 / 4.00** | 3.00 / 3.00 | 1.05 / 1.10 | 2.18 / 2.33 |
@@ -44,7 +44,7 @@ Included so readers can see how single-speaker S2S models perform on their inten
 
 We deliberately kept full-clip scores (including warm-up) and bundled audio excerpts of CROON's own failures:
 
-1. **Slower start-of-turn latency than Gemini 4**: Across all 5 clips, Gemini 4 Paid began speaking translated audio faster (`1.56s` p50 on duo clips vs CROON `4.22s`, and `1.65s` vs `7.45s` on the 90s single-speaker clip).
+1. **Slower start-of-turn latency than Gemini 4**: Across all 5 clips, Gemini 4 Live Translate began speaking translated audio faster (`1.56s` p50 on duo clips vs CROON `4.22s`, and `1.65s` vs `7.45s` on the 90s single-speaker clip).
 2. **First 20-40s warm-up voice switches**: Before enough clean speech accumulates for each speaker, CROON's initial placeholder voice occasionally chose the wrong gender before switching to the matched voice:
    - Listen: [`audio/excerpts/croon_failure_warmup_es_en_25-45s.mp3`](./audio/excerpts/croon_failure_warmup_es_en_25-45s.mp3) (male speaker Fernando briefly voiced as female at 29-39s before locking in)
    - Listen: [`audio/excerpts/croon_failure_warmup_ja_en_20-40s.mp3`](./audio/excerpts/croon_failure_warmup_ja_en_20-40s.mp3) (female speaker Hoshiyumi briefly voiced as male at 23-34s before switching)

@@ -15,7 +15,7 @@ We explicitly include the single-speaker control clip (`solo-en-ja`, NASA Public
 All four systems received the exact same 16 kHz / 24 kHz mono real-time PCM stream on **2026-12-03**, with zero manual editing or retries:
 
 1. **CROON**: Production live dubbing pipeline as shipped in the iOS app (iPhone, iPhone Duo, and iPad; 60 recognition languages / 82 dubbing languages), default speaker-matched voice mode.
-2. **Gemini 4 Live Translate** (`gemini-4-live-translate`, Paid Tier): Gemini Live API (`v1beta` `BidiGenerateContent`), 16 kHz input / 24 kHz output, `echoTargetLanguage: false`, default instant voice replication, `contextWindowCompression` and `sessionResumption` enabled.
+2. **Gemini 4 Live Translate** (`gemini-4-live-translate`): Gemini Live API (`v1beta` `BidiGenerateContent`), 16 kHz input / 24 kHz output, `echoTargetLanguage: false`, default instant voice replication, `contextWindowCompression` and `sessionResumption` enabled.
 3. **GPT Realtime Translate** (`gpt-realtime-translate`): OpenAI Realtime Translations WebSocket, 24 kHz input/output, `gpt-4o-transcribe` input transcription, default output voice.
 4. **Qwen 3.8 LiveTranslate** (`qwen3.8-livetranslate-flash-realtime`, International endpoint): 16 kHz input / 24 kHz output, `qwen3-asr-flash-realtime` input transcription, `enable_voice_clone: true` (`frequency: "always"`).
 
