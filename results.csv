@@ -1,0 +1,26 @@
+clip,youtube_id,language_pair,duration_sec,speakers,system,measured_date,listenability_1_5,voice_similarity_1_5,translation_accuracy_1_5,continuity_1_5,wrong_speaker_utterances,total_evaluated_utterances
+film,xj7sYdMEKec,en-ja,257,F+M,CROON,2026-11-29,4.12,4.00,4.94,5.00,0,36
+film,xj7sYdMEKec,en-ja,257,F+M,Gemini 4 Live Translate,2026-12-03,2.00,2.11,4.50,2.88,16,36
+film,xj7sYdMEKec,en-ja,257,F+M,Gemini 3.5 (ref),2026-11-29,2.25,2.22,4.47,3.12,14,36
+film,xj7sYdMEKec,en-ja,257,F+M,GPT Realtime Translate,2026-11-29,1.38,2.00,4.11,2.12,13,36
+film,xj7sYdMEKec,en-ja,257,F+M,Qwen 3.8 LiveTranslate,2026-11-29,1.50,3.00,4.67,1.25,2,36
+talk,zJ8Jfx_GzbY,ja-en,540,F+F,CROON,2026-11-29,4.18,3.52,4.69,5.00,1,104
+talk,zJ8Jfx_GzbY,ja-en,540,F+F,Gemini 4 Live Translate,2026-12-03,2.24,2.53,4.38,2.53,49,102
+talk,zJ8Jfx_GzbY,ja-en,540,F+F,Gemini 3.5 (ref),2026-11-29,1.18,1.17,3.59,2.71,0,102
+talk,zJ8Jfx_GzbY,ja-en,540,F+F,GPT Realtime Translate,2026-11-29,1.65,1.89,3.92,2.29,0,101
+talk,zJ8Jfx_GzbY,ja-en,540,F+F,Qwen 3.8 LiveTranslate,2026-11-29,1.24,2.97,4.67,1.12,3,101
+variety,wlmKkCKu7H4,ko-ja,540,F+M,CROON,2026-11-29,4.06,3.91,4.58,4.65,1,118
+variety,wlmKkCKu7H4,ko-ja,540,F+M,Gemini 4 Live Translate,2026-12-03,1.94,1.75,4.38,2.47,60,116
+variety,wlmKkCKu7H4,ko-ja,540,F+M,Gemini 3.5 (ref),2026-11-29,1.00,1.51,4.01,2.18,57,116
+variety,wlmKkCKu7H4,ko-ja,540,F+M,GPT Realtime Translate,2026-11-29,1.47,2.09,4.16,1.82,43,114
+variety,wlmKkCKu7H4,ko-ja,540,F+M,Qwen 3.8 LiveTranslate,2026-11-29,1.47,2.25,4.42,1.18,43,114
+sports,1zX4BJDAJsc,es-en,540,M+M,CROON,2026-11-29,4.47,4.64,4.82,4.76,0,22
+sports,1zX4BJDAJsc,es-en,540,M+M,Gemini 4 Live Translate,2026-12-03,3.18,2.00,4.32,3.47,7,22
+sports,1zX4BJDAJsc,es-en,540,M+M,Gemini 3.5 (ref),2026-11-29,2.41,2.00,4.27,3.47,0,22
+sports,1zX4BJDAJsc,es-en,540,M+M,GPT Realtime Translate,2026-11-29,3.06,2.00,4.45,3.24,7,22
+sports,1zX4BJDAJsc,es-en,540,M+M,Qwen 3.8 LiveTranslate,2026-11-29,1.94,3.55,4.50,1.35,0,22
+overall_4clips,ALL,en-ja/ja-en/ko-ja/es-en,1877,mixed,CROON,2026-11-29,4.22,3.83,4.69,4.83,2,280
+overall_4clips,ALL,en-ja/ja-en/ko-ja/es-en,1877,mixed,Gemini 4 Live Translate,2026-12-03,2.39,2.11,4.39,2.83,132,276
+overall_4clips,ALL,en-ja/ja-en/ko-ja/es-en,1877,mixed,Gemini 3.5 (ref),2026-11-29,1.63,1.51,3.93,2.83,71,276
+overall_4clips,ALL,en-ja/ja-en/ko-ja/es-en,1877,mixed,GPT Realtime Translate,2026-11-29,1.97,2.00,4.09,2.41,63,273
+overall_4clips,ALL,en-ja/ja-en/ko-ja/es-en,1877,mixed,Qwen 3.8 LiveTranslate,2026-11-29,1.54,2.72,4.55,1.22,48,273
