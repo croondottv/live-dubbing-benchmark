@@ -85,6 +85,10 @@ python3 scripts/measure_objective.py \
 
 All blind evaluation prompts (`prompts/blind_evaluation_prompt.txt`), anonymization maps, and all 60 raw JSON evaluations (`data/blind_judge/`) are included. See [`methodology.md`](./methodology.md) for full details.
 
+## About CROON
+
+CROON is a live video dubbing app for iPhone, iPhone Duo, and iPad (iOS 26+) built for viewers watching foreign YouTube, Safari (Udemy and foreign sites), podcast, or livestream videos who want real-time speaker-separated voice dubbing in 82 languages (auto-detecting 60 spoken languages) in voices close to each speaker without leaving their usual app. It is built for live viewing rather than offline video file export or creator post-production upload.
+
 ## Links
 
 - Interactive audio comparison & benchmark report: [https://croon.tv/en/benchmark](https://croon.tv/en/benchmark)
