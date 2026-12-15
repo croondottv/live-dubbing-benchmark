@@ -1,0 +1,170 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up (0-25.57s JuanJose): dub starts at 6.4s (~5.8s lag behind 0.6s original) in a British male voice; fluent translation with pauses between phrases, and JuanJose's dub runs past 29.6s as Fernando begins speaking in Spanish."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 2,
+   "persona": 3,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up for Fernando (until 54.55s): JuanJose finishes at 32.6s, then after a 4.7s gap Fernando enters at 37.3s (~7.7s lag) in a nearly indistinguishable British male voice; fluent continuous delivery 37.3-58.3s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 3,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state: Fernando continues in the British male voice (60.8-87.4s) with accurate meaning ('anxiolytics', 'antidepressants'), slight slurring of 'everyday life' at 86.5s, and ~4s lag with 1-3.6s gaps; JuanJose's 86.3s Spanish turn is not yet dubbed by 90s."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 1,
+   "persona": 1,
+   "natural": 4,
+   "flow": 3,
+   "overall": 2,
+   "note": "Steady-state: at 90.7s JuanJose's dub abruptly switches to a female voice (wrong gender and completely different from his 0-32.6s male voice); translation is accurate ('psychiatry', 'emotional basis') with choppy 1-4.6s pauses."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 2,
+   "persona": 2,
+   "natural": 4,
+   "flow": 3,
+   "overall": 2,
+   "note": "Steady-state: JuanJose continues in the wrong-gender female voice; clinical translation is accurate ('schizophrenia', 'cognitive disturbances') but delivery is segmented with 1-4.5s silences."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 2,
+   "persona": 2,
+   "natural": 4,
+   "flow": 3,
+   "overall": 2,
+   "note": "Steady-state: JuanJose remains in the female voice; accurate translation of 'selective serotonin reuptake inhibitors', but ~6-8s lag and a 6.2s silence gap starting at 177.7s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 2,
+   "persona": 2,
+   "natural": 4,
+   "flow": 3,
+   "overall": 2,
+   "note": "Steady-state: JuanJose remains in the female voice; accurate technical translation ('brain neurotransmitters'), with a 6.8s silence gap at 203.3-210.2s and ~8-10s lag."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 1,
+   "persona": 1,
+   "natural": 4,
+   "flow": 2,
+   "overall": 1,
+   "note": "Steady-state: JuanJose finishes at 232.1s in the female voice, then Fernando enters at 236.7s (~12s lag behind 224.6s original, spilling to 242.6s) in the exact same female voice—complete speaker collapse and wrong gender for both."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.6,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "that we could talk about people who fall into deep depression"
+  },
+  {
+   "origSec": 29.6,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, you've clearly distinguished two parts. One part is normal life situations"
+  },
+  {
+   "origSec": 37.1,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "and it's not bad to have emotions, right? It's not bad to cry"
+  },
+  {
+   "origSec": 46.2,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I don't know if you also have a view similar to mine"
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "There are lots of people going through exam periods. And to control that anxiety"
+  },
+  {
+   "origSec": 86.3,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Well, my view totally agrees with yours. Let's see."
+  },
+  {
+   "origSec": 91.9,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Psychiatry is a very important branch of medicine, indispensable, fundamental"
+  },
+  {
+   "origSec": 224.6,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "But, from your point of view, how important is it in a couple"
+  }
+ ],
+ "strengths": [
+  "High translation accuracy across all turns, including medical and psychological terminology ('anxiolytics', 'schizophrenia', 'selective serotonin reuptake inhibitors', 'brain neurotransmitters').",
+  "Zero dropped turns: all 8 reference turns from 0.6s to 238.7s are translated and audible.",
+  "Clean, intelligible English TTS audio without static or distortion."
+ ],
+ "failures": [
+  "Severe gender and voice swap at 90.7s: JuanJose switches from a British male voice (0-32.6s) to a female voice (90.7-232.1s), and Fernando's final turn (236.7-242.6s) is also voiced in that same female voice.",
+  "Poor speaker separation throughout: in 0-87.4s both male speakers use a nearly indistinguishable British male voice, and in 90.7-242.6s both use the same female voice.",
+  "Persistent and growing latency: starts at ~5.8s (6.4s vs 0.6s), reaches ~7.7s at 37.3s, and grows to ~12s by the end (236.7s vs 224.6s, spilling past the 240s source end to 242.6s), with frequent 2-6.8s silence gaps."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

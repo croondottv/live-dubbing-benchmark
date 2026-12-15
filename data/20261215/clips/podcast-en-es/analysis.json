@@ -1,0 +1,3828 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Katey Sagal",
+  "Neal Brennan"
+ ],
+ "origBetweenCos": 0.1634,
+ "origF0": {
+  "Katey Sagal": 166.7,
+  "Neal Brennan": 117.6
+ },
+ "cloneCut": {
+  "Katey Sagal": {
+   "fromSrcSec": 25.51
+  },
+  "Neal Brennan": {
+   "fromSrcSec": 60.67
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.51,
+   "e": 10.83,
+   "text": "And the casting people said to me, literally to my face, \"You're just not TV type.\" You're, you're, you— you should go do something else.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 11.31,
+   "e": 13.95,
+   "text": " Like, don't act? Don't perform?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 14.31,
+   "e": 22.41,
+   "text": " Go be theatrical. Go— I think I was, like I said, I was very emotional, so I was probably way over the top, whatever it was I was doing.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 22.65,
+   "e": 23.43,
+   "text": " Got it, got it, got it.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 23.67,
+   "e": 26.73,
+   "text": " And they were like, \"But also, this was the days of Dallas",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "1",
+   "s": 31.41,
+   "e": 31.95,
+   "text": " Dynasty.\"",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "1",
+   "s": 34.59,
+   "e": 38.85,
+   "text": " Everybody was blonde and perfect and— I just didn't fit the mold, so.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 39.09,
+   "e": 40.77,
+   "text": " Can we talk more about drugs and alcohol?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 40.89,
+   "e": 42.03,
+   "text": " Sure. Whatever you'd like.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 42.27,
+   "e": 55.17,
+   "text": " What were you— so would you get drunk every day? Just, was it the kind of thing you'd drink and then do coke to, say, to sober up and then get drunk again? The yo-yo thing?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 55.35,
+   "e": 62.43,
+   "text": " That would be like a weekend situation. But I was very functioning. It started when I was 14 years old. I was a fat kid.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 63.03,
+   "e": 64.17,
+   "text": " Yeah, that was one of our blocks.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 64.41,
+   "e": 68.67,
+   "text": " My parents took me to the doctor, and the doctor gave me amphetamines.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 68.91,
+   "e": 69.81,
+   "text": " There you go. Now we're talking.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 69.99,
+   "e": 81.87,
+   "text": " It was so fun. And I didn't lose a pound, but I felt so much better. I probably— I needed antidepressants is probably the truth, because I was kind of a dark, sad, fat kid.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 82.11,
+   "e": 83.73,
+   "text": " Okay. You were eating your—",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 83.91,
+   "e": 85.05,
+   "text": " Eating my feelings.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 85.53,
+   "e": 88.83,
+   "text": " And even methadone— even amphetamines didn't make it down.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 89.07,
+   "e": 100.41,
+   "text": " Not a huge difference. I mean, you know, it— but it did start a lifelong need for something to change the way I felt. That's what it started.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 100.71,
+   "e": 104.19,
+   "text": " So just, you didn't like the way you felt in your body?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 104.55,
+   "e": 108.09,
+   "text": " I felt much better when I was on amphetamines. I didn't really—",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 108.09,
+   "e": 112.11,
+   "text": " Okay, so you didn't mind the way you woke up or the way you were at 11 a.m. or whatever.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 113.85,
+   "e": 114.39,
+   "text": " Uh, I— I probably—",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 114.39,
+   "e": 115.05,
+   "text": " But there was a better—",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 115.59,
+   "e": 127.17,
+   "text": " It was better. There was a better way to go. I was chattier. I was more— I thought I was just very badass and cool and kind of— because I was— I was— I grew up on the West Side.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 127.29,
+   "e": 129.27,
+   "text": " You are— what's interesting is, like, you are, though.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 129.69,
+   "e": 129.87,
+   "text": " Yeah.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 129.93,
+   "e": 144.99,
+   "text": " Do you know what I mean? Like, you— like, you are. So I'm wondering what— what you look like or what— how you were presenting back then. Do you think that your— what's cool about you now, or what's— or what the thing that I think is cool about you now is comfort in your own skin?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 145.29,
+   "e": 159.93,
+   "text": " Oh. That's a big contributor. Absolutely. I think now, at this time of my life, I really don't give a fuck when anybody really thinks. I mean, I— you know, I want to be kind and polite, but you know what I mean.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 160.35,
+   "e": 161.67,
+   "text": " Yeah. Yeah.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 162.15,
+   "e": 184.77,
+   "text": " I'm not out to impress. I don't have big FOMO anymore. I don't have any of that. But growing up, I was kind of like— here's a perfect example— I was always the bride's maid, never the bride. My best friend was, like, gorgeous. This knockout girl that I just loved her. She was so great. And she was older than me, and all the boys liked her, and the boys didn't like me. So that's a pretty good snapshot.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 184.89,
+   "e": 186.27,
+   "text": " Because you were fat? What?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 186.99,
+   "e": 191.37,
+   "text": " I think so. That's what I would say. You know, it's a pretty superficial age. High school.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 191.55,
+   "e": 205.89,
+   "text": " High school through death is pretty superficial. The whole thing's pretty superficial, Katie, let's be honest. And— okay, so— and then when did you figure out— I'm assuming— when did you start to be not fat?",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 206.31,
+   "e": 215.19,
+   "text": " Oh, by the time I was in my 20s. By the time I started to— to go on the road, by the time I found cocaine, by the time I— you know.",
+   "who": "Katey Sagal"
+  },
+  {
+   "spk": "2",
+   "s": 215.25,
+   "e": 216.21,
+   "text": " Before there was Ozempic.",
+   "who": "Neal Brennan"
+  },
+  {
+   "spk": "1",
+   "s": 216.75,
+   "e": 239.55,
+   "text": " Yeah. Before there was Ozempic, there was cocaine. Not legal, but probably around then. But it's interesting when you grow up with that image of yourself. You know, it takes a long time to let her go away. So, I mean, I still have my days sometimes when I don't quite see myself clearly, and I've learned.",
+   "who": "Katey Sagal"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 126,
+    "voicedLines": 126,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.97,
+    "headToVoiceP50Sec": 4.933,
+    "headToVoiceP95Sec": 13.791,
+    "endToVoiceP50Sec": 1.372,
+    "endToVoiceP95Sec": 2.838,
+    "driftSec": 0.0,
+    "tailOverrunSec": 22.6,
+    "nMatched": 126
+   },
+   "quality": {
+    "activeSec": 245.1,
+    "dbfsMedian": -15.1,
+    "dbfsStdev": 0.45,
+    "clipPpm": 0.0,
+    "microGaps": 147
+   },
+   "voiceAll": {
+    "segments": 114,
+    "ownCos": 0.2553,
+    "wrongShare": 0.079,
+    "dubBetweenCos": 0.3425,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 114,
+     "sameSideShare": 0.86
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 78,
+      "ownCos": 0.2854,
+      "f0MedianHz": 148.1
+     },
+     "Neal Brennan": {
+      "n": 36,
+      "ownCos": 0.1899,
+      "f0MedianHz": 106.7
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 90,
+    "ownCos": 0.2731,
+    "wrongShare": 0.056,
+    "dubBetweenCos": 0.3299,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 90,
+     "sameSideShare": 0.867
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 63,
+      "ownCos": 0.2982,
+      "f0MedianHz": 148.1
+     },
+     "Neal Brennan": {
+      "n": 27,
+      "ownCos": 0.2145,
+      "f0MedianHz": 105.3
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "es",
+    "languages": {
+     "es": 1278
+    },
+    "confidence_mean": 0.98,
+    "chars": 3636
+   },
+   "rows": [
+    {
+     "a": 5.28,
+     "b": 8.29,
+     "who": "Katey Sagal",
+     "srcT": 1.29,
+     "f0": 181.8,
+     "own": -0.02,
+     "other": {
+      "Neal Brennan": 0.0023
+     }
+    },
+    {
+     "a": 8.29,
+     "b": 10.97,
+     "who": "Katey Sagal",
+     "srcT": 3.69,
+     "f0": 166.7,
+     "own": -0.0019,
+     "other": {
+      "Neal Brennan": -0.0498
+     }
+    },
+    {
+     "a": 10.97,
+     "b": 13.81,
+     "who": "Katey Sagal",
+     "srcT": 6.23,
+     "f0": 181.8,
+     "own": 0.0892,
+     "other": {
+      "Neal Brennan": 0.0165
+     }
+    },
+    {
+     "a": 13.81,
+     "b": 15.94,
+     "who": "Katey Sagal",
+     "srcT": 4.95,
+     "f0": 153.8,
+     "own": 0.3353,
+     "other": {
+      "Neal Brennan": 0.2009
+     }
+    },
+    {
+     "a": 16.87,
+     "b": 18.48,
+     "who": "Neal Brennan",
+     "srcT": 11.43,
+     "f0": 125.0,
+     "own": -0.0195,
+     "other": {
+      "Katey Sagal": 0.0724
+     }
+    },
+    {
+     "a": 18.48,
+     "b": 19.6,
+     "who": "Neal Brennan",
+     "srcT": 11.97,
+     "f0": 137.9,
+     "own": -0.0575,
+     "other": {
+      "Katey Sagal": 0.0426
+     }
+    },
+    {
+     "a": 19.6,
+     "b": 21.09,
+     "who": "Katey Sagal",
+     "srcT": 14.31,
+     "f0": 148.1,
+     "own": 0.2513,
+     "other": {
+      "Neal Brennan": 0.1954
+     }
+    },
+    {
+     "a": 21.09,
+     "b": 22.09,
+     "who": "Katey Sagal",
+     "srcT": 10.05,
+     "f0": 153.8,
+     "own": 0.27,
+     "other": {
+      "Neal Brennan": 0.1654
+     }
+    },
+    {
+     "a": 22.09,
+     "b": 25.06,
+     "who": "Katey Sagal",
+     "srcT": 16.77,
+     "f0": 153.8,
+     "own": 0.3002,
+     "other": {
+      "Neal Brennan": 0.1679
+     }
+    },
+    {
+     "a": 25.06,
+     "b": 27.28,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 148.1,
+     "own": 0.2401,
+     "other": {
+      "Neal Brennan": 0.1743
+     }
+    },
+    {
+     "a": 27.28,
+     "b": 28.88,
+     "who": "Katey Sagal",
+     "srcT": 16.77,
+     "f0": 142.9,
+     "own": 0.1813,
+     "other": {
+      "Neal Brennan": 0.0772
+     }
+    },
+    {
+     "a": 28.88,
+     "b": 30.59,
+     "who": "Neal Brennan",
+     "srcT": 22.65,
+     "f0": 142.9,
+     "own": 0.0585,
+     "other": {
+      "Katey Sagal": -0.0055
+     }
+    },
+    {
+     "a": 30.59,
+     "b": 33.13,
+     "who": "Katey Sagal",
+     "srcT": 17.43,
+     "f0": 173.9,
+     "own": 0.3244,
+     "other": {
+      "Neal Brennan": 0.1323
+     }
+    },
+    {
+     "a": 33.13,
+     "b": 34.97,
+     "who": "Katey Sagal",
+     "srcT": 18.15,
+     "f0": 142.9,
+     "own": 0.5152,
+     "other": {
+      "Neal Brennan": 0.1022
+     }
+    },
+    {
+     "a": 34.97,
+     "b": 36.05,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 166.7,
+     "own": 0.2605,
+     "other": {
+      "Neal Brennan": 0.1323
+     }
+    },
+    {
+     "a": 36.05,
+     "b": 37.07,
+     "who": "Katey Sagal",
+     "srcT": 32.07,
+     "f0": 151.0,
+     "own": 0.4044,
+     "other": {
+      "Neal Brennan": 0.087
+     }
+    },
+    {
+     "a": 37.07,
+     "b": 38.65,
+     "who": "Katey Sagal",
+     "srcT": 21.33,
+     "f0": 137.9,
+     "own": 0.3342,
+     "other": {
+      "Neal Brennan": 0.188
+     }
+    },
+    {
+     "a": 38.65,
+     "b": 39.94,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 112.9,
+     "own": 0.08,
+     "other": {
+      "Neal Brennan": -0.0534
+     }
+    },
+    {
+     "a": 39.94,
+     "b": 40.79,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 142.9,
+     "own": 0.1851,
+     "other": {
+      "Neal Brennan": 0.0002
+     }
+    },
+    {
+     "a": 40.79,
+     "b": 42.81,
+     "who": "Katey Sagal",
+     "srcT": 25.23,
+     "f0": 137.9,
+     "own": 0.3138,
+     "other": {
+      "Neal Brennan": 0.1958
+     }
+    },
+    {
+     "a": 42.81,
+     "b": 45.02,
+     "who": "Neal Brennan",
+     "srcT": 39.21,
+     "f0": 117.6,
+     "own": -0.0531,
+     "other": {
+      "Katey Sagal": 0.067
+     }
+    },
+    {
+     "a": 45.71,
+     "b": 46.86,
+     "who": "Katey Sagal",
+     "srcT": 34.59,
+     "f0": 181.8,
+     "own": 0.1426,
+     "other": {
+      "Neal Brennan": 0.159
+     }
+    },
+    {
+     "a": 48.34,
+     "b": 51.06,
+     "who": "Neal Brennan",
+     "srcT": 42.33,
+     "f0": 111.1,
+     "own": 0.2494,
+     "other": {
+      "Katey Sagal": 0.0344
+     }
+    },
+    {
+     "a": 51.06,
+     "b": 53.1,
+     "who": "Neal Brennan",
+     "srcT": 46.59,
+     "f0": 117.6,
+     "own": 0.2146,
+     "other": {
+      "Katey Sagal": 0.0085
+     }
+    },
+    {
+     "a": 53.1,
+     "b": 55.77,
+     "who": "Neal Brennan",
+     "srcT": 47.13,
+     "f0": 108.1,
+     "own": 0.2708,
+     "other": {
+      "Katey Sagal": 0.0376
+     }
+    },
+    {
+     "a": 55.77,
+     "b": 59.38,
+     "who": "Neal Brennan",
+     "srcT": 45.03,
+     "f0": 105.3,
+     "own": 0.1129,
+     "other": {
+      "Katey Sagal": -0.0364
+     }
+    },
+    {
+     "a": 59.38,
+     "b": 60.88,
+     "who": "Neal Brennan",
+     "srcT": 47.43,
+     "f0": 97.6,
+     "own": 0.2707,
+     "other": {
+      "Katey Sagal": -0.0215
+     }
+    },
+    {
+     "a": 61.58,
+     "b": 64.35,
+     "who": "Katey Sagal",
+     "srcT": 55.35,
+     "f0": 142.9,
+     "own": 0.382,
+     "other": {
+      "Neal Brennan": 0.176
+     }
+    },
+    {
+     "a": 64.35,
+     "b": 66.23,
+     "who": "Katey Sagal",
+     "srcT": 56.91,
+     "f0": 137.9,
+     "own": 0.3238,
+     "other": {
+      "Neal Brennan": 0.0809
+     }
+    },
+    {
+     "a": 66.23,
+     "b": 69.7,
+     "who": "Katey Sagal",
+     "srcT": 57.09,
+     "f0": 153.8,
+     "own": 0.3386,
+     "other": {
+      "Neal Brennan": 0.1643
+     }
+    },
+    {
+     "a": 69.7,
+     "b": 71.22,
+     "who": "Katey Sagal",
+     "srcT": 57.09,
+     "f0": 142.9,
+     "own": 0.2753,
+     "other": {
+      "Neal Brennan": 0.2151
+     }
+    },
+    {
+     "a": 71.22,
+     "b": 73.85,
+     "who": "Neal Brennan",
+     "srcT": 63.15,
+     "f0": 119.4,
+     "own": 0.2285,
+     "other": {
+      "Katey Sagal": 0.0814
+     }
+    },
+    {
+     "a": 73.85,
+     "b": 75.99,
+     "who": "Katey Sagal",
+     "srcT": 64.53,
+     "f0": 148.1,
+     "own": 0.3167,
+     "other": {
+      "Neal Brennan": 0.1435
+     }
+    },
+    {
+     "a": 75.99,
+     "b": 78.13,
+     "who": "Katey Sagal",
+     "srcT": 65.73,
+     "f0": 142.9,
+     "own": 0.3,
+     "other": {
+      "Neal Brennan": 0.1651
+     }
+    },
+    {
+     "a": 78.13,
+     "b": 79.01,
+     "who": "Neal Brennan",
+     "srcT": 68.91,
+     "f0": 133.3,
+     "own": 0.1948,
+     "other": {
+      "Katey Sagal": 0.0559
+     }
+    },
+    {
+     "a": 79.01,
+     "b": 79.95,
+     "who": "Neal Brennan",
+     "srcT": 69.33,
+     "f0": 100.0,
+     "own": 0.0603,
+     "other": {
+      "Katey Sagal": 0.0631
+     }
+    },
+    {
+     "a": 79.95,
+     "b": 81.44,
+     "who": "Katey Sagal",
+     "srcT": 57.51,
+     "f0": 153.8,
+     "own": 0.2792,
+     "other": {
+      "Neal Brennan": 0.1422
+     }
+    },
+    {
+     "a": 82.2,
+     "b": 83.88,
+     "who": "Katey Sagal",
+     "srcT": 71.37,
+     "f0": 160.0,
+     "own": 0.2357,
+     "other": {
+      "Neal Brennan": 0.2006
+     }
+    },
+    {
+     "a": 83.88,
+     "b": 85.94,
+     "who": "Katey Sagal",
+     "srcT": 72.39,
+     "f0": 156.9,
+     "own": 0.2789,
+     "other": {
+      "Neal Brennan": 0.204
+     }
+    },
+    {
+     "a": 85.94,
+     "b": 88.99,
+     "who": "Katey Sagal",
+     "srcT": 74.79,
+     "f0": 153.8,
+     "own": 0.3701,
+     "other": {
+      "Neal Brennan": 0.1096
+     }
+    },
+    {
+     "a": 88.99,
+     "b": 91.08,
+     "who": "Katey Sagal",
+     "srcT": 68.19,
+     "f0": 137.9,
+     "own": 0.269,
+     "other": {
+      "Neal Brennan": 0.1493
+     }
+    },
+    {
+     "a": 91.08,
+     "b": 94.38,
+     "who": "Katey Sagal",
+     "srcT": 78.57,
+     "f0": 137.9,
+     "own": 0.1773,
+     "other": {
+      "Neal Brennan": 0.1764
+     }
+    },
+    {
+     "a": 95.1,
+     "b": 99.28,
+     "who": "Neal Brennan",
+     "srcT": 82.71,
+     "f0": 105.3,
+     "own": 0.2929,
+     "other": {
+      "Katey Sagal": 0.0385
+     }
+    },
+    {
+     "a": 99.28,
+     "b": 100.62,
+     "who": "Neal Brennan",
+     "srcT": 87.33,
+     "f0": 88.0,
+     "own": 0.1853,
+     "other": {
+      "Katey Sagal": -0.0254
+     }
+    },
+    {
+     "a": 100.62,
+     "b": 102.25,
+     "who": "Katey Sagal",
+     "srcT": 89.07,
+     "f0": 129.0,
+     "own": 0.2714,
+     "other": {
+      "Neal Brennan": 0.1366
+     }
+    },
+    {
+     "a": 102.25,
+     "b": 105.91,
+     "who": "Katey Sagal",
+     "srcT": 90.21,
+     "f0": 142.9,
+     "own": 0.3715,
+     "other": {
+      "Neal Brennan": 0.0705
+     }
+    },
+    {
+     "a": 105.91,
+     "b": 108.29,
+     "who": "Katey Sagal",
+     "srcT": 93.33,
+     "f0": 148.1,
+     "own": 0.3403,
+     "other": {
+      "Neal Brennan": 0.1541
+     }
+    },
+    {
+     "a": 108.92,
+     "b": 110.05,
+     "who": "Katey Sagal",
+     "srcT": 92.49,
+     "f0": 142.9,
+     "own": 0.2383,
+     "other": {
+      "Neal Brennan": 0.0964
+     }
+    },
+    {
+     "a": 110.05,
+     "b": 112.98,
+     "who": "Neal Brennan",
+     "srcT": 100.95,
+     "f0": 100.0,
+     "own": 0.2058,
+     "other": {
+      "Katey Sagal": 0.0222
+     }
+    },
+    {
+     "a": 112.98,
+     "b": 113.98,
+     "who": "Neal Brennan",
+     "srcT": 102.63,
+     "f0": 105.3,
+     "own": 0.3776,
+     "other": {
+      "Katey Sagal": 0.1678
+     }
+    },
+    {
+     "a": 113.98,
+     "b": 116.86,
+     "who": "Katey Sagal",
+     "srcT": 98.31,
+     "f0": 145.5,
+     "own": 0.3076,
+     "other": {
+      "Neal Brennan": 0.1767
+     }
+    },
+    {
+     "a": 116.86,
+     "b": 118.1,
+     "who": "Neal Brennan",
+     "srcT": 101.43,
+     "f0": 160.0,
+     "own": 0.1152,
+     "other": {
+      "Katey Sagal": 0.4842
+     }
+    },
+    {
+     "a": 118.1,
+     "b": 121.62,
+     "who": "Neal Brennan",
+     "srcT": 101.43,
+     "f0": 102.6,
+     "own": 0.2758,
+     "other": {
+      "Katey Sagal": 0.0239
+     }
+    },
+    {
+     "a": 121.62,
+     "b": 124.03,
+     "who": "Neal Brennan",
+     "srcT": 102.15,
+     "f0": 102.6,
+     "own": 0.2658,
+     "other": {
+      "Katey Sagal": -0.0213
+     }
+    },
+    {
+     "a": 124.03,
+     "b": 126.46,
+     "who": "Neal Brennan",
+     "srcT": 111.62,
+     "f0": 105.3,
+     "own": 0.2358,
+     "other": {
+      "Katey Sagal": 0.0152
+     }
+    },
+    {
+     "a": 126.46,
+     "b": 127.41,
+     "who": "Neal Brennan",
+     "srcT": 111.63,
+     "f0": 105.3,
+     "own": 0.2102,
+     "other": {
+      "Katey Sagal": 0.0107
+     }
+    },
+    {
+     "a": 127.41,
+     "b": 128.98,
+     "who": "Katey Sagal",
+     "srcT": 113.97,
+     "f0": 163.3,
+     "own": 0.3034,
+     "other": {
+      "Neal Brennan": 0.203
+     }
+    },
+    {
+     "a": 128.98,
+     "b": 131.92,
+     "who": "Katey Sagal",
+     "srcT": 105.15,
+     "f0": 105.3,
+     "own": 0.0325,
+     "other": {
+      "Neal Brennan": 0.284
+     }
+    },
+    {
+     "a": 131.92,
+     "b": 132.9,
+     "who": "Katey Sagal",
+     "srcT": 105.15,
+     "f0": 145.5,
+     "own": 0.3047,
+     "other": {
+      "Neal Brennan": 0.167
+     }
+    },
+    {
+     "a": 132.9,
+     "b": 134.4,
+     "who": "Katey Sagal",
+     "srcT": 105.51,
+     "f0": 145.5,
+     "own": 0.3433,
+     "other": {
+      "Neal Brennan": 0.174
+     }
+    },
+    {
+     "a": 134.4,
+     "b": 135.99,
+     "who": "Katey Sagal",
+     "srcT": 105.87,
+     "f0": 137.9,
+     "own": 0.2976,
+     "other": {
+      "Neal Brennan": 0.2199
+     }
+    },
+    {
+     "a": 135.99,
+     "b": 138.6,
+     "who": "Katey Sagal",
+     "srcT": 117.15,
+     "f0": 167.0,
+     "own": 0.3401,
+     "other": {
+      "Neal Brennan": 0.1501
+     }
+    },
+    {
+     "a": 138.6,
+     "b": 140.62,
+     "who": "Katey Sagal",
+     "srcT": 122.31,
+     "f0": 142.9,
+     "own": 0.2144,
+     "other": {
+      "Neal Brennan": 0.0993
+     }
+    },
+    {
+     "a": 140.62,
+     "b": 144.49,
+     "who": "Katey Sagal",
+     "srcT": 116.07,
+     "f0": 160.0,
+     "own": 0.2831,
+     "other": {
+      "Neal Brennan": 0.1229
+     }
+    },
+    {
+     "a": 144.49,
+     "b": 145.97,
+     "who": "Neal Brennan",
+     "srcT": 127.29,
+     "f0": 98.8,
+     "own": 0.0599,
+     "other": {
+      "Katey Sagal": -0.0135
+     }
+    },
+    {
+     "a": 145.97,
+     "b": 148.49,
+     "who": "Neal Brennan",
+     "srcT": 127.65,
+     "f0": 116.0,
+     "own": 0.1727,
+     "other": {
+      "Katey Sagal": 0.0255
+     }
+    },
+    {
+     "a": 149.17,
+     "b": 150.57,
+     "who": "Neal Brennan",
+     "srcT": 128.49,
+     "f0": 117.6,
+     "own": 0.158,
+     "other": {
+      "Katey Sagal": 0.0134
+     }
+    },
+    {
+     "a": 150.57,
+     "b": 152.43,
+     "who": "Neal Brennan",
+     "srcT": 127.47,
+     "f0": 93.0,
+     "own": 0.1666,
+     "other": {
+      "Katey Sagal": -0.0115
+     }
+    },
+    {
+     "a": 152.43,
+     "b": 154.35,
+     "who": "Neal Brennan",
+     "srcT": 128.49,
+     "f0": 108.1,
+     "own": 0.1759,
+     "other": {
+      "Katey Sagal": 0.0291
+     }
+    },
+    {
+     "a": 154.35,
+     "b": 157.34,
+     "who": "Neal Brennan",
+     "srcT": 128.49,
+     "f0": 101.3,
+     "own": 0.2918,
+     "other": {
+      "Katey Sagal": 0.0399
+     }
+    },
+    {
+     "a": 157.34,
+     "b": 160.33,
+     "who": "Neal Brennan",
+     "srcT": 129.99,
+     "f0": 114.3,
+     "own": 0.1741,
+     "other": {
+      "Katey Sagal": -0.0522
+     }
+    },
+    {
+     "a": 160.33,
+     "b": 163.92,
+     "who": "Neal Brennan",
+     "srcT": 130.23,
+     "f0": 97.6,
+     "own": 0.2926,
+     "other": {
+      "Katey Sagal": -0.0087
+     }
+    },
+    {
+     "a": 163.92,
+     "b": 166.27,
+     "who": "Neal Brennan",
+     "srcT": 135.69,
+     "f0": 108.1,
+     "own": 0.2251,
+     "other": {
+      "Katey Sagal": 0.0273
+     }
+    },
+    {
+     "a": 167.02,
+     "b": 168.53,
+     "who": "Katey Sagal",
+     "srcT": 146.43,
+     "f0": 148.1,
+     "own": 0.3112,
+     "other": {
+      "Neal Brennan": 0.1261
+     }
+    },
+    {
+     "a": 168.53,
+     "b": 169.49,
+     "who": "Katey Sagal",
+     "srcT": 148.11,
+     "f0": 145.5,
+     "own": 0.3603,
+     "other": {
+      "Neal Brennan": 0.0221
+     }
+    },
+    {
+     "a": 169.49,
+     "b": 172.41,
+     "who": "Katey Sagal",
+     "srcT": 149.19,
+     "f0": 142.9,
+     "own": 0.3323,
+     "other": {
+      "Neal Brennan": 0.1252
+     }
+    },
+    {
+     "a": 172.41,
+     "b": 175.34,
+     "who": "Katey Sagal",
+     "srcT": 151.95,
+     "f0": 148.1,
+     "own": 0.3144,
+     "other": {
+      "Neal Brennan": 0.2227
+     }
+    },
+    {
+     "a": 175.34,
+     "b": 178.07,
+     "who": "Katey Sagal",
+     "srcT": 156.51,
+     "f0": 148.1,
+     "own": 0.2962,
+     "other": {
+      "Neal Brennan": 0.12
+     }
+    },
+    {
+     "a": 178.07,
+     "b": 179.93,
+     "who": "Katey Sagal",
+     "srcT": 149.85,
+     "f0": 151.0,
+     "own": 0.3005,
+     "other": {
+      "Neal Brennan": 0.2257
+     }
+    },
+    {
+     "a": 181.25,
+     "b": 182.79,
+     "who": "Katey Sagal",
+     "srcT": 162.15,
+     "f0": 156.9,
+     "own": 0.314,
+     "other": {
+      "Neal Brennan": 0.116
+     }
+    },
+    {
+     "a": 182.79,
+     "b": 185.25,
+     "who": "Katey Sagal",
+     "srcT": 159.87,
+     "f0": 142.9,
+     "own": 0.3072,
+     "other": {
+      "Neal Brennan": 0.1695
+     }
+    },
+    {
+     "a": 185.25,
+     "b": 186.63,
+     "who": "Katey Sagal",
+     "srcT": 154.71,
+     "f0": 148.1,
+     "own": 0.4713,
+     "other": {
+      "Neal Brennan": 0.1639
+     }
+    },
+    {
+     "a": 186.63,
+     "b": 188.72,
+     "who": "Katey Sagal",
+     "srcT": 157.95,
+     "f0": 153.8,
+     "own": 0.2642,
+     "other": {
+      "Neal Brennan": 0.2312
+     }
+    },
+    {
+     "a": 188.72,
+     "b": 190.16,
+     "who": "Katey Sagal",
+     "srcT": 168.45,
+     "f0": 181.8,
+     "own": 0.3427,
+     "other": {
+      "Neal Brennan": 0.0866
+     }
+    },
+    {
+     "a": 190.16,
+     "b": 193.15,
+     "who": "Katey Sagal",
+     "srcT": 169.65,
+     "f0": 135.6,
+     "own": 0.3108,
+     "other": {
+      "Neal Brennan": 0.1629
+     }
+    },
+    {
+     "a": 193.15,
+     "b": 195.96,
+     "who": "Katey Sagal",
+     "srcT": 169.65,
+     "f0": 173.9,
+     "own": 0.2411,
+     "other": {
+      "Neal Brennan": 0.1975
+     }
+    },
+    {
+     "a": 195.96,
+     "b": 198.94,
+     "who": "Katey Sagal",
+     "srcT": 166.65,
+     "f0": 137.9,
+     "own": 0.2893,
+     "other": {
+      "Neal Brennan": 0.1458
+     }
+    },
+    {
+     "a": 198.94,
+     "b": 200.15,
+     "who": "Katey Sagal",
+     "srcT": 169.65,
+     "f0": 181.8,
+     "own": 0.3736,
+     "other": {
+      "Neal Brennan": 0.1817
+     }
+    },
+    {
+     "a": 200.15,
+     "b": 203.7,
+     "who": "Katey Sagal",
+     "srcT": 171.21,
+     "f0": 148.1,
+     "own": 0.2314,
+     "other": {
+      "Neal Brennan": 0.1646
+     }
+    },
+    {
+     "a": 203.7,
+     "b": 205.07,
+     "who": "Katey Sagal",
+     "srcT": 170.19,
+     "f0": 153.8,
+     "own": 0.254,
+     "other": {
+      "Neal Brennan": 0.1515
+     }
+    },
+    {
+     "a": 205.07,
+     "b": 207.13,
+     "who": "Katey Sagal",
+     "srcT": 182.85,
+     "f0": 142.9,
+     "own": 0.3875,
+     "other": {
+      "Neal Brennan": 0.0963
+     }
+    },
+    {
+     "a": 207.13,
+     "b": 208.55,
+     "who": "Neal Brennan",
+     "srcT": 184.95,
+     "f0": 103.9,
+     "own": 0.1312,
+     "other": {
+      "Katey Sagal": 0.1054
+     }
+    },
+    {
+     "a": 208.55,
+     "b": 209.45,
+     "who": "Katey Sagal",
+     "srcT": 175.23,
+     "f0": 135.6,
+     "own": 0.2457,
+     "other": {
+      "Neal Brennan": 0.1179
+     }
+    },
+    {
+     "a": 209.45,
+     "b": 210.63,
+     "who": "Katey Sagal",
+     "srcT": 176.19,
+     "f0": 148.1,
+     "own": 0.29,
+     "other": {
+      "Neal Brennan": 0.022
+     }
+    },
+    {
+     "a": 210.63,
+     "b": 214.09,
+     "who": "Katey Sagal",
+     "srcT": 183.87,
+     "f0": 153.8,
+     "own": 0.2715,
+     "other": {
+      "Neal Brennan": 0.1603
+     }
+    },
+    {
+     "a": 214.09,
+     "b": 217.46,
+     "who": "Neal Brennan",
+     "srcT": 191.67,
+     "f0": 103.9,
+     "own": 0.2555,
+     "other": {
+      "Katey Sagal": -0.0542
+     }
+    },
+    {
+     "a": 217.46,
+     "b": 219.89,
+     "who": "Neal Brennan",
+     "srcT": 192.93,
+     "f0": 114.3,
+     "own": 0.1906,
+     "other": {
+      "Katey Sagal": 0.0019
+     }
+    },
+    {
+     "a": 219.89,
+     "b": 221.6,
+     "who": "Neal Brennan",
+     "srcT": 193.89,
+     "f0": 125.0,
+     "own": 0.2985,
+     "other": {
+      "Katey Sagal": 0.0049
+     }
+    },
+    {
+     "a": 221.6,
+     "b": 225.18,
+     "who": "Neal Brennan",
+     "srcT": 197.07,
+     "f0": 102.6,
+     "own": 0.2758,
+     "other": {
+      "Katey Sagal": -0.0327
+     }
+    },
+    {
+     "a": 225.18,
+     "b": 228.49,
+     "who": "Neal Brennan",
+     "srcT": 199.41,
+     "f0": 125.5,
+     "own": 0.274,
+     "other": {
+      "Katey Sagal": 0.01
+     }
+    },
+    {
+     "a": 228.49,
+     "b": 231.18,
+     "who": "Katey Sagal",
+     "srcT": 206.55,
+     "f0": 153.8,
+     "own": 0.3221,
+     "other": {
+      "Neal Brennan": 0.2027
+     }
+    },
+    {
+     "a": 231.18,
+     "b": 233.93,
+     "who": "Katey Sagal",
+     "srcT": 206.67,
+     "f0": 153.8,
+     "own": 0.3278,
+     "other": {
+      "Neal Brennan": 0.1045
+     }
+    },
+    {
+     "a": 233.93,
+     "b": 236.99,
+     "who": "Katey Sagal",
+     "srcT": 206.67,
+     "f0": 142.9,
+     "own": 0.2969,
+     "other": {
+      "Neal Brennan": 0.1361
+     }
+    },
+    {
+     "a": 236.99,
+     "b": 238.24,
+     "who": "Katey Sagal",
+     "srcT": 206.67,
+     "f0": 160.0,
+     "own": 0.3687,
+     "other": {
+      "Neal Brennan": 0.1592
+     }
+    },
+    {
+     "a": 238.24,
+     "b": 240.29,
+     "who": "Katey Sagal",
+     "srcT": 210.75,
+     "f0": 100.0,
+     "own": 0.0844,
+     "other": {
+      "Neal Brennan": 0.2639
+     }
+    },
+    {
+     "a": 240.95,
+     "b": 242.37,
+     "who": "Katey Sagal",
+     "srcT": 210.75,
+     "f0": 142.9,
+     "own": 0.3244,
+     "other": {
+      "Neal Brennan": 0.1564
+     }
+    },
+    {
+     "a": 242.37,
+     "b": 245.07,
+     "who": "Katey Sagal",
+     "srcT": 210.75,
+     "f0": 142.9,
+     "own": 0.3404,
+     "other": {
+      "Neal Brennan": 0.1259
+     }
+    },
+    {
+     "a": 245.07,
+     "b": 246.27,
+     "who": "Katey Sagal",
+     "srcT": 220.29,
+     "f0": 137.9,
+     "own": 0.2338,
+     "other": {
+      "Neal Brennan": 0.095
+     }
+    },
+    {
+     "a": 246.87,
+     "b": 248.96,
+     "who": "Katey Sagal",
+     "srcT": 212.43,
+     "f0": 186.1,
+     "own": 0.3605,
+     "other": {
+      "Neal Brennan": 0.1584
+     }
+    },
+    {
+     "a": 248.96,
+     "b": 252.09,
+     "who": "Katey Sagal",
+     "srcT": 222.93,
+     "f0": 148.1,
+     "own": 0.3039,
+     "other": {
+      "Neal Brennan": 0.1498
+     }
+    },
+    {
+     "a": 252.09,
+     "b": 255.07,
+     "who": "Katey Sagal",
+     "srcT": 218.31,
+     "f0": 145.5,
+     "own": 0.4277,
+     "other": {
+      "Neal Brennan": 0.141
+     }
+    },
+    {
+     "a": 255.07,
+     "b": 258.74,
+     "who": "Katey Sagal",
+     "srcT": 228.39,
+     "f0": 148.1,
+     "own": 0.2896,
+     "other": {
+      "Neal Brennan": 0.1676
+     }
+    },
+    {
+     "a": 258.74,
+     "b": 261.28,
+     "who": "Katey Sagal",
+     "srcT": 226.47,
+     "f0": 142.9,
+     "own": 0.4367,
+     "other": {
+      "Neal Brennan": 0.1061
+     }
+    },
+    {
+     "a": 261.28,
+     "b": 262.6,
+     "who": "Katey Sagal",
+     "srcT": 237.15,
+     "f0": 148.1,
+     "own": 0.2349,
+     "other": {
+      "Neal Brennan": 0.1593
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 248,
+     "promptTokens": 6200,
+     "responseTokens": 6200,
+     "estUsdPaid": 0.1519,
+     "estUsdPerMinPaid": 0.0366,
+     "estUsdPerHourPaid": 2.1961
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.22,
+    "bestLagSec": 2.7,
+    "headToVoiceP50Sec": 1.178,
+    "headToVoiceP95Sec": 2.836,
+    "endToVoiceP50Sec": -4.157,
+    "endToVoiceP95Sec": -0.197,
+    "driftSec": -3.14,
+    "tailOverrunSec": 3.52,
+    "nMatched": 27
+   },
+   "quality": {
+    "activeSec": 198.6,
+    "dbfsMedian": -18.3,
+    "dbfsStdev": 1.52,
+    "clipPpm": 0.0,
+    "microGaps": 71
+   },
+   "voiceAll": {
+    "segments": 27,
+    "ownCos": 0.0901,
+    "wrongShare": 0.519,
+    "dubBetweenCos": 0.9476,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 27,
+     "sameSideShare": 0.481
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 15,
+      "ownCos": 0.1377,
+      "f0MedianHz": 108.1
+     },
+     "Neal Brennan": {
+      "n": 12,
+      "ownCos": 0.0305,
+      "f0MedianHz": 106.7
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 21,
+    "ownCos": 0.0757,
+    "wrongShare": 0.524,
+    "dubBetweenCos": 0.9418,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 21,
+     "sameSideShare": 0.429
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 12,
+      "ownCos": 0.123,
+      "f0MedianHz": 106.7
+     },
+     "Neal Brennan": {
+      "n": 9,
+      "ownCos": 0.0126,
+      "f0MedianHz": 100.0
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "es",
+    "languages": {
+     "es": 1209
+    },
+    "confidence_mean": 0.976,
+    "chars": 3646
+   },
+   "rows": [
+    {
+     "a": 3.21,
+     "b": 13.53,
+     "who": "Katey Sagal",
+     "srcT": 0.51,
+     "f0": 148.1,
+     "own": 0.1616,
+     "other": {
+      "Neal Brennan": 0.1698
+     }
+    },
+    {
+     "a": 14.01,
+     "b": 16.65,
+     "who": "Neal Brennan",
+     "srcT": 11.31,
+     "f0": 156.9,
+     "own": 0.1427,
+     "other": {
+      "Katey Sagal": 0.2144
+     }
+    },
+    {
+     "a": 17.01,
+     "b": 25.11,
+     "who": "Katey Sagal",
+     "srcT": 14.31,
+     "f0": 148.1,
+     "own": 0.1864,
+     "other": {
+      "Neal Brennan": 0.1347
+     }
+    },
+    {
+     "a": 26.37,
+     "b": 29.43,
+     "who": "Katey Sagal",
+     "srcT": 23.67,
+     "f0": 137.9,
+     "own": 0.2419,
+     "other": {
+      "Neal Brennan": 0.0613
+     }
+    },
+    {
+     "a": 37.29,
+     "b": 41.55,
+     "who": "Katey Sagal",
+     "srcT": 34.59,
+     "f0": 102.6,
+     "own": 0.0366,
+     "other": {
+      "Neal Brennan": 0.0489
+     }
+    },
+    {
+     "a": 41.79,
+     "b": 43.47,
+     "who": "Neal Brennan",
+     "srcT": 39.09,
+     "f0": 114.3,
+     "own": 0.1125,
+     "other": {
+      "Katey Sagal": 0.0613
+     }
+    },
+    {
+     "a": 44.97,
+     "b": 57.87,
+     "who": "Neal Brennan",
+     "srcT": 42.27,
+     "f0": 108.1,
+     "own": -0.0018,
+     "other": {
+      "Katey Sagal": 0.1386
+     }
+    },
+    {
+     "a": 58.05,
+     "b": 65.13,
+     "who": "Katey Sagal",
+     "srcT": 55.35,
+     "f0": 111.1,
+     "own": 0.1606,
+     "other": {
+      "Neal Brennan": 0.0293
+     }
+    },
+    {
+     "a": 67.11,
+     "b": 71.37,
+     "who": "Katey Sagal",
+     "srcT": 64.41,
+     "f0": 114.3,
+     "own": 0.1074,
+     "other": {
+      "Neal Brennan": 0.0566
+     }
+    },
+    {
+     "a": 72.69,
+     "b": 84.57,
+     "who": "Katey Sagal",
+     "srcT": 69.99,
+     "f0": 111.1,
+     "own": 0.1473,
+     "other": {
+      "Neal Brennan": 0.0224
+     }
+    },
+    {
+     "a": 84.81,
+     "b": 86.43,
+     "who": "Neal Brennan",
+     "srcT": 82.11,
+     "f0": 88.9,
+     "own": -0.0031,
+     "other": {
+      "Katey Sagal": 0.1306
+     }
+    },
+    {
+     "a": 88.23,
+     "b": 91.53,
+     "who": "Neal Brennan",
+     "srcT": 85.53,
+     "f0": 100.0,
+     "own": -0.0403,
+     "other": {
+      "Katey Sagal": 0.1224
+     }
+    },
+    {
+     "a": 91.77,
+     "b": 103.11,
+     "who": "Katey Sagal",
+     "srcT": 89.07,
+     "f0": 108.1,
+     "own": 0.1435,
+     "other": {
+      "Neal Brennan": 0.0056
+     }
+    },
+    {
+     "a": 103.41,
+     "b": 106.89,
+     "who": "Neal Brennan",
+     "srcT": 100.71,
+     "f0": 114.3,
+     "own": 0.0061,
+     "other": {
+      "Katey Sagal": 0.1174
+     }
+    },
+    {
+     "a": 107.25,
+     "b": 110.79,
+     "who": "Katey Sagal",
+     "srcT": 104.55,
+     "f0": 102.6,
+     "own": 0.0748,
+     "other": {
+      "Neal Brennan": -0.0285
+     }
+    },
+    {
+     "a": 110.79,
+     "b": 114.81,
+     "who": "Neal Brennan",
+     "srcT": 108.09,
+     "f0": 105.3,
+     "own": 0.011,
+     "other": {
+      "Katey Sagal": 0.0817
+     }
+    },
+    {
+     "a": 118.29,
+     "b": 129.87,
+     "who": "Katey Sagal",
+     "srcT": 115.59,
+     "f0": 90.9,
+     "own": 0.1032,
+     "other": {
+      "Neal Brennan": 0.006
+     }
+    },
+    {
+     "a": 129.99,
+     "b": 131.97,
+     "who": "Neal Brennan",
+     "srcT": 127.29,
+     "f0": 121.2,
+     "own": -0.0037,
+     "other": {
+      "Katey Sagal": 0.0515
+     }
+    },
+    {
+     "a": 132.63,
+     "b": 147.69,
+     "who": "Neal Brennan",
+     "srcT": 129.93,
+     "f0": 100.0,
+     "own": 0.0049,
+     "other": {
+      "Katey Sagal": 0.0788
+     }
+    },
+    {
+     "a": 147.99,
+     "b": 162.63,
+     "who": "Katey Sagal",
+     "srcT": 145.29,
+     "f0": 95.2,
+     "own": 0.1311,
+     "other": {
+      "Neal Brennan": 0.108
+     }
+    },
+    {
+     "a": 163.05,
+     "b": 164.37,
+     "who": "Neal Brennan",
+     "srcT": 160.35,
+     "f0": 97.6,
+     "own": 0.105,
+     "other": {
+      "Katey Sagal": 0.1127
+     }
+    },
+    {
+     "a": 164.85,
+     "b": 187.47,
+     "who": "Katey Sagal",
+     "srcT": 162.15,
+     "f0": 108.1,
+     "own": 0.1205,
+     "other": {
+      "Neal Brennan": 0.1417
+     }
+    },
+    {
+     "a": 187.59,
+     "b": 188.97,
+     "who": "Neal Brennan",
+     "srcT": 184.89,
+     "f0": 90.9,
+     "own": -0.0245,
+     "other": {
+      "Katey Sagal": 0.1706
+     }
+    },
+    {
+     "a": 189.69,
+     "b": 194.07,
+     "who": "Katey Sagal",
+     "srcT": 186.99,
+     "f0": 105.3,
+     "own": 0.1812,
+     "other": {
+      "Neal Brennan": 0.0484
+     }
+    },
+    {
+     "a": 194.25,
+     "b": 208.59,
+     "who": "Neal Brennan",
+     "srcT": 191.55,
+     "f0": 108.1,
+     "own": 0.0578,
+     "other": {
+      "Katey Sagal": 0.1527
+     }
+    },
+    {
+     "a": 209.01,
+     "b": 217.89,
+     "who": "Katey Sagal",
+     "srcT": 206.31,
+     "f0": 100.0,
+     "own": 0.1573,
+     "other": {
+      "Neal Brennan": 0.0829
+     }
+    },
+    {
+     "a": 219.45,
+     "b": 242.25,
+     "who": "Katey Sagal",
+     "srcT": 216.75,
+     "f0": 129.0,
+     "own": 0.1122,
+     "other": {
+      "Neal Brennan": 0.0322
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 2.98,
+    "bestLagSec": 1.7,
+    "headToVoiceP50Sec": 4.254,
+    "headToVoiceP95Sec": 13.3,
+    "endToVoiceP50Sec": -4.727,
+    "endToVoiceP95Sec": 5.191,
+    "driftSec": -7.77,
+    "tailOverrunSec": 5.81,
+    "nMatched": 20
+   },
+   "quality": {
+    "activeSec": 182.3,
+    "dbfsMedian": -29.6,
+    "dbfsStdev": 3.04,
+    "clipPpm": 0.0,
+    "microGaps": 139
+   },
+   "voiceAll": {
+    "segments": 27,
+    "ownCos": 0.0727,
+    "wrongShare": 0.481,
+    "dubBetweenCos": 0.9129,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 27,
+     "sameSideShare": 0.667
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 15,
+      "ownCos": 0.0938,
+      "f0MedianHz": 166.7
+     },
+     "Neal Brennan": {
+      "n": 12,
+      "ownCos": 0.0463,
+      "f0MedianHz": 153.8
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 21,
+    "ownCos": 0.0823,
+    "wrongShare": 0.429,
+    "dubBetweenCos": 0.9125,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 21,
+     "sameSideShare": 0.667
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 12,
+      "ownCos": 0.0955,
+      "f0MedianHz": 163.3
+     },
+     "Neal Brennan": {
+      "n": 9,
+      "ownCos": 0.0646,
+      "f0MedianHz": 153.8
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "es",
+    "languages": {
+     "es": 1240
+    },
+    "confidence_mean": 0.975,
+    "chars": 3664
+   },
+   "rows": [
+    {
+     "a": 2.21,
+     "b": 12.53,
+     "who": "Katey Sagal",
+     "srcT": 0.51,
+     "f0": 190.5,
+     "own": 0.0855,
+     "other": {
+      "Neal Brennan": 0.1054
+     }
+    },
+    {
+     "a": 13.01,
+     "b": 15.65,
+     "who": "Neal Brennan",
+     "srcT": 11.31,
+     "f0": 181.8,
+     "own": -0.0167,
+     "other": {
+      "Katey Sagal": 0.0865
+     }
+    },
+    {
+     "a": 16.01,
+     "b": 24.11,
+     "who": "Katey Sagal",
+     "srcT": 14.31,
+     "f0": 173.9,
+     "own": 0.074,
+     "other": {
+      "Neal Brennan": 0.0463
+     }
+    },
+    {
+     "a": 25.37,
+     "b": 28.43,
+     "who": "Katey Sagal",
+     "srcT": 23.67,
+     "f0": 160.0,
+     "own": 0.1008,
+     "other": {
+      "Neal Brennan": 0.0607
+     }
+    },
+    {
+     "a": 36.29,
+     "b": 40.55,
+     "who": "Katey Sagal",
+     "srcT": 34.59,
+     "f0": 160.0,
+     "own": 0.0614,
+     "other": {
+      "Neal Brennan": 0.1184
+     }
+    },
+    {
+     "a": 40.79,
+     "b": 42.47,
+     "who": "Neal Brennan",
+     "srcT": 39.09,
+     "f0": 190.5,
+     "own": -0.0705,
+     "other": {
+      "Katey Sagal": 0.0497
+     }
+    },
+    {
+     "a": 43.97,
+     "b": 56.87,
+     "who": "Neal Brennan",
+     "srcT": 42.27,
+     "f0": 137.9,
+     "own": 0.0616,
+     "other": {
+      "Katey Sagal": 0.1236
+     }
+    },
+    {
+     "a": 57.05,
+     "b": 64.13,
+     "who": "Katey Sagal",
+     "srcT": 55.35,
+     "f0": 153.8,
+     "own": 0.1053,
+     "other": {
+      "Neal Brennan": -0.0064
+     }
+    },
+    {
+     "a": 66.11,
+     "b": 70.37,
+     "who": "Katey Sagal",
+     "srcT": 64.41,
+     "f0": 148.1,
+     "own": 0.0102,
+     "other": {
+      "Neal Brennan": 0.0555
+     }
+    },
+    {
+     "a": 71.69,
+     "b": 83.57,
+     "who": "Katey Sagal",
+     "srcT": 69.99,
+     "f0": 153.8,
+     "own": 0.0849,
+     "other": {
+      "Neal Brennan": 0.0531
+     }
+    },
+    {
+     "a": 83.81,
+     "b": 85.43,
+     "who": "Neal Brennan",
+     "srcT": 82.11,
+     "f0": 148.1,
+     "own": 0.0334,
+     "other": {
+      "Katey Sagal": 0.1193
+     }
+    },
+    {
+     "a": 87.23,
+     "b": 90.53,
+     "who": "Neal Brennan",
+     "srcT": 85.53,
+     "f0": 153.8,
+     "own": 0.1137,
+     "other": {
+      "Katey Sagal": 0.1463
+     }
+    },
+    {
+     "a": 90.77,
+     "b": 102.11,
+     "who": "Katey Sagal",
+     "srcT": 89.07,
+     "f0": 173.9,
+     "own": 0.0899,
+     "other": {
+      "Neal Brennan": 0.0896
+     }
+    },
+    {
+     "a": 102.41,
+     "b": 105.89,
+     "who": "Neal Brennan",
+     "srcT": 100.71,
+     "f0": 160.0,
+     "own": 0.061,
+     "other": {
+      "Katey Sagal": 0.0396
+     }
+    },
+    {
+     "a": 106.25,
+     "b": 109.79,
+     "who": "Katey Sagal",
+     "srcT": 104.55,
+     "f0": 166.7,
+     "own": 0.2332,
+     "other": {
+      "Neal Brennan": 0.1336
+     }
+    },
+    {
+     "a": 109.79,
+     "b": 113.81,
+     "who": "Neal Brennan",
+     "srcT": 108.09,
+     "f0": 153.8,
+     "own": 0.0603,
+     "other": {
+      "Katey Sagal": 0.0701
+     }
+    },
+    {
+     "a": 117.29,
+     "b": 128.87,
+     "who": "Katey Sagal",
+     "srcT": 115.59,
+     "f0": 166.7,
+     "own": 0.1159,
+     "other": {
+      "Neal Brennan": 0.0623
+     }
+    },
+    {
+     "a": 128.99,
+     "b": 130.97,
+     "who": "Neal Brennan",
+     "srcT": 127.29,
+     "f0": 153.8,
+     "own": 0.0402,
+     "other": {
+      "Katey Sagal": 0.0064
+     }
+    },
+    {
+     "a": 131.63,
+     "b": 146.69,
+     "who": "Neal Brennan",
+     "srcT": 129.93,
+     "f0": 137.9,
+     "own": 0.0929,
+     "other": {
+      "Katey Sagal": 0.0768
+     }
+    },
+    {
+     "a": 146.99,
+     "b": 161.63,
+     "who": "Katey Sagal",
+     "srcT": 145.29,
+     "f0": 166.7,
+     "own": 0.0613,
+     "other": {
+      "Neal Brennan": 0.0157
+     }
+    },
+    {
+     "a": 162.05,
+     "b": 163.37,
+     "who": "Neal Brennan",
+     "srcT": 160.35,
+     "f0": 148.1,
+     "own": 0.081,
+     "other": {
+      "Katey Sagal": 0.1326
+     }
+    },
+    {
+     "a": 163.85,
+     "b": 186.47,
+     "who": "Katey Sagal",
+     "srcT": 162.15,
+     "f0": 181.8,
+     "own": 0.1474,
+     "other": {
+      "Neal Brennan": 0.0587
+     }
+    },
+    {
+     "a": 186.59,
+     "b": 187.97,
+     "who": "Neal Brennan",
+     "srcT": 184.89,
+     "f0": 173.9,
+     "own": 0.0937,
+     "other": {
+      "Katey Sagal": 0.2008
+     }
+    },
+    {
+     "a": 188.69,
+     "b": 193.07,
+     "who": "Katey Sagal",
+     "srcT": 186.99,
+     "f0": 160.0,
+     "own": 0.1088,
+     "other": {
+      "Neal Brennan": 0.0255
+     }
+    },
+    {
+     "a": 193.25,
+     "b": 207.59,
+     "who": "Neal Brennan",
+     "srcT": 191.55,
+     "f0": 137.9,
+     "own": 0.0052,
+     "other": {
+      "Katey Sagal": 0.1104
+     }
+    },
+    {
+     "a": 208.01,
+     "b": 216.89,
+     "who": "Katey Sagal",
+     "srcT": 206.31,
+     "f0": 153.8,
+     "own": 0.009,
+     "other": {
+      "Neal Brennan": 0.0654
+     }
+    },
+    {
+     "a": 218.45,
+     "b": 241.25,
+     "who": "Katey Sagal",
+     "srcT": 216.75,
+     "f0": 190.5,
+     "own": 0.1189,
+     "other": {
+      "Neal Brennan": 0.0483
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 243888,
+     "total_tokens": 7271,
+     "input_tokens": 1952,
+     "output_tokens": 5319,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 1904
+     },
+     "output_tokens_details": {
+      "text_tokens": 1507,
+      "audio_tokens": 3812
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.92,
+    "bestLagSec": 3.3,
+    "headToVoiceP50Sec": 54.62,
+    "headToVoiceP95Sec": 178.207,
+    "endToVoiceP50Sec": 1.707,
+    "endToVoiceP95Sec": 2.876,
+    "driftSec": null,
+    "tailOverrunSec": 69.31,
+    "nMatched": 25
+   },
+   "quality": {
+    "activeSec": 214.95,
+    "dbfsMedian": -25.0,
+    "dbfsStdev": 2.17,
+    "clipPpm": 0.0,
+    "microGaps": 57
+   },
+   "voiceAll": {
+    "segments": 123,
+    "ownCos": 0.2015,
+    "wrongShare": 0.203,
+    "dubBetweenCos": 0.6412,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 123,
+     "sameSideShare": 0.846
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 90,
+      "ownCos": 0.1898,
+      "f0MedianHz": 166.7
+     },
+     "Neal Brennan": {
+      "n": 33,
+      "ownCos": 0.2335,
+      "f0MedianHz": 114.3
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 5,
+    "ownCos": 0.0501,
+    "wrongShare": 0.6,
+    "dubBetweenCos": null,
+    "pitch": {
+     "midHz": 142.1,
+     "judged": 5,
+     "sameSideShare": 0.4
+    },
+    "perPerson": {
+     "Katey Sagal": {
+      "n": 5,
+      "ownCos": 0.0501,
+      "f0MedianHz": 114.3
+     },
+     "Neal Brennan": {
+      "n": 0,
+      "ownCos": null,
+      "f0MedianHz": null
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "es",
+    "languages": {
+     "es": 1230
+    },
+    "confidence_mean": 0.977,
+    "chars": 3681
+   },
+   "rows": [
+    {
+     "a": 4.5,
+     "b": 6.55,
+     "who": "Katey Sagal",
+     "srcT": 1.65,
+     "f0": 148.1,
+     "own": 0.4128,
+     "other": {
+      "Neal Brennan": 0.1083
+     }
+    },
+    {
+     "a": 7.3,
+     "b": 9.05,
+     "who": "Katey Sagal",
+     "srcT": 1.65,
+     "f0": 160.0,
+     "own": 0.3134,
+     "other": {
+      "Neal Brennan": 0.0878
+     }
+    },
+    {
+     "a": 9.9,
+     "b": 12.85,
+     "who": "Katey Sagal",
+     "srcT": 1.65,
+     "f0": 148.1,
+     "own": 0.3371,
+     "other": {
+      "Neal Brennan": 0.0346
+     }
+    },
+    {
+     "a": 13.75,
+     "b": 15.4,
+     "who": "Katey Sagal",
+     "srcT": 1.65,
+     "f0": 170.3,
+     "own": 0.2647,
+     "other": {
+      "Neal Brennan": 0.1566
+     }
+    },
+    {
+     "a": 15.8,
+     "b": 17.2,
+     "who": "Neal Brennan",
+     "srcT": 11.43,
+     "f0": 111.1,
+     "own": 0.4418,
+     "other": {
+      "Katey Sagal": 0.0186
+     }
+    },
+    {
+     "a": 17.7,
+     "b": 18.65,
+     "who": "Neal Brennan",
+     "srcT": 11.43,
+     "f0": 121.2,
+     "own": 0.3494,
+     "other": {
+      "Katey Sagal": 0.0297
+     }
+    },
+    {
+     "a": 19.0,
+     "b": 21.05,
+     "who": "Neal Brennan",
+     "srcT": 11.43,
+     "f0": 166.7,
+     "own": 0.1495,
+     "other": {
+      "Katey Sagal": 0.394
+     }
+    },
+    {
+     "a": 23.9,
+     "b": 25.25,
+     "who": "Katey Sagal",
+     "srcT": 14.91,
+     "f0": 186.1,
+     "own": 0.2542,
+     "other": {
+      "Neal Brennan": 0.1222
+     }
+    },
+    {
+     "a": 25.7,
+     "b": 28.15,
+     "who": "Katey Sagal",
+     "srcT": 14.91,
+     "f0": 166.7,
+     "own": 0.299,
+     "other": {
+      "Neal Brennan": 0.0863
+     }
+    },
+    {
+     "a": 29.1,
+     "b": 31.25,
+     "who": "Katey Sagal",
+     "srcT": 14.91,
+     "f0": 160.0,
+     "own": 0.2601,
+     "other": {
+      "Neal Brennan": 0.1002
+     }
+    },
+    {
+     "a": 34.4,
+     "b": 35.6,
+     "who": "Katey Sagal",
+     "srcT": 14.91,
+     "f0": 210.5,
+     "own": 0.2841,
+     "other": {
+      "Neal Brennan": 0.0493
+     }
+    },
+    {
+     "a": 36.2,
+     "b": 37.0,
+     "who": "Katey Sagal",
+     "srcT": 2.91,
+     "f0": 190.5,
+     "own": 0.2664,
+     "other": {
+      "Neal Brennan": 0.0911
+     }
+    },
+    {
+     "a": 37.65,
+     "b": 38.9,
+     "who": "Katey Sagal",
+     "srcT": 2.91,
+     "f0": 181.8,
+     "own": 0.2529,
+     "other": {
+      "Neal Brennan": 0.1467
+     }
+    },
+    {
+     "a": 40.25,
+     "b": 42.7,
+     "who": "Katey Sagal",
+     "srcT": 1.47,
+     "f0": 173.9,
+     "own": 0.1431,
+     "other": {
+      "Neal Brennan": 0.1024
+     }
+    },
+    {
+     "a": 43.05,
+     "b": 44.9,
+     "who": "Katey Sagal",
+     "srcT": 10.17,
+     "f0": 160.0,
+     "own": 0.1235,
+     "other": {
+      "Neal Brennan": 0.1643
+     }
+    },
+    {
+     "a": 45.6,
+     "b": 48.25,
+     "who": "Katey Sagal",
+     "srcT": 10.17,
+     "f0": 181.8,
+     "own": 0.1086,
+     "other": {
+      "Neal Brennan": 0.147
+     }
+    },
+    {
+     "a": 48.65,
+     "b": 49.45,
+     "who": "Katey Sagal",
+     "srcT": 10.17,
+     "f0": 108.1,
+     "own": 0.0542,
+     "other": {
+      "Neal Brennan": 0.1548
+     }
+    },
+    {
+     "a": 49.9,
+     "b": 52.7,
+     "who": "Neal Brennan",
+     "srcT": 39.21,
+     "f0": 111.1,
+     "own": 0.3789,
+     "other": {
+      "Katey Sagal": 0.0829
+     }
+    },
+    {
+     "a": 54.5,
+     "b": 55.35,
+     "who": "Neal Brennan",
+     "srcT": 39.21,
+     "f0": 181.8,
+     "own": 0.0901,
+     "other": {
+      "Katey Sagal": 0.4287
+     }
+    },
+    {
+     "a": 56.9,
+     "b": 58.7,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 137.9,
+     "own": 0.265,
+     "other": {
+      "Katey Sagal": 0.0113
+     }
+    },
+    {
+     "a": 59.15,
+     "b": 62.3,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 137.9,
+     "own": 0.3523,
+     "other": {
+      "Katey Sagal": -0.0516
+     }
+    },
+    {
+     "a": 62.7,
+     "b": 63.95,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 114.3,
+     "own": 0.3528,
+     "other": {
+      "Katey Sagal": 0.0209
+     }
+    },
+    {
+     "a": 64.4,
+     "b": 65.4,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 111.1,
+     "own": 0.2312,
+     "other": {
+      "Katey Sagal": 0.0368
+     }
+    },
+    {
+     "a": 66.05,
+     "b": 67.6,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 121.2,
+     "own": 0.2442,
+     "other": {
+      "Katey Sagal": -0.0036
+     }
+    },
+    {
+     "a": 68.9,
+     "b": 70.05,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 123.1,
+     "own": 0.1303,
+     "other": {
+      "Katey Sagal": -0.0116
+     }
+    },
+    {
+     "a": 70.7,
+     "b": 73.25,
+     "who": "Neal Brennan",
+     "srcT": 42.87,
+     "f0": 173.9,
+     "own": 0.0953,
+     "other": {
+      "Katey Sagal": 0.263
+     }
+    },
+    {
+     "a": 74.1,
+     "b": 75.45,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 166.7,
+     "own": 0.1409,
+     "other": {
+      "Neal Brennan": 0.0456
+     }
+    },
+    {
+     "a": 76.35,
+     "b": 77.5,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 200.0,
+     "own": 0.1895,
+     "other": {
+      "Neal Brennan": 0.2004
+     }
+    },
+    {
+     "a": 77.95,
+     "b": 79.05,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 148.1,
+     "own": 0.2517,
+     "other": {
+      "Neal Brennan": 0.0745
+     }
+    },
+    {
+     "a": 79.75,
+     "b": 80.75,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 190.5,
+     "own": 0.2007,
+     "other": {
+      "Neal Brennan": 0.0504
+     }
+    },
+    {
+     "a": 81.05,
+     "b": 83.55,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 137.9,
+     "own": -0.0323,
+     "other": {
+      "Neal Brennan": 0.4046
+     }
+    },
+    {
+     "a": 84.0,
+     "b": 85.15,
+     "who": "Katey Sagal",
+     "srcT": 18.09,
+     "f0": 114.3,
+     "own": -0.0612,
+     "other": {
+      "Neal Brennan": 0.3424
+     }
+    },
+    {
+     "a": 85.5,
+     "b": 87.75,
+     "who": "Neal Brennan",
+     "srcT": 42.33,
+     "f0": 190.5,
+     "own": 0.116,
+     "other": {
+      "Katey Sagal": 0.3604
+     }
+    },
+    {
+     "a": 88.25,
+     "b": 89.35,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 200.0,
+     "own": 0.1443,
+     "other": {
+      "Neal Brennan": 0.0715
+     }
+    },
+    {
+     "a": 89.85,
+     "b": 90.75,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 166.7,
+     "own": 0.1833,
+     "other": {
+      "Neal Brennan": 0.119
+     }
+    },
+    {
+     "a": 91.45,
+     "b": 92.35,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 103.9,
+     "own": 0.0255,
+     "other": {
+      "Neal Brennan": 0.3858
+     }
+    },
+    {
+     "a": 92.95,
+     "b": 94.6,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 102.6,
+     "own": -0.0634,
+     "other": {
+      "Neal Brennan": 0.3113
+     }
+    },
+    {
+     "a": 95.1,
+     "b": 96.75,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 210.5,
+     "own": 0.3002,
+     "other": {
+      "Neal Brennan": 0.1573
+     }
+    },
+    {
+     "a": 97.05,
+     "b": 98.8,
+     "who": "Katey Sagal",
+     "srcT": 19.59,
+     "f0": 210.5,
+     "own": 0.1645,
+     "other": {
+      "Neal Brennan": 0.0927
+     }
+    },
+    {
+     "a": 99.4,
+     "b": 100.4,
+     "who": "Katey Sagal",
+     "srcT": 19.59,
+     "f0": 200.0,
+     "own": 0.2078,
+     "other": {
+      "Neal Brennan": 0.059
+     }
+    },
+    {
+     "a": 100.75,
+     "b": 101.55,
+     "who": "Katey Sagal",
+     "srcT": 19.71,
+     "f0": 200.0,
+     "own": 0.2762,
+     "other": {
+      "Neal Brennan": 0.1472
+     }
+    },
+    {
+     "a": 102.35,
+     "b": 104.85,
+     "who": "Katey Sagal",
+     "srcT": 19.71,
+     "f0": 173.9,
+     "own": 0.233,
+     "other": {
+      "Neal Brennan": 0.0819
+     }
+    },
+    {
+     "a": 105.35,
+     "b": 106.9,
+     "who": "Katey Sagal",
+     "srcT": 19.71,
+     "f0": 181.8,
+     "own": 0.1686,
+     "other": {
+      "Neal Brennan": 0.0415
+     }
+    },
+    {
+     "a": 107.6,
+     "b": 109.05,
+     "who": "Katey Sagal",
+     "srcT": 19.71,
+     "f0": 210.5,
+     "own": 0.1326,
+     "other": {
+      "Neal Brennan": 0.0695
+     }
+    },
+    {
+     "a": 109.5,
+     "b": 110.35,
+     "who": "Katey Sagal",
+     "srcT": 19.71,
+     "f0": 160.0,
+     "own": 0.0995,
+     "other": {
+      "Neal Brennan": 0.0284
+     }
+    },
+    {
+     "a": 112.15,
+     "b": 114.05,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 108.1,
+     "own": -0.0267,
+     "other": {
+      "Neal Brennan": 0.3442
+     }
+    },
+    {
+     "a": 116.95,
+     "b": 118.8,
+     "who": "Katey Sagal",
+     "srcT": 20.61,
+     "f0": 173.9,
+     "own": 0.3033,
+     "other": {
+      "Neal Brennan": 0.0233
+     }
+    },
+    {
+     "a": 120.95,
+     "b": 122.7,
+     "who": "Katey Sagal",
+     "srcT": 10.05,
+     "f0": 166.7,
+     "own": 0.3318,
+     "other": {
+      "Neal Brennan": 0.1144
+     }
+    },
+    {
+     "a": 123.05,
+     "b": 124.7,
+     "who": "Katey Sagal",
+     "srcT": 10.05,
+     "f0": 166.7,
+     "own": 0.2207,
+     "other": {
+      "Neal Brennan": 0.0499
+     }
+    },
+    {
+     "a": 125.4,
+     "b": 127.95,
+     "who": "Katey Sagal",
+     "srcT": 10.05,
+     "f0": 173.9,
+     "own": 0.1571,
+     "other": {
+      "Neal Brennan": 0.0855
+     }
+    },
+    {
+     "a": 128.5,
+     "b": 130.05,
+     "who": "Katey Sagal",
+     "srcT": 10.05,
+     "f0": 181.8,
+     "own": 0.2121,
+     "other": {
+      "Neal Brennan": 0.0859
+     }
+    },
+    {
+     "a": 131.8,
+     "b": 135.55,
+     "who": "Neal Brennan",
+     "srcT": 46.59,
+     "f0": 121.2,
+     "own": 0.4975,
+     "other": {
+      "Katey Sagal": 0.065
+     }
+    },
+    {
+     "a": 136.3,
+     "b": 137.7,
+     "who": "Neal Brennan",
+     "srcT": 46.59,
+     "f0": 200.0,
+     "own": 0.1174,
+     "other": {
+      "Katey Sagal": 0.2275
+     }
+    },
+    {
+     "a": 138.1,
+     "b": 140.5,
+     "who": "Neal Brennan",
+     "srcT": 46.59,
+     "f0": 160.0,
+     "own": 0.0694,
+     "other": {
+      "Katey Sagal": 0.3232
+     }
+    },
+    {
+     "a": 140.9,
+     "b": 141.7,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 102.6,
+     "own": 0.3245,
+     "other": {
+      "Katey Sagal": 0.0145
+     }
+    },
+    {
+     "a": 142.35,
+     "b": 146.55,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 97.6,
+     "own": 0.3236,
+     "other": {
+      "Katey Sagal": 0.0562
+     }
+    },
+    {
+     "a": 147.3,
+     "b": 148.2,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 93.0,
+     "own": 0.2608,
+     "other": {
+      "Katey Sagal": 0.0516
+     }
+    },
+    {
+     "a": 148.95,
+     "b": 150.05,
+     "who": "Katey Sagal",
+     "srcT": 19.59,
+     "f0": 148.1,
+     "own": -0.0031,
+     "other": {
+      "Neal Brennan": 0.3105
+     }
+    },
+    {
+     "a": 150.4,
+     "b": 151.85,
+     "who": "Katey Sagal",
+     "srcT": 19.59,
+     "f0": 166.7,
+     "own": 0.1439,
+     "other": {
+      "Neal Brennan": 0.1049
+     }
+    },
+    {
+     "a": 152.65,
+     "b": 154.0,
+     "who": "Katey Sagal",
+     "srcT": 18.39,
+     "f0": 163.3,
+     "own": 0.1541,
+     "other": {
+      "Neal Brennan": 0.0333
+     }
+    },
+    {
+     "a": 154.95,
+     "b": 156.9,
+     "who": "Katey Sagal",
+     "srcT": 18.39,
+     "f0": 190.5,
+     "own": 0.1449,
+     "other": {
+      "Neal Brennan": 0.0452
+     }
+    },
+    {
+     "a": 157.25,
+     "b": 158.5,
+     "who": "Katey Sagal",
+     "srcT": 18.39,
+     "f0": 160.0,
+     "own": 0.199,
+     "other": {
+      "Neal Brennan": 0.0474
+     }
+    },
+    {
+     "a": 160.4,
+     "b": 162.05,
+     "who": "Katey Sagal",
+     "srcT": 18.39,
+     "f0": 177.9,
+     "own": 0.1493,
+     "other": {
+      "Neal Brennan": 0.0259
+     }
+    },
+    {
+     "a": 162.65,
+     "b": 163.45,
+     "who": "Katey Sagal",
+     "srcT": 18.39,
+     "f0": 148.1,
+     "own": 0.195,
+     "other": {
+      "Neal Brennan": 0.0737
+     }
+    },
+    {
+     "a": 163.85,
+     "b": 165.4,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 117.6,
+     "own": 0.2335,
+     "other": {
+      "Katey Sagal": -0.0463
+     }
+    },
+    {
+     "a": 165.9,
+     "b": 167.25,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 95.2,
+     "own": 0.2967,
+     "other": {
+      "Katey Sagal": 0.082
+     }
+    },
+    {
+     "a": 167.7,
+     "b": 169.0,
+     "who": "Neal Brennan",
+     "srcT": 47.61,
+     "f0": 111.1,
+     "own": 0.2185,
+     "other": {
+      "Katey Sagal": 0.0583
+     }
+    },
+    {
+     "a": 169.55,
+     "b": 170.4,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 108.1,
+     "own": 0.0872,
+     "other": {
+      "Katey Sagal": -0.0851
+     }
+    },
+    {
+     "a": 171.1,
+     "b": 172.4,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 121.2,
+     "own": 0.2526,
+     "other": {
+      "Katey Sagal": -0.0016
+     }
+    },
+    {
+     "a": 172.8,
+     "b": 174.95,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 108.1,
+     "own": 0.226,
+     "other": {
+      "Katey Sagal": -0.0097
+     }
+    },
+    {
+     "a": 175.7,
+     "b": 179.3,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 108.1,
+     "own": 0.2134,
+     "other": {
+      "Katey Sagal": -0.0346
+     }
+    },
+    {
+     "a": 179.65,
+     "b": 181.95,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 100.0,
+     "own": 0.2176,
+     "other": {
+      "Katey Sagal": -0.0044
+     }
+    },
+    {
+     "a": 182.45,
+     "b": 184.2,
+     "who": "Neal Brennan",
+     "srcT": 48.45,
+     "f0": 114.3,
+     "own": 0.1168,
+     "other": {
+      "Katey Sagal": 0.0401
+     }
+    },
+    {
+     "a": 184.6,
+     "b": 187.0,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 148.1,
+     "own": 0.3676,
+     "other": {
+      "Neal Brennan": 0.1553
+     }
+    },
+    {
+     "a": 187.3,
+     "b": 188.2,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 133.3,
+     "own": 0.2117,
+     "other": {
+      "Neal Brennan": 0.0554
+     }
+    },
+    {
+     "a": 188.9,
+     "b": 189.75,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 153.8,
+     "own": 0.1112,
+     "other": {
+      "Neal Brennan": 0.1231
+     }
+    },
+    {
+     "a": 190.25,
+     "b": 191.8,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 160.0,
+     "own": 0.2729,
+     "other": {
+      "Neal Brennan": 0.1154
+     }
+    },
+    {
+     "a": 192.15,
+     "b": 193.05,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 181.8,
+     "own": 0.2297,
+     "other": {
+      "Neal Brennan": 0.0641
+     }
+    },
+    {
+     "a": 193.45,
+     "b": 194.9,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 142.9,
+     "own": 0.369,
+     "other": {
+      "Neal Brennan": 0.0455
+     }
+    },
+    {
+     "a": 195.45,
+     "b": 196.75,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 166.7,
+     "own": 0.1566,
+     "other": {
+      "Neal Brennan": -0.0086
+     }
+    },
+    {
+     "a": 198.65,
+     "b": 201.05,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 148.1,
+     "own": 0.2382,
+     "other": {
+      "Neal Brennan": 0.0133
+     }
+    },
+    {
+     "a": 201.5,
+     "b": 203.1,
+     "who": "Katey Sagal",
+     "srcT": 21.15,
+     "f0": 153.8,
+     "own": 0.3446,
+     "other": {
+      "Neal Brennan": 0.0742
+     }
+    },
+    {
+     "a": 204.4,
+     "b": 207.05,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.3781,
+     "other": {
+      "Neal Brennan": 0.1775
+     }
+    },
+    {
+     "a": 207.65,
+     "b": 210.7,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.3638,
+     "other": {
+      "Neal Brennan": 0.0744
+     }
+    },
+    {
+     "a": 211.25,
+     "b": 212.75,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.3497,
+     "other": {
+      "Neal Brennan": 0.167
+     }
+    },
+    {
+     "a": 213.35,
+     "b": 214.5,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 173.9,
+     "own": 0.21,
+     "other": {
+      "Neal Brennan": 0.111
+     }
+    },
+    {
+     "a": 214.8,
+     "b": 215.85,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.3785,
+     "other": {
+      "Neal Brennan": 0.0625
+     }
+    },
+    {
+     "a": 216.3,
+     "b": 218.1,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.2224,
+     "other": {
+      "Neal Brennan": 0.1363
+     }
+    },
+    {
+     "a": 218.7,
+     "b": 220.45,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 153.8,
+     "own": 0.2206,
+     "other": {
+      "Neal Brennan": 0.0797
+     }
+    },
+    {
+     "a": 220.9,
+     "b": 221.95,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 148.1,
+     "own": 0.2252,
+     "other": {
+      "Neal Brennan": 0.0299
+     }
+    },
+    {
+     "a": 222.45,
+     "b": 224.3,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.2792,
+     "other": {
+      "Neal Brennan": 0.1013
+     }
+    },
+    {
+     "a": 225.0,
+     "b": 226.55,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.221,
+     "other": {
+      "Neal Brennan": 0.14
+     }
+    },
+    {
+     "a": 227.1,
+     "b": 229.05,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.2729,
+     "other": {
+      "Neal Brennan": 0.0621
+     }
+    },
+    {
+     "a": 231.05,
+     "b": 232.2,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.1618,
+     "other": {
+      "Neal Brennan": 0.0571
+     }
+    },
+    {
+     "a": 232.85,
+     "b": 234.7,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.1641,
+     "other": {
+      "Neal Brennan": 0.0656
+     }
+    },
+    {
+     "a": 235.75,
+     "b": 237.2,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 160.0,
+     "own": 0.2066,
+     "other": {
+      "Neal Brennan": 0.0833
+     }
+    },
+    {
+     "a": 238.1,
+     "b": 240.0,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 166.7,
+     "own": 0.274,
+     "other": {
+      "Neal Brennan": 0.0708
+     }
+    },
+    {
+     "a": 240.4,
+     "b": 241.6,
+     "who": "Katey Sagal",
+     "srcT": 24.09,
+     "f0": 111.1,
+     "own": 0.1205,
+     "other": {
+      "Neal Brennan": 0.4259
+     }
+    },
+    {
+     "a": 245.3,
+     "b": 247.4,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 160.0,
+     "own": 0.1476,
+     "other": {
+      "Neal Brennan": 0.0658
+     }
+    },
+    {
+     "a": 248.0,
+     "b": 249.2,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 153.8,
+     "own": 0.1688,
+     "other": {
+      "Neal Brennan": 0.0005
+     }
+    },
+    {
+     "a": 249.55,
+     "b": 251.2,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 111.1,
+     "own": -0.0006,
+     "other": {
+      "Neal Brennan": 0.2178
+     }
+    },
+    {
+     "a": 251.5,
+     "b": 252.35,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 114.3,
+     "own": -0.0339,
+     "other": {
+      "Neal Brennan": 0.2269
+     }
+    },
+    {
+     "a": 252.8,
+     "b": 254.3,
+     "who": "Katey Sagal",
+     "srcT": 36.21,
+     "f0": 108.1,
+     "own": -0.0312,
+     "other": {
+      "Neal Brennan": 0.248
+     }
+    },
+    {
+     "a": 255.3,
+     "b": 257.45,
+     "who": "Neal Brennan",
+     "srcT": 52.11,
+     "f0": 114.3,
+     "own": 0.2111,
+     "other": {
+      "Katey Sagal": -0.0069
+     }
+    },
+    {
+     "a": 259.0,
+     "b": 260.1,
+     "who": "Neal Brennan",
+     "srcT": 52.11,
+     "f0": 95.2,
+     "own": 0.1649,
+     "other": {
+      "Katey Sagal": 0.0219
+     }
+    },
+    {
+     "a": 262.65,
+     "b": 264.05,
+     "who": "Neal Brennan",
+     "srcT": 52.11,
+     "f0": 121.2,
+     "own": 0.2342,
+     "other": {
+      "Katey Sagal": 0.0273
+     }
+    },
+    {
+     "a": 265.35,
+     "b": 266.95,
+     "who": "Neal Brennan",
+     "srcT": 52.11,
+     "f0": 111.1,
+     "own": 0.2568,
+     "other": {
+      "Katey Sagal": 0.0195
+     }
+    },
+    {
+     "a": 269.7,
+     "b": 272.3,
+     "who": "Neal Brennan",
+     "srcT": 52.11,
+     "f0": 160.0,
+     "own": 0.1858,
+     "other": {
+      "Katey Sagal": 0.3032
+     }
+    },
+    {
+     "a": 272.8,
+     "b": 274.75,
+     "who": "Katey Sagal",
+     "srcT": 25.23,
+     "f0": 173.9,
+     "own": 0.3288,
+     "other": {
+      "Neal Brennan": 0.1735
+     }
+    },
+    {
+     "a": 275.15,
+     "b": 277.0,
+     "who": "Katey Sagal",
+     "srcT": 25.23,
+     "f0": 166.7,
+     "own": 0.2154,
+     "other": {
+      "Neal Brennan": 0.1862
+     }
+    },
+    {
+     "a": 278.45,
+     "b": 281.3,
+     "who": "Katey Sagal",
+     "srcT": 25.23,
+     "f0": 116.0,
+     "own": 0.0773,
+     "other": {
+      "Neal Brennan": 0.3324
+     }
+    },
+    {
+     "a": 282.85,
+     "b": 284.75,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 181.8,
+     "own": 0.3383,
+     "other": {
+      "Neal Brennan": 0.0947
+     }
+    },
+    {
+     "a": 285.05,
+     "b": 286.5,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 160.0,
+     "own": 0.1273,
+     "other": {
+      "Neal Brennan": 0.1624
+     }
+    },
+    {
+     "a": 287.4,
+     "b": 288.45,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 173.9,
+     "own": 0.1914,
+     "other": {
+      "Neal Brennan": 0.0629
+     }
+    },
+    {
+     "a": 289.0,
+     "b": 291.05,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 181.8,
+     "own": 0.1483,
+     "other": {
+      "Neal Brennan": 0.0807
+     }
+    },
+    {
+     "a": 291.8,
+     "b": 292.95,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 177.9,
+     "own": 0.1314,
+     "other": {
+      "Neal Brennan": -0.0092
+     }
+    },
+    {
+     "a": 293.4,
+     "b": 294.25,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 210.5,
+     "own": 0.0694,
+     "other": {
+      "Neal Brennan": 0.024
+     }
+    },
+    {
+     "a": 294.75,
+     "b": 296.4,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 190.5,
+     "own": 0.0439,
+     "other": {
+      "Neal Brennan": 0.0789
+     }
+    },
+    {
+     "a": 296.95,
+     "b": 297.75,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 190.5,
+     "own": 0.1282,
+     "other": {
+      "Neal Brennan": 0.0426
+     }
+    },
+    {
+     "a": 298.1,
+     "b": 299.2,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 200.0,
+     "own": 0.182,
+     "other": {
+      "Neal Brennan": 0.089
+     }
+    },
+    {
+     "a": 302.0,
+     "b": 304.2,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 181.8,
+     "own": 0.1428,
+     "other": {
+      "Neal Brennan": 0.0058
+     }
+    },
+    {
+     "a": 306.3,
+     "b": 307.75,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 181.8,
+     "own": 0.1208,
+     "other": {
+      "Neal Brennan": 0.073
+     }
+    },
+    {
+     "a": 308.4,
+     "b": 309.25,
+     "who": "Katey Sagal",
+     "srcT": 25.11,
+     "f0": 200.0,
+     "own": 0.1149,
+     "other": {
+      "Neal Brennan": 0.0898
+     }
+    }
+   ]
+  }
+ }
+}

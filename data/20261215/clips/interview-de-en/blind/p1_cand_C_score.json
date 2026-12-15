@@ -1,0 +1,296 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up window (Michael steady-state at 27.37s, Heike still in warm-up). Clear male/female speaker separation; 0.5s omits 'Good' ('That I could study') and 10.7s 'Naheliegend' is absorbed into Michael's 'obvious' with minor overlap at 20s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state for Michael; Heike enters steady-state at 34.45s. Distinct voices including Heike's brief 'Oh really?' at ~53s; minor literal repetition at ~47s ('become a professor, or I want to become a professor')."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Strong rendering of Michael's 61.8s-89.6s anecdote, but ~81s overlaps slightly with Heike's interjection, which is mistranslated as 'More solutions' instead of 'There was another solution'."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Accurate, idiomatic translation of career/study terms ('restricted-admission subject' at ~119s), with noticeable pauses between phrases around 95-103s mirroring original hesitations."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Clear speaker switch at 134.8s with minor overlap; 132.2s has slightly awkward phrasing ('I was counted as a waiting semester') and Michael's NC explanation is dense/fast."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Fluent, natural, and accurate delivery of Heike's 152.2s-179s segment with smooth pacing and clear numeric accuracy (2.6, 1.2)."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth turn transitions between Heike and Michael; minor awkwardness at ~211s where trailing 'das Studium' is rendered as 'studiously'."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth delivery overall, but major numeric error at ~238s: 'zwei, drei Semester' (2-3 semesters) is mistranslated as '23 semesters'."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "That I could study."
+  },
+  {
+   "origSec": 2.4,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Yes, I want to briefly talk about course selection, because a degree in journalism..."
+  },
+  {
+   "origSec": 10.7,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Basically, this whole path isn't straight at all. Unlike today, starting a professorship..."
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, you may have to explain that. Today we sometimes have bachelor's students..."
+  },
+  {
+   "origSec": 41.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly, and who may also in their early 20s basically have the idea..."
+  },
+  {
+   "origSec": 49.5,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, that's how it was for me. In my first semester in East Germany..."
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, wow. Okay, I have a completely different story."
+  },
+  {
+   "origSec": 61.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And I was grateful. I had studied journalism and I was always worried..."
+  },
+  {
+   "origSec": 83.2,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So that's why I was really grateful that this lecturer approached me..."
+  },
+  {
+   "origSec": 90.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Okay, okay. No, I didn't have that kind of access. After my paralegal..."
+  },
+  {
+   "origSec": 103.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "First legal specialist books in editorial support, and after that in a trade journal..."
+  },
+  {
+   "origSec": 118.3,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And it wasn't until the second semester that I learned it was a restricted-admission..."
+  },
+  {
+   "origSec": 122.9,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Because I hadn't had to worry about it, so to speak, because this late..."
+  },
+  {
+   "origSec": 132.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "...meant I was counted as a waiting semester."
+  },
+  {
+   "origSec": 134.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, you may have to explain to people. NC refers to the Abitur grade."
+  },
+  {
+   "origSec": 152.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly, but I wasn't aware of that at all. My Abitur grade wasn't..."
+  },
+  {
+   "origSec": 177.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "with their self-assurance about their good grades. But at the same time I was..."
+  },
+  {
+   "origSec": 190.1,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, I often see that when people decide later to go to university..."
+  },
+  {
+   "origSec": 206.1,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Yes, yes, though with the intention that I also thought I'm very goal-oriented..."
+  },
+  {
+   "origSec": 211.9,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, goal-orientedness isn't the point at all. People ask questions, different questions..."
+  },
+  {
+   "origSec": 217.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. Um, yes, and for me what was great about the university"
+  },
+  {
+   "origSec": 221.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "was this range of possibilities that you still had back then... for 23 semesters."
+  }
+ ],
+ "strengths": [
+  "Consistent, distinct speaker voices throughout all 240s with zero voice swaps, including brief interjections like Heike's 'Oh really?' at ~53s.",
+  "Strong idiomatic translation of German academic/publishing terms ('restricted-admission subject' for NC-Fach, 'paralegal training job', 'editorial support').",
+  "Natural vocal quality and close timbre/register match to both original speakers from warm-up through steady-state."
+ ],
+ "failures": [
+  "Numeric mistranslation at ~238s: 'zwei, drei Semester' (2-3 semesters) is rendered as '23 semesters'.",
+  "Mistranslated interjection at ~81s: Heike's 'Es gab eine andere Lösung' is rendered as 'More solutions' while overlapping with Michael's turn.",
+  "Minor literal/fragment artifacts: 'That I could study' (0.5s, omits 'Good'), 'become a professor, or I want to become a professor' (~47s), 'I was counted as a waiting semester' (132.2s), and trailing 'studiously' (~211s)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

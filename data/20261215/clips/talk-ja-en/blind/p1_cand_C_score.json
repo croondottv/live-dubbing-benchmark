@@ -1,0 +1,314 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 2,
+   "persona": 2,
+   "natural": 3,
+   "flow": 3,
+   "overall": 2,
+   "note": "[Warm-up] At 2.0s Nozomi's 'to moushimasu' is mistranslated as 'Let's move on' in a male voice, switches to female at 5.1s, back to male at 10.9s ('daughter turning 10'), and female again at 16.4s; Hoshiyumi at 26.3s uses a nearly identical female voice."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 2,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "[Warm-up->Steady-state (Hoshiyumi steady at 48.37s)] Both speakers use nearly indistinguishable British-accented female voices; 39.6s omits 'six' from Nozomi's reply, and a 4.6s silence gap occurs from 46.0s to 50.7s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 2,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "[Steady-state] Fluent translation of Nozomi's story, but speaker voices remain hard to distinguish; 5.1s gap from 72.3s to 77.4s and robotic 'uzu uzu' backchannel artifact around 87.7s."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 2,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "[Steady-state] Good translation accuracy with a minor audio glitch ('cameras-ic') around 99s; voices of both speakers sound nearly identical and dubbing lags ~5-7s behind the Japanese."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 2,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "[Steady-state] Robotic 'uzu uzu' backchannel artifact around 120s; 141.6-144.9s mistranslates the 136.7-141.8s exchange as 'make it cuter than in real life, but in the end that kind of got dropped'."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 2,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "[Steady-state] Smooth delivery of Nozomi's photography class story; minor awkward phrasing at 161s ('take me to the advanced class') and garbled 'the be you lacked confidence' around 176s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 2,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "[Steady-state] Very natural, idiomatic English for both Nozomi (181-197s) and Hoshiyumi (204-210s) with a 6.6s pause between turns, though both speakers still share nearly the same female voice."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 2,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "[Steady-state] Accurate translation of Nozomi's homemaker realization (218-240s), but repetitive 'mhm' backchannels at 226-230s and ~4s lag pushes Hoshiyumi's 236.4s turn past 240s (mistranslated as 'don't have the setup yet')."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": true,
+   "translation": 4,
+   "heard": "Let's move on. I'm a photographer, based in Nagoya, and I have a daughter."
+  },
+  {
+   "origSec": 22.9,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, thank you so much. Wow, it's already been four years, huh?"
+  },
+  {
+   "origSec": 27.0,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "It's still only been four years, but you're such a hit."
+  },
+  {
+   "origSec": 40.3,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, I see. Was there some kind of trigger?"
+  },
+  {
+   "origSec": 42.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "The trigger was that I'd always lacked confidence, and I wanted people to like me."
+  },
+  {
+   "origSec": 59.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Anything was fine, because I was the kind of person who'd ask Yumi."
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So I went on with nothing I really enjoyed, and when my daughter was born."
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Up till then, for 24 hours, I lived for my daughter."
+  },
+  {
+   "origSec": 93.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So I wanted a hobby, and I'd always liked cameras, so I thought I'd try."
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, I see. Wow, so it really wasn't for work or anything."
+  },
+  {
+   "origSec": 106.6,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So that as she grows up, I wouldn't be so hung up on her."
+  },
+  {
+   "origSec": 121.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So my hobby was a DSLR course for moms who want to take cute pictures."
+  },
+  {
+   "origSec": 127.5,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see. So at first, was your main thing taking pictures of your child?"
+  },
+  {
+   "origSec": 136.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "I thought I'd make it cuter than in real life, but that got dropped."
+  },
+  {
+   "origSec": 143.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, but now you mainly shoot entrepreneurs. So where did that shift happen?"
+  },
+  {
+   "origSec": 149.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "At first I went to a mom's workshop, and I thought this is fun."
+  },
+  {
+   "origSec": 175.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "And when I saw photos taken of me, I was like, maybe I'm kind of cute."
+  },
+  {
+   "origSec": 187.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And on the flip side, my hair was kind of messy, so it made me mindful."
+  },
+  {
+   "origSec": 198.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So I wanted to shoot adult women, and I thought why not make it my job."
+  },
+  {
+   "origSec": 202.6,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see. So when your subjects shifted to adults, you kind of practiced together."
+  },
+  {
+   "origSec": 213.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, I see. But after that, did it gradually shift toward entrepreneurs?"
+  },
+  {
+   "origSec": 218.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, at that time I realized how powerful photos can be, and I wanted..."
+  },
+  {
+   "origSec": 228.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah, since I was a homemaker, even if I suddenly said I'm a photographer today..."
+  },
+  {
+   "origSec": 236.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Yeah, you know, you don't have the setup yet. Yeah, yeah, yeah."
+  }
+ ],
+ "strengths": [
+  "High translation accuracy and idiomatic, fluent English phrasing across most steady-state turns (especially 60-120s and 180-210s).",
+  "Complete coverage of all major dialogue turns without dropping long segments."
+ ],
+ "failures": [
+  "Poor speaker differentiation: Hoshiyumi and Nozomi sound like nearly the same British-accented female voice throughout steady-state, making it difficult for an English-only listener to tell who is speaking.",
+  "Warm-up gender instability (0-16s): Nozomi's opening turn switches between a male voice (2.0s, 10.9s) and a female voice (5.1s, 16.4s), and hallucinates 'Let's move on' at 2.0s.",
+  "Garbled robotic backchannel artifacts ('uzu uzu') around 87.7s and 120s, plus minor mistranslations at 141.6s and 240.0s ('don't have the setup yet' for 'no connections').",
+  "Consistent 4-7s dubbing lag causes the final turn (236.4s) to spill past 240s to 242.8s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

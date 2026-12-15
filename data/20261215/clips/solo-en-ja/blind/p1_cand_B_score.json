@@ -1,0 +1,164 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Warm-up 0-26.53s / Steady-state 26.53-30s] Consistent female voice matching LesleyOtt's register with polite desu/masu tone. Dub enters around 3s (~1.5-2s lag behind 1.5s start) and tracks smoothly without dropouts; slight literal phrasing at ~18s ('複雑に相互接続されたシステム')."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Steady-state] Stays silent during 27.9-41.9s pause, then resumes cleanly ~2s after 41.9s in the same consistent female voice. Accurate and fluent overall, with slightly literal phrasing around 44s ('こうした変化、極端な現象')."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Completes the climate change sentence cleanly by ~66s, waits through the 63.1-80.9s silence, and resumes smoothly around 82s. Natural, idiomatic Japanese for the wildfire segment and finishes '増加しています。' cleanly before 90s (trailing 'There's been.' fragment at 89s omitted)."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 1.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "えー、そうですね、多くの人がNASAについて考えると、宇宙を見上げているイメージを持つようです。"
+  },
+  {
+   "origSec": 4.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でも、NASAが担っている最も重要なミッションの1つは、自分たちの惑星を振り返り、観測することなんです。"
+  },
+  {
+   "origSec": 9.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "NASAが保有する地球観測衛星のネットワークは、私たちにとって数十年にわたる観測データを集めることを可能にしてくれました。"
+  },
+  {
+   "origSec": 15.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "これにより、地球がどのように機能しているのか、複雑に相互接続されたシステムとして理解できるようになったのです。"
+  },
+  {
+   "origSec": 21.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "大気の質や雲、海洋の生産性など、さまざまな要素がどのように結びついているかを把握できるのです。"
+  },
+  {
+   "origSec": 24.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですから、毎年この時期になると、私はいつもそのことを思い返すのです。"
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "えー、残念ながら異常気象やこうした変化、極端な現象は、気候科学者たちが長年にわたって予測してきたことの1つです。"
+  },
+  {
+   "origSec": 48.0,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それは、温室効果ガスの濃度が増加した結果として起こると予測されていたのです。"
+  },
+  {
+   "origSec": 52.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そして、毎年そのような極端な変化が見られると、残念ながら、それはまた別の兆候なのです。"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "気候変動は将来起こるかもしれないことではなく、すでに現在進行形で起きていることなのです。"
+  },
+  {
+   "origSec": 80.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "えー、山火事は非常に複雑な問題です。"
+  },
+  {
+   "origSec": 83.1,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "一般的には、そしておそらく視聴者の皆さんもご存じだと思いますが、アメリカ西部における山火事の頻度は"
+  },
+  {
+   "origSec": 88.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "増加しています。"
+  }
+ ],
+ "strengths": [
+  "Consistent female voice throughout all 90s matching LesleyOtt's pitch and calm, authoritative tone with no voice swaps or dropouts.",
+  "Clean silence handling during long pauses (27.9-41.9s and 63.1-80.9s) and steady ~1.5-2.5s latency without growing lag.",
+  "High semantic accuracy and natural sentence boundary restructuring across multi-clause English turns."
+ ],
+ "failures": [
+  "Minor literal/translationese phrasing in technical segments (e.g., '複雑に相互接続されたシステム' at ~18s and 'こうした変化、極端な現象' at ~44s).",
+  "Trailing incomplete fragment 'There's been.' at 88.5-89.5s is not dubbed before the 90s clip ends."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

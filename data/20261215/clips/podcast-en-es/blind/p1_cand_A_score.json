@@ -1,0 +1,370 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up (Katey <25.51s, Neal <60.67s). Distinct male/female voices, but opens with an extraneous 'Listo.' at 0s, duplicates 'You're just not TV type' as 'no tienes cara de televisión / no eres del tipo de la tele', and renders 'Go— I think' awkwardly as 'Vete, creo'."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 4,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Katey steady-state, Neal warm-up. Around 35s, 'Everybody was blonde and perfect' is mistranslated as 'Todos eran ciegos. Perfecto.' (and Neal's background line repeats 'Todos eran ciegos'). At 48s, 'to sober up' becomes 'para mantenerte despierto'. Katey's 55.4s turn lags slightly past 60s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 4,
+   "persona": 4,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Neal steady-state starts 60.67s; both voices sound consistent and close to originals. However, at 82.1-85.0s Neal's 'You were eating your—' is truncated to 'Bien.', Katey's 'Eating my feelings' (83.9s) is completely dropped, and Neal's 85.5s turn is garbled ('Te tomabas tus...')."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Very clear speaker separation and natural Spanish for Katey's turns at 89.1s and 115.6s. Minor flow glitch around 110s where Neal repeats 'ni cómo estabas a las 11 de la mañana' twice and 'había una mejor' twice at 114s."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Smooth conversational back-and-forth with zero voice swaps or lag. Neal's long rambling turn (129.9-145.0s) is well-paced and natural, with only a minor tense slip ('cómo te ves' instead of 'cómo te veías' at 133s)."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Excellent idiomatic Spanish ('me importa un bledo' at 153s, 'miedo de quedarme fuera' for FOMO at 164s, 'dama de honor, nunca la novia' at 171s) and expressive, consistent vocal timbre for Katey."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Tight turn-taking on rapid exchanges (184.9s '¿Porque eras gorda o qué?' and 187.0s 'la prepa es una edad muy superficial'). Neal's 191.6s turn and Katey's 206.3s turn track cleanly with no dropouts."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Clean handoff around 'Antes de que existiera Ozempic' (215s). Katey's closing reflection is clear and emotional, with only a slightly awkward 'tarda mucho en dejarla ir' around 229s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Listo. Y los de casting me dijeron, textualmente: En mi cara, no tienes cara de televisión."
+  },
+  {
+   "origSec": 11.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "O sea, ¿no actuar? ¿No hacer teatro?"
+  },
+  {
+   "origSec": 14.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Dedícate al teatro. Vete, creo. Como les dije, yo estaba muy sensible..."
+  },
+  {
+   "origSec": 23.7,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Y me dijeron: pero además, eran los tiempos de Dallas."
+  },
+  {
+   "origSec": 34.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Todos eran ciegos. Perfecto. Y yo no encajaba en el molde."
+  },
+  {
+   "origSec": 39.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Podemos hablar más de drogas y alcohol?"
+  },
+  {
+   "origSec": 40.9,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Claro, lo que quieras."
+  },
+  {
+   "origSec": 42.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "¿Qué, te emborrachabas todos los días? O sea, ¿era de esas cosas que tomabas..."
+  },
+  {
+   "origSec": 55.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Sí, eso era más bien cosa de los fines de semana. Pero yo funcionaba muy bien."
+  },
+  {
+   "origSec": 63.0,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Sí, ese era uno de sus bloqueos."
+  },
+  {
+   "origSec": 64.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Mis papás me llevaron al médico y el médico me dio anfetaminas."
+  },
+  {
+   "origSec": 70.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Era divertidísimo. Ajá. Y no bajé ni una libra. Pero me sentía muchísimo mejor."
+  },
+  {
+   "origSec": 82.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Bien."
+  },
+  {
+   "origSec": 83.9,
+   "speaker": "Katey Sagal",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Te tomabas tus... y hasta, hasta las anfetaminas no te las bajaban."
+  },
+  {
+   "origSec": 89.1,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No era gran diferencia. Pero eso sí, me dejó una necesidad para toda la vida..."
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "O sea, ¿no te gustaba cómo te sentías en tu cuerpo?"
+  },
+  {
+   "origSec": 104.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Me sentía mucho mejor con las anfetaminas. No."
+  },
+  {
+   "origSec": 108.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Bien, o sea que no te molestaba cómo te despertabas, ni cómo estabas a las 11..."
+  },
+  {
+   "origSec": 115.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Era mejor. Había una mejor manera. Era más conversadora. Era más..."
+  },
+  {
+   "origSec": 127.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Sí, lo eres. Lo interesante es que sí lo eres."
+  },
+  {
+   "origSec": 129.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "¿Sabes a qué me refiero? O sea, sí lo eres. Así que me pregunto cómo te ves."
+  },
+  {
+   "origSec": 145.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah. Eso contribuye mucho. Sin duda. Creo que ahora, en esta etapa de mi vida..."
+  },
+  {
+   "origSec": 160.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Sí, sí."
+  },
+  {
+   "origSec": 162.2,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No busco impresionar. Ya no tengo tanto miedo de quedarme fuera. Nada de eso tengo."
+  },
+  {
+   "origSec": 184.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Porque eras gorda o qué?"
+  },
+  {
+   "origSec": 187.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Eso creo. Eso diría yo. Ya sabes, la prepa es una edad muy superficial."
+  },
+  {
+   "origSec": 191.6,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "La prepa y hasta la muerte es bastante superficial. Todo el asunto es bastante superficial."
+  },
+  {
+   "origSec": 206.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah, para cuando tenía veintitantos. Para cuando empecé a salir de gira..."
+  },
+  {
+   "origSec": 216.8,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Sí, estaba la cocaína. Antes de Ozempic, estaba la cocaína. No era legal."
+  }
+ ],
+ "strengths": [
+  "Consistent, unmistakable speaker separation with zero cross-speaker voice swaps across all 240 seconds.",
+  "Strong steady-state voice cloning (especially from 90s onward) that preserves both speakers' pitch, warmth, and conversational rhythm.",
+  "Natural, idiomatic Spanish rendering in the second half ('me importa un bledo', 'miedo de quedarme fuera', 'dama de honor, nunca la novia', 'la prepa').",
+  "Smooth pacing and tight turn-taking in steady-state (120-240s) with minimal lag."
+ ],
+ "failures": [
+  "Extraneous 'Listo.' at 0s and duplicate translation of 'You're just not TV type' in the opening turn.",
+  "Major mistranslation at 34.6s where 'Everybody was blonde and perfect' becomes 'Todos eran ciegos. Perfecto.'",
+  "Complete omission of Katey's 'Eating my feelings' (83.9s) along with truncation/garbling of Neal's surrounding turns (82.1s and 85.5s).",
+  "Phrase repetition glitch around 108-114s ('ni cómo estabas a las 11 de la mañana' repeated twice; 'había una mejor' repeated twice)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

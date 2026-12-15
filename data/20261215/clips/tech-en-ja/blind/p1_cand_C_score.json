@@ -1,0 +1,295 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up window (Cassie steady-state at 25.69s, Jake still in warm-up). Speaker gender distinction is clear, though Jake leaves 'That is good' untranslated in English around 7s and Cassie omits 'Parts' at 2s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state (Jake steady-state from 31.87s). Jake's brief turn at 30.0-31.2s ('It's good to set expectations') is dropped; Cassie's dub lags ~4-5s by 59s and renders 'disconnect' awkwardly as 'しきちがい' around 52s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Both voices are clearly distinct and idiomatic ('吐き出したもの', '100Kとかになっちゃうかも'), with a steady ~3-4s lag behind the original speakers."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Jake's short reply at 94.0-95.3s ('Yes, I have') is dropped, and 'on Squoosh' is mistranslated/slurred as '少し上の' around 101s; 'ジャギありとスムーズあり' is natural."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Jake's 'Smug' reaction around 128s is rendered as 'かっこいい' and his dub finishes around 141s, slightly overlapping Cassie's 139.8s turn start."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Cassie's explanation of grid paper, viewBox, and hamburger icon is fluent and accurate, with a ~3s silent pause around 165-168s and ~3-4s lag at 179s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 2,
+   "persona": 3,
+   "natural": 4,
+   "flow": 3,
+   "overall": 2,
+   "note": "Steady-state. Voice swap at 192-196s: Cassie's turn (191.1-194.2s, 'ジェイクがへこたれてるなら...') is spoken in Jake's male voice. Lag grows to ~6-7s as Jake's 196.9-202.7s turn finishes around 210s."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Severe ~10-12s lag: Cassie's 203.4-223.2s turn fills almost the entire window, pushing most of her 224.6-239.6s turn ('ベジェハンドル...') past 240s into 240-252s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.7,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "今日はSVGのパスを分かりやすく解説します。でもさ"
+  },
+  {
+   "origSec": 6.9,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "That is good. だって前にもSVGパスを書いたことがあるし"
+  },
+  {
+   "origSec": 21.0,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん、えっとだからSVGパスが少し分かりやすくなると思う、ちょっとだけね"
+  },
+  {
+   "origSec": 26.9,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "ちょっとだけね。つまりもう少し期待値を設定する感じ"
+  },
+  {
+   "origSec": 30.0,
+   "speaker": "Jake",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 33.8,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "SVGパスが複雑なのは、そういう風に作られていて"
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん。仕様の議論がどこかであって、その時誰かが"
+  },
+  {
+   "origSec": 78.1,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうでなきゃ、ほら、一番単純なものでも100Kとかになっちゃうかも。やばい。"
+  },
+  {
+   "origSec": 82.1,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん。それに前に巨大なSVGファイルを何度か扱ったことがあって"
+  },
+  {
+   "origSec": 94.0,
+   "speaker": "Jake",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 96.3,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "1から10の段階でどれくらい得意気でしたか？"
+  },
+  {
+   "origSec": 99.7,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "うん、本当にそうで、手元にあるのは少し上の小さなボタンだけで"
+  },
+  {
+   "origSec": 116.1,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それでうちのアイコンはSVGとかで、だからやったのは円を小さくして"
+  },
+  {
+   "origSec": 129.5,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そう、まさに後であなたが言ったように、あの時思いました。かっこいい。"
+  },
+  {
+   "origSec": 132.5,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん、多分俺が世界一のプログラマーかも。でもまた、そのコード後で見返したら"
+  },
+  {
+   "origSec": 139.8,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "私は思うんですが、最初はよく分からない人もいて"
+  },
+  {
+   "origSec": 171.4,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "マークアップと線に似たところがあるので。"
+  },
+  {
+   "origSec": 178.1,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん、そうか、じゃあただの、それはその四隅だ。えっと待って何何何？"
+  },
+  {
+   "origSec": 191.1,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "まあ、今は簡単モードだから、ジェイクがへこたれてるならかなり順調ってことだ。"
+  },
+  {
+   "origSec": 196.9,
+   "speaker": "Jake",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "さっき昼ご飯を食べたばかりで、えっとまだ頭が起きていないんだ。"
+  },
+  {
+   "origSec": 203.4,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからSVGにはそういうのが多くて、XとYの座標がある。"
+  },
+  {
+   "origSec": 224.6,
+   "speaker": "Cassie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でもカーブはちょっと複雑です。というのも、ベジェハンドルが出てきて"
+  }
+ ],
+ "strengths": [
+  "Steady-state voices for Cassie (female) and Jake (male) are natural, expressive, and clearly distinct across most of the 240s clip.",
+  "Translations are idiomatic and domain-accurate for technical SVG/CSS concepts (e.g., ビューボックス, 方眼紙, ジャギありとスムーズあり, ベジェハンドル)."
+ ],
+ "failures": [
+  "Voice swap at 191.1-194.2s: Cassie's line ('まあ、今は簡単モードだから、ジェイクがへこたれてるなら...') is spoken in Jake's male voice.",
+  "Growing cumulative lag in the final minute, reaching ~6-7s at 210s and ~10-12s by 240s (pushing the final sentence past 240s to ~252s).",
+  "Short turns from Jake at 30.0s ('It's good to set expectations') and 94.0s ('Yes, I have') are dropped, and minor translation/pronunciation errors occur ('That is good' left in English at 7s, 'disconnect' as 'しきちがい' at 52s, 'on Squoosh' as '少し上の' at 101s)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

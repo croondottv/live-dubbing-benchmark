@@ -1,0 +1,305 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Warm-up window (健利 steady-state at 25.27s, Eddie at 34.45s). Both speakers have distinct, consistent male voices and natural pacing, though 禾木 around 10s is mistranslated as 「家族に1つ」."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Transition to steady-state (Eddie at 34.45s). Speaker turns and laughs are preserved cleanly; minor pronunciation/mistranslation issues at ~30s (「つけてる」 sounds like 「ふけてる」) and ~52s (景美 read as 「けみ」)."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Idiomatic and accurate Japanese (e.g., 筹码 as 「切り札」, 干贝 as 「干し貝柱」 around 65-73s), smooth turn-taking, and minimal lag."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Natural host energy and accurate business terms (内装, 家賃, 水道光熱費), except 人事 at ~117s is misread as 「ひとげんひ」 instead of 「じんけんひ」."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Very natural phrasing (良心と板挟み, 味の素, 鶏がらスープの素 around 122-134s) with responsive backchannels and zero noticeable lag."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth handling of overlapping interjections around 166s (「独立の」「道でもある」), though Eddie's 爆料 at ~155s is left untranslated as 「パオルー」."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Clear speaker separation and smooth flow; slight phrase repetition across 182-187s (「喜んで彼らに」 repeated twice)."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Good conversational flow and backchannels; around 234s the intent to apply for a bar job (应征酒吧) is mistranslated as 「本物のバーに行ってみようかなと」."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "その通りです。もちろん、やる過程も、実はこれも難しいんです。"
+  },
+  {
+   "origSec": 10.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "あの、家族に1つ、そちらさんの会社に私が初めて行った時"
+  },
+  {
+   "origSec": 39.4,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うちは本当に良心でスープを作っているからです。"
+  },
+  {
+   "origSec": 45.8,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "他の人に良心がないというわけじゃないんです。でも、このスープを煮るのは"
+  },
+  {
+   "origSec": 51.9,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "それに最初はけみのあたりで、そこの客層に合わせる必要があって"
+  },
+  {
+   "origSec": 60.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そう。最初からこれを美味しく作ろうとだけ考えていて、生き残らないといけない。"
+  },
+  {
+   "origSec": 75.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でも自分では、あの、うちの祖母は牛肉を食べないんです。"
+  },
+  {
+   "origSec": 79.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "祖母が以前会いに来た時は、いつも本当にそのスープを作って飲ませていました。"
+  },
+  {
+   "origSec": 85.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからこの部分は、うちはうまく保てていると思います。今も含めて。"
+  },
+  {
+   "origSec": 89.9,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "確かに、確かに。それで良心鶏スープ麺に、それから鶏もも肉がつく。"
+  },
+  {
+   "origSec": 94.7,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "すごいすごい。皆さん、あの、近くを通ったら、ぜひ試しに来てください。"
+  },
+  {
+   "origSec": 122.0,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "自分の良心と板挟みになる時、ちょっとだけ足そうとか、少し味の素を入れようとか"
+  },
+  {
+   "origSec": 136.8,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それで、この点について悩んだことはありますか？"
+  },
+  {
+   "origSec": 140.1,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "正直に言うと、必ずあります。そう、でもこの商売は長く続けないといけないと思います。"
+  },
+  {
+   "origSec": 147.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それに従業員が辞めた後、どこかで"
+  },
+  {
+   "origSec": 158.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからむしろ、彼らにはこう言っています。今これを教えているのは"
+  },
+  {
+   "origSec": 169.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だから自分はできると。今はネットがすごく発達しているので、作り方はいくらでも見つかります。"
+  },
+  {
+   "origSec": 180.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ああ、必ずしも同じようにはならない。"
+  },
+  {
+   "origSec": 182.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そう、でも自分は、喜んで彼らに"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "喜んで彼らに分かち合います。なぜ今これを入れるのか、1つ1つ説明して"
+  },
+  {
+   "origSec": 195.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "みんな決められた通りに、それから問題点も指摘してくれたり、それでまた微調整します。"
+  },
+  {
+   "origSec": 200.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そう、だからこのこだわりは最後まで絶対に続けないといけない、どんな業界でも"
+  },
+  {
+   "origSec": 207.5,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "はい、はいはい。なぜあの店主を呼んだのか、実はもう1つ理由があって"
+  }
+ ],
+ "strengths": [
+  "Unmistakable, consistent voice separation between Eddie and 健利 across all 240 seconds, including during warm-up and rapid backchannels.",
+  "Minimal latency and smooth conversational flow with zero dropouts, cut-offs, or audio distortion.",
+  "High idiomatic quality in Japanese, accurately rendering conversational idioms like 筹码 (切り札), 干贝 (干し貝柱), 拉扯 (板挟み), and 鸡汤块 (鶏がらスープの素)."
+ ],
+ "failures": [
+  "Proper nouns and specific terms occasionally misheard or misread: 禾木 rendered as 「家族」 (~10s), 景美 read as 「けみ」 (~52s), and 人件費 mispronounced as 「ひとげんひ」 (~117s).",
+  "Untranslated phonetic loan 「パオルー」 for 爆料 at ~155s.",
+  "Minor phrasing/meaning slip at ~234s where applying for a bar job was translated as visiting a real bar (「本物のバーに行ってみようかなと」)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

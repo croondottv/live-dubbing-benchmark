@@ -1,0 +1,171 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 3,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up for JuanJose (until 25.57s), steady-state after 25.57s. Dub starts with ~5.1s startup lag and has a 3.9s pause at 18.0-21.9s; Fernando's background 'Claro' (~8s) bleeds into JuanJose's line as 'of course'."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 4,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up for Fernando (until 54.55s), steady-state after 54.55s. Voice is clearly distinct from JuanJose, but at ~31s 'has diferenciado bien dos partes' is turned into a question and at ~52-57s the clause 'as I do that there are a lot of people' is duplicated."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state for both speakers. Fernando's voice is natural, crisp, and consistent through 88.3s; minor 2.6s pauses at 75.5-78.1s and 80.1-82.8s, followed by a 2.4s gap at the end as JuanJose's turn lags ~4.4s."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state (JuanJose). Clean speaker transition at 90.7s into JuanJose's deeper, warmer voice, but interrupted by a 3.7s gap at 93.3-97.0s and a 3.1s gap at 98.6-101.7s with ~5s lag behind original."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state (JuanJose). Consistent voice and accurate medical phrasing; minor stutter 'alter, that is, thought alterations' around 133-136s and ~5-7s lag behind original."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state (JuanJose). Very idiomatic English ('crosses over into illness', 'state of discomfort'), but has a 4.0s pause at 150.5-154.4s and lag grows to ~7-9s behind original."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state (JuanJose). Accurate terminology ('selective serotonin reuptake inhibitors', 'neurotransmitters'), but frequent 2.2-2.6s pauses (192.8-195.0s, 196.3-198.8s, 200.8-203.3s) fragment delivery with ~9-10s lag."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state for both speakers. One 2.8s pause at 215.7-218.5s, then smooth finish of JuanJose's turn and unmistakable switch to Fernando's voice at ~228.5s (~4s lag)."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.6,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "So that we could then talk about these people who fall into deep depressions"
+  },
+  {
+   "origSec": 29.6,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Yeah. Have you clearly told the two parts apart? One part is the normal"
+  },
+  {
+   "origSec": 37.1,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And having emotions isn't bad, right? It's not bad to cry, it's not bad"
+  },
+  {
+   "origSec": 46.2,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "I don't know if you have a similar sense as I do that there"
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Here in Spain there are a lot of people who are going through exam"
+  },
+  {
+   "origSec": 86.3,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, my sense matches yours completely. Let's see."
+  },
+  {
+   "origSec": 91.9,
+   "speaker": "JuanJose",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Psychiatry is a branch of medicine, very important, indispensable, fundamental, that treats those"
+  },
+  {
+   "origSec": 224.6,
+   "speaker": "Fernando",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And that's important in interpersonal relationships, but to what extent, from your point"
+  }
+ ],
+ "strengths": [
+  "Unmistakable speaker separation in steady-state between JuanJose's deeper, warmer voice and Fernando's brighter, faster-paced voice, with clean turn transitions at 90.7s and 228.5s and no voice swaps.",
+  "Strong translation accuracy and medical domain vocabulary handling ('selective serotonin reuptake inhibitors', 'neurotransmitters', 'psychotic').",
+  "Consistent persona and register for both speakers throughout steady-state."
+ ],
+ "failures": [
+  "5.1s startup latency at 0-5.1s and recurring 2.5-4.0s silence gaps (e.g., 18.0-21.9s, 93.3-97.0s, 150.5-154.4s, 215.7-218.5s) that break conversational flow.",
+  "Growing lag during JuanJose's long monologue, reaching ~9-10s behind the original audio around 180-210s.",
+  "Duplicated clause in Fernando's turn around 52-57s ('as I do that there are a lot of people, as I do, that there are a lot of people').",
+  "Minor warm-up artifacts: Fernando's background 'Claro' (~8s) bleeds into JuanJose's line as 'of course', and Fernando's statement at 29.6s is rendered as a question."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

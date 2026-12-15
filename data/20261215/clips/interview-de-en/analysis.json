@@ -1,0 +1,3741 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Heike Egner",
+  "Michael Meyen"
+ ],
+ "origBetweenCos": 0.1601,
+ "origF0": {
+  "Heike Egner": 200.0,
+  "Michael Meyen": 125.0
+ },
+ "cloneCut": {
+  "Heike Egner": {
+   "fromSrcSec": 34.45
+  },
+  "Michael Meyen": {
+   "fromSrcSec": 27.37
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.51,
+   "e": 1.71,
+   "text": "Gut, dass ich studieren konnte.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 2.37,
+   "e": 10.35,
+   "text": " Ja, wir müssen über die Fächerwahl vielleicht kurz reden, weil ein Publizistikstudium und dann eine Professur in Geografie, das ist ja nicht so.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 10.65,
+   "e": 20.01,
+   "text": " Naheliegend, naheliegend. Also im Grunde ist dieser ganze Weg überhaupt nicht gerade, also ganz anders als heute. Professuren starten war das überhaupt kein glatter Weg.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 20.01,
+   "e": 41.19,
+   "text": " Ja, aber man muss das vielleicht erklären: Wir haben heute zum Teil Bachelorstudenten, die schon auf internationalen Fachtagungen Vorträge halten, vielleicht nicht als Alleinautoren, aber als Co-Autoren eingeführt werden. Wir haben Leute, die mit Anfang 30, heute in dem Alter, wo sie erst begonnen haben, über Dissertationen nachzudenken, mit Anfang 30 für Professuren gehandelt werden, weil sie alle Ausbildungsschritte wie im Schnellverfahren durchlaufen haben.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 41.49,
+   "e": 49.35,
+   "text": " Ganz genau. Und die vielleicht auch Anfang 20 im Grunde am ersten Tag des Studiums schon die Idee haben: Ich möchte Professorin oder ich möchte Professor werden.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 49.53,
+   "e": 58.53,
+   "text": " Aber so ist es mir gegangen. Ich bin im ersten Semester in der DDR noch gecastet worden, von einem Dozenten, der gesagt hat: \"Michael, du musst promovieren, aus dir machen wir eines Tages einen Professor.\"",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 58.83,
+   "e": 61.65,
+   "text": " Oh wow. Okay, da habe ich eine ganz andere Geschichte.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 61.77,
+   "e": 81.27,
+   "text": " Und ich war dankbar. Ich habe ja Journalistik studiert und hatte immer, es war '88, und ich hatte Angst, dass ich dann irgendwie Dinge verkünden müsste, ab '92, die in der Wirklichkeit nicht da waren. Also Wohnungsbauprogramm zum Beispiel in der DDR. Und ich dachte: Okay, wenn ich an der Uni bleibe, habe ich so eine Art Moratorium, das zieht sich hin, und dann wird es irgendwann die biologische Lösung geben: Erich Honecker ist weg und alles wird besser. War dann nicht so.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 82.17,
+   "e": 83.13,
+   "text": " Es gab eine andere Lösung.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 83.25,
+   "e": 89.61,
+   "text": " Aber deswegen war ich ganz dankbar, dass dieser Dozent da auf mich zugekommen ist und gesagt hat: \"Michael, ich habe da ein Dissertationsthema, aus dir machen wir was.\"",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 90.15,
+   "e": 101.13,
+   "text": " Okay, okay. Nein, diese Art Zugang hatte ich nicht. Ich habe nach dem Anwaltsgehilfen-Ausbildungsjob zunächst in einem Verlag gearbeitet und",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 103.23,
+   "e": 116.19,
+   "text": " erst so juristische Fachliteratur betreut im Lektorat und danach in einer Fachzeitschriftenredaktion und dachte: Na ja, Publizistik könnte das sein. Dann habe ich in Mainz angefangen zu studieren und habe erst",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 118.29,
+   "e": 121.05,
+   "text": " im zweiten Semester erfahren, dass es ein NC-Fach ist.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 122.91,
+   "e": 130.71,
+   "text": " Ich hatte mich darum nicht kümmern müssen, sozusagen, weil ich durch diese späte Entscheidung, überhaupt an die Uni zu gehen, gar keine,",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 132.21,
+   "e": 134.73,
+   "text": " wurde diese Zeit als Wartesemester.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 134.85,
+   "e": 152.07,
+   "text": " Ja, man muss das vielleicht Leuten erklären: NC bezieht sich auf die Abiturnote. Das ist immer der letzte Student, der noch in den Jahrgang reinkommt, der markiert den NC. Also wenn man 100 Plätze hat und der Hundertste hat 1,6 im Abitur, dann ist das der NC. Und man kann diesen NC nach oben verschieben, indem man einfach eine Weile arbeitet und mit Mitte 20 sich erst bewirbt.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 152.19,
+   "e": 176.07,
+   "text": " Genau. Das war mir aber gar nicht bewusst. Mein Abi-Schnitt war gar nicht gut, weil ich, wie gesagt, auch nebenher gearbeitet habe und andere Dinge zu tun hatte. Mein Abi-Schnitt 2,6. Und der NC, glaube ich, damals in Mainz für Publizistik war 1,2 oder so etwas. Und ich hatte mich gewundert über die Auswahl der Kommilitoninnen und Kommilitonen mit ihrem",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 177.63,
+   "e": 189.63,
+   "text": " Selbstverständnis über die guten Noten. Aber gleichzeitig war ich durchaus überrascht, wie uninteressiert sie eigentlich am Studium waren. Als ich Mitte 20 angefangen hatte, war ich unfassbar lernhungrig.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 190.11,
+   "e": 205.95,
+   "text": " Ja, das erlebe ich oft, wenn Menschen sich später entscheiden, an die Uni zu gehen. Dann haben sie eine klare Vorstellung davon, warum sie das tun. Zumal, wenn man sich selber finanzieren muss. Wenn man schon Geld verdient hat, heißt das ja, dass man auf Dinge verzichtet für das Studium, und dann ist man sehr viel bewusster. Ich bin immer dankbar, wenn ich Leute habe, die Ende 20 sind.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 206.13,
+   "e": 211.83,
+   "text": " Ja. Ja, wobei mit dem Ziel, ich dachte auch, ich bin ganz zielstrebig und ich mache das in der kürzest möglichen Zeit.",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "2",
+   "s": 211.95,
+   "e": 217.41,
+   "text": " Das Zielstrebige ist gar nicht der Punkt. Also die Leute stellen Fragen, andere Fragen, als das die 18-jährigen Abiturienten tun.",
+   "who": "Michael Meyen"
+  },
+  {
+   "spk": "1",
+   "s": 217.77,
+   "e": 220.11,
+   "text": " Ganz genau. Ja, und für mich war",
+   "who": "Heike Egner"
+  },
+  {
+   "spk": "1",
+   "s": 221.61,
+   "e": 239.55,
+   "text": " das großartig an der Universität, diese Vielfalt von Möglichkeiten, die man damals noch hatte. Heute ist es ja mit Bachelor, Master deutlich eingeschränkter, aber zur damaligen Zeit konnte ich all meinen Interessen nachgehen. Und ich glaube, ich habe zehn verschiedene Fächer zwei, drei Semester studiert.",
+   "who": "Heike Egner"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 147,
+    "voicedLines": 147,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.0,
+    "headToVoiceP50Sec": 5.703,
+    "headToVoiceP95Sec": 14.187,
+    "endToVoiceP50Sec": 1.253,
+    "endToVoiceP95Sec": 2.098,
+    "driftSec": -0.03,
+    "tailOverrunSec": 21.44,
+    "nMatched": 147
+   },
+   "quality": {
+    "activeSec": 245.75,
+    "dbfsMedian": -15.0,
+    "dbfsStdev": 0.64,
+    "clipPpm": 0.0,
+    "microGaps": 152
+   },
+   "voiceAll": {
+    "segments": 142,
+    "ownCos": 0.3821,
+    "wrongShare": 0.007,
+    "dubBetweenCos": 0.297,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 142,
+     "sameSideShare": 0.993
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 68,
+      "ownCos": 0.3097,
+      "f0MedianHz": 190.5
+     },
+     "Michael Meyen": {
+      "n": 74,
+      "ownCos": 0.4487,
+      "f0MedianHz": 125.0
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 121,
+    "ownCos": 0.3948,
+    "wrongShare": 0.008,
+    "dubBetweenCos": 0.2986,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 121,
+     "sameSideShare": 0.992
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 62,
+      "ownCos": 0.3256,
+      "f0MedianHz": 190.5
+     },
+     "Michael Meyen": {
+      "n": 59,
+      "ownCos": 0.4674,
+      "f0MedianHz": 125.0
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1319
+    },
+    "confidence_mean": 0.978,
+    "chars": 4300
+   },
+   "rows": [
+    {
+     "a": 3.51,
+     "b": 4.79,
+     "who": "Heike Egner",
+     "srcT": 0.63,
+     "f0": 210.5,
+     "own": 0.0542,
+     "other": {
+      "Michael Meyen": -0.0386
+     }
+    },
+    {
+     "a": 4.79,
+     "b": 7.51,
+     "who": "Michael Meyen",
+     "srcT": 2.49,
+     "f0": 95.2,
+     "own": 0.2343,
+     "other": {
+      "Heike Egner": -0.0054
+     }
+    },
+    {
+     "a": 7.51,
+     "b": 8.88,
+     "who": "Michael Meyen",
+     "srcT": 3.57,
+     "f0": 90.9,
+     "own": 0.1407,
+     "other": {
+      "Heike Egner": 0.0082
+     }
+    },
+    {
+     "a": 8.88,
+     "b": 10.82,
+     "who": "Michael Meyen",
+     "srcT": 4.35,
+     "f0": 97.6,
+     "own": 0.1887,
+     "other": {
+      "Heike Egner": -0.0056
+     }
+    },
+    {
+     "a": 10.82,
+     "b": 12.86,
+     "who": "Michael Meyen",
+     "srcT": 5.79,
+     "f0": 93.0,
+     "own": 0.141,
+     "other": {
+      "Heike Egner": -0.0004
+     }
+    },
+    {
+     "a": 12.86,
+     "b": 13.92,
+     "who": "Michael Meyen",
+     "srcT": 3.69,
+     "f0": 88.9,
+     "own": 0.2484,
+     "other": {
+      "Heike Egner": -0.0562
+     }
+    },
+    {
+     "a": 13.92,
+     "b": 15.59,
+     "who": "Heike Egner",
+     "srcT": 10.71,
+     "f0": 210.5,
+     "own": 0.0949,
+     "other": {
+      "Michael Meyen": 0.057
+     }
+    },
+    {
+     "a": 15.59,
+     "b": 17.26,
+     "who": "Heike Egner",
+     "srcT": 11.85,
+     "f0": 222.2,
+     "own": 0.0344,
+     "other": {
+      "Michael Meyen": -0.0112
+     }
+    },
+    {
+     "a": 17.26,
+     "b": 18.32,
+     "who": "Heike Egner",
+     "srcT": 14.01,
+     "f0": 222.2,
+     "own": 0.0582,
+     "other": {
+      "Michael Meyen": 0.0411
+     }
+    },
+    {
+     "a": 18.32,
+     "b": 20.31,
+     "who": "Heike Egner",
+     "srcT": 11.73,
+     "f0": 235.3,
+     "own": 0.1661,
+     "other": {
+      "Michael Meyen": -0.0213
+     }
+    },
+    {
+     "a": 21.03,
+     "b": 24.55,
+     "who": "Heike Egner",
+     "srcT": 14.13,
+     "f0": 190.5,
+     "own": 0.4606,
+     "other": {
+      "Michael Meyen": 0.1275
+     }
+    },
+    {
+     "a": 24.55,
+     "b": 26.69,
+     "who": "Michael Meyen",
+     "srcT": 20.31,
+     "f0": 103.9,
+     "own": 0.3769,
+     "other": {
+      "Heike Egner": -0.0158
+     }
+    },
+    {
+     "a": 26.69,
+     "b": 29.31,
+     "who": "Michael Meyen",
+     "srcT": 21.27,
+     "f0": 133.3,
+     "own": 0.601,
+     "other": {
+      "Heike Egner": 0.0918
+     }
+    },
+    {
+     "a": 29.31,
+     "b": 32.03,
+     "who": "Michael Meyen",
+     "srcT": 23.01,
+     "f0": 137.9,
+     "own": 0.5815,
+     "other": {
+      "Heike Egner": 0.1202
+     }
+    },
+    {
+     "a": 32.03,
+     "b": 33.83,
+     "who": "Michael Meyen",
+     "srcT": 20.73,
+     "f0": 148.1,
+     "own": 0.4646,
+     "other": {
+      "Heike Egner": 0.1203
+     }
+    },
+    {
+     "a": 33.83,
+     "b": 35.12,
+     "who": "Michael Meyen",
+     "srcT": 20.97,
+     "f0": 125.0,
+     "own": 0.4556,
+     "other": {
+      "Heike Egner": 0.0957
+     }
+    },
+    {
+     "a": 35.12,
+     "b": 36.35,
+     "who": "Michael Meyen",
+     "srcT": 26.73,
+     "f0": 125.0,
+     "own": 0.5051,
+     "other": {
+      "Heike Egner": 0.1415
+     }
+    },
+    {
+     "a": 36.35,
+     "b": 38.7,
+     "who": "Michael Meyen",
+     "srcT": 21.27,
+     "f0": 133.3,
+     "own": 0.4642,
+     "other": {
+      "Heike Egner": 0.0999
+     }
+    },
+    {
+     "a": 38.7,
+     "b": 40.11,
+     "who": "Michael Meyen",
+     "srcT": 21.51,
+     "f0": 137.9,
+     "own": 0.3787,
+     "other": {
+      "Heike Egner": 0.0843
+     }
+    },
+    {
+     "a": 40.11,
+     "b": 41.62,
+     "who": "Michael Meyen",
+     "srcT": 21.27,
+     "f0": 111.1,
+     "own": 0.339,
+     "other": {
+      "Heike Egner": -0.024
+     }
+    },
+    {
+     "a": 41.62,
+     "b": 43.34,
+     "who": "Michael Meyen",
+     "srcT": 23.91,
+     "f0": 140.4,
+     "own": 0.5059,
+     "other": {
+      "Heike Egner": 0.0582
+     }
+    },
+    {
+     "a": 43.34,
+     "b": 46.14,
+     "who": "Michael Meyen",
+     "srcT": 29.13,
+     "f0": 129.0,
+     "own": 0.5889,
+     "other": {
+      "Heike Egner": 0.1244
+     }
+    },
+    {
+     "a": 46.14,
+     "b": 48.5,
+     "who": "Michael Meyen",
+     "srcT": 32.67,
+     "f0": 117.6,
+     "own": 0.5787,
+     "other": {
+      "Heike Egner": -0.0229
+     }
+    },
+    {
+     "a": 48.5,
+     "b": 49.75,
+     "who": "Michael Meyen",
+     "srcT": 29.91,
+     "f0": 97.6,
+     "own": 0.3119,
+     "other": {
+      "Heike Egner": 0.1115
+     }
+    },
+    {
+     "a": 49.75,
+     "b": 50.63,
+     "who": "Heike Egner",
+     "srcT": 41.49,
+     "f0": 190.5,
+     "own": 0.3363,
+     "other": {
+      "Michael Meyen": 0.057
+     }
+    },
+    {
+     "a": 50.63,
+     "b": 51.84,
+     "who": "Heike Egner",
+     "srcT": 42.09,
+     "f0": 200.0,
+     "own": 0.3807,
+     "other": {
+      "Michael Meyen": 0.057
+     }
+    },
+    {
+     "a": 51.84,
+     "b": 54.15,
+     "who": "Heike Egner",
+     "srcT": 43.89,
+     "f0": 200.0,
+     "own": 0.2628,
+     "other": {
+      "Michael Meyen": 0.1391
+     }
+    },
+    {
+     "a": 54.15,
+     "b": 55.56,
+     "who": "Heike Egner",
+     "srcT": 45.81,
+     "f0": 181.8,
+     "own": 0.2327,
+     "other": {
+      "Michael Meyen": 0.0861
+     }
+    },
+    {
+     "a": 55.56,
+     "b": 57.0,
+     "who": "Heike Egner",
+     "srcT": 47.19,
+     "f0": 190.5,
+     "own": 0.2538,
+     "other": {
+      "Michael Meyen": 0.1166
+     }
+    },
+    {
+     "a": 57.0,
+     "b": 59.03,
+     "who": "Heike Egner",
+     "srcT": 47.25,
+     "f0": 181.8,
+     "own": 0.2159,
+     "other": {
+      "Michael Meyen": 0.1809
+     }
+    },
+    {
+     "a": 59.03,
+     "b": 60.22,
+     "who": "Michael Meyen",
+     "srcT": 49.53,
+     "f0": 142.9,
+     "own": 0.4446,
+     "other": {
+      "Heike Egner": 0.0451
+     }
+    },
+    {
+     "a": 60.22,
+     "b": 61.5,
+     "who": "Michael Meyen",
+     "srcT": 50.01,
+     "f0": 129.0,
+     "own": 0.4879,
+     "other": {
+      "Heike Egner": 0.0336
+     }
+    },
+    {
+     "a": 61.5,
+     "b": 63.63,
+     "who": "Michael Meyen",
+     "srcT": 51.27,
+     "f0": 133.3,
+     "own": 0.5261,
+     "other": {
+      "Heike Egner": 0.1522
+     }
+    },
+    {
+     "a": 63.63,
+     "b": 64.53,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 200.0,
+     "own": 0.0793,
+     "other": {
+      "Michael Meyen": -0.0114
+     }
+    },
+    {
+     "a": 64.53,
+     "b": 65.68,
+     "who": "Michael Meyen",
+     "srcT": 54.63,
+     "f0": 119.4,
+     "own": 0.4163,
+     "other": {
+      "Heike Egner": -0.0906
+     }
+    },
+    {
+     "a": 66.4,
+     "b": 68.59,
+     "who": "Michael Meyen",
+     "srcT": 55.77,
+     "f0": 117.6,
+     "own": 0.4789,
+     "other": {
+      "Heike Egner": 0.0259
+     }
+    },
+    {
+     "a": 68.59,
+     "b": 70.5,
+     "who": "Michael Meyen",
+     "srcT": 54.75,
+     "f0": 114.3,
+     "own": 0.4353,
+     "other": {
+      "Heike Egner": 0.0531
+     }
+    },
+    {
+     "a": 70.5,
+     "b": 72.07,
+     "who": "Michael Meyen",
+     "srcT": 58.06,
+     "f0": 123.1,
+     "own": 0.3269,
+     "other": {
+      "Heike Egner": 0.0893
+     }
+    },
+    {
+     "a": 72.07,
+     "b": 72.91,
+     "who": "Heike Egner",
+     "srcT": 58.83,
+     "f0": 190.5,
+     "own": 0.1,
+     "other": {
+      "Michael Meyen": 0.0601
+     }
+    },
+    {
+     "a": 72.91,
+     "b": 75.31,
+     "who": "Heike Egner",
+     "srcT": 48.21,
+     "f0": 190.5,
+     "own": 0.2714,
+     "other": {
+      "Michael Meyen": 0.1314
+     }
+    },
+    {
+     "a": 75.31,
+     "b": 76.32,
+     "who": "Michael Meyen",
+     "srcT": 61.77,
+     "f0": 125.0,
+     "own": 0.4973,
+     "other": {
+      "Heike Egner": 0.0712
+     }
+    },
+    {
+     "a": 76.32,
+     "b": 77.67,
+     "who": "Michael Meyen",
+     "srcT": 51.93,
+     "f0": 127.0,
+     "own": 0.5091,
+     "other": {
+      "Heike Egner": 0.1095
+     }
+    },
+    {
+     "a": 77.67,
+     "b": 78.78,
+     "who": "Michael Meyen",
+     "srcT": 55.47,
+     "f0": 121.2,
+     "own": 0.4517,
+     "other": {
+      "Heike Egner": 0.16
+     }
+    },
+    {
+     "a": 78.78,
+     "b": 81.53,
+     "who": "Michael Meyen",
+     "srcT": 61.83,
+     "f0": 123.1,
+     "own": 0.49,
+     "other": {
+      "Heike Egner": 0.0804
+     }
+    },
+    {
+     "a": 81.53,
+     "b": 83.79,
+     "who": "Michael Meyen",
+     "srcT": 61.95,
+     "f0": 137.9,
+     "own": 0.5888,
+     "other": {
+      "Heike Egner": 0.0297
+     }
+    },
+    {
+     "a": 83.79,
+     "b": 85.55,
+     "who": "Michael Meyen",
+     "srcT": 69.22,
+     "f0": 125.0,
+     "own": 0.4901,
+     "other": {
+      "Heike Egner": 0.0091
+     }
+    },
+    {
+     "a": 85.55,
+     "b": 87.06,
+     "who": "Michael Meyen",
+     "srcT": 62.07,
+     "f0": 117.6,
+     "own": 0.3875,
+     "other": {
+      "Heike Egner": 0.0397
+     }
+    },
+    {
+     "a": 87.06,
+     "b": 88.91,
+     "who": "Michael Meyen",
+     "srcT": 71.19,
+     "f0": 111.1,
+     "own": 0.5085,
+     "other": {
+      "Heike Egner": 0.0663
+     }
+    },
+    {
+     "a": 88.91,
+     "b": 89.91,
+     "who": "Michael Meyen",
+     "srcT": 69.69,
+     "f0": 95.2,
+     "own": 0.295,
+     "other": {
+      "Heike Egner": -0.0312
+     }
+    },
+    {
+     "a": 89.91,
+     "b": 93.3,
+     "who": "Michael Meyen",
+     "srcT": 64.05,
+     "f0": 125.0,
+     "own": 0.5938,
+     "other": {
+      "Heike Egner": 0.1328
+     }
+    },
+    {
+     "a": 93.3,
+     "b": 94.97,
+     "who": "Michael Meyen",
+     "srcT": 65.67,
+     "f0": 142.9,
+     "own": 0.4726,
+     "other": {
+      "Heike Egner": 0.1091
+     }
+    },
+    {
+     "a": 94.97,
+     "b": 96.07,
+     "who": "Michael Meyen",
+     "srcT": 65.67,
+     "f0": 108.1,
+     "own": 0.2868,
+     "other": {
+      "Heike Egner": 0.0593
+     }
+    },
+    {
+     "a": 96.07,
+     "b": 97.32,
+     "who": "Michael Meyen",
+     "srcT": 66.81,
+     "f0": 137.9,
+     "own": 0.4973,
+     "other": {
+      "Heike Egner": 0.1639
+     }
+    },
+    {
+     "a": 97.32,
+     "b": 101.75,
+     "who": "Michael Meyen",
+     "srcT": 74.07,
+     "f0": 125.0,
+     "own": 0.529,
+     "other": {
+      "Heike Egner": 0.0875
+     }
+    },
+    {
+     "a": 101.75,
+     "b": 102.71,
+     "who": "Michael Meyen",
+     "srcT": 70.05,
+     "f0": 96.4,
+     "own": 0.3887,
+     "other": {
+      "Heike Egner": 0.0514
+     }
+    },
+    {
+     "a": 102.71,
+     "b": 104.11,
+     "who": "Michael Meyen",
+     "srcT": 69.75,
+     "f0": 181.8,
+     "own": 0.0478,
+     "other": {
+      "Heike Egner": 0.4053
+     }
+    },
+    {
+     "a": 104.11,
+     "b": 107.7,
+     "who": "Michael Meyen",
+     "srcT": 76.47,
+     "f0": 117.6,
+     "own": 0.5432,
+     "other": {
+      "Heike Egner": 0.0452
+     }
+    },
+    {
+     "a": 108.43,
+     "b": 110.78,
+     "who": "Michael Meyen",
+     "srcT": 76.47,
+     "f0": 131.2,
+     "own": 0.5467,
+     "other": {
+      "Heike Egner": 0.0156
+     }
+    },
+    {
+     "a": 110.78,
+     "b": 112.13,
+     "who": "Michael Meyen",
+     "srcT": 77.01,
+     "f0": 108.1,
+     "own": 0.4956,
+     "other": {
+      "Heike Egner": 0.0567
+     }
+    },
+    {
+     "a": 112.77,
+     "b": 114.42,
+     "who": "Heike Egner",
+     "srcT": 91.23,
+     "f0": 190.5,
+     "own": 0.431,
+     "other": {
+      "Michael Meyen": 0.1261
+     }
+    },
+    {
+     "a": 114.42,
+     "b": 115.43,
+     "who": "Heike Egner",
+     "srcT": 93.27,
+     "f0": 181.8,
+     "own": 0.322,
+     "other": {
+      "Michael Meyen": 0.0566
+     }
+    },
+    {
+     "a": 115.43,
+     "b": 117.37,
+     "who": "Heike Egner",
+     "srcT": 95.07,
+     "f0": 200.0,
+     "own": 0.3258,
+     "other": {
+      "Michael Meyen": 0.0949
+     }
+    },
+    {
+     "a": 117.37,
+     "b": 119.46,
+     "who": "Heike Egner",
+     "srcT": 99.45,
+     "f0": 186.1,
+     "own": 0.2869,
+     "other": {
+      "Michael Meyen": 0.1813
+     }
+    },
+    {
+     "a": 119.46,
+     "b": 120.32,
+     "who": "Heike Egner",
+     "srcT": 101.07,
+     "f0": 181.8,
+     "own": 0.3731,
+     "other": {
+      "Michael Meyen": 0.095
+     }
+    },
+    {
+     "a": 120.32,
+     "b": 122.59,
+     "who": "Heike Egner",
+     "srcT": 103.77,
+     "f0": 181.8,
+     "own": 0.3213,
+     "other": {
+      "Michael Meyen": 0.1359
+     }
+    },
+    {
+     "a": 122.59,
+     "b": 124.22,
+     "who": "Heike Egner",
+     "srcT": 104.49,
+     "f0": 181.8,
+     "own": 0.3255,
+     "other": {
+      "Michael Meyen": -0.0325
+     }
+    },
+    {
+     "a": 124.22,
+     "b": 126.71,
+     "who": "Heike Egner",
+     "srcT": 101.07,
+     "f0": 181.8,
+     "own": 0.2755,
+     "other": {
+      "Michael Meyen": 0.1634
+     }
+    },
+    {
+     "a": 126.71,
+     "b": 127.63,
+     "who": "Heike Egner",
+     "srcT": 101.07,
+     "f0": 181.8,
+     "own": 0.3596,
+     "other": {
+      "Michael Meyen": 0.119
+     }
+    },
+    {
+     "a": 127.63,
+     "b": 129.7,
+     "who": "Heike Egner",
+     "srcT": 103.83,
+     "f0": 190.5,
+     "own": 0.2592,
+     "other": {
+      "Michael Meyen": 0.1237
+     }
+    },
+    {
+     "a": 129.7,
+     "b": 131.82,
+     "who": "Heike Egner",
+     "srcT": 112.41,
+     "f0": 190.5,
+     "own": 0.4049,
+     "other": {
+      "Michael Meyen": 0.0593
+     }
+    },
+    {
+     "a": 131.82,
+     "b": 132.91,
+     "who": "Heike Egner",
+     "srcT": 105.15,
+     "f0": 181.8,
+     "own": 0.3487,
+     "other": {
+      "Michael Meyen": 0.0669
+     }
+    },
+    {
+     "a": 132.91,
+     "b": 135.63,
+     "who": "Heike Egner",
+     "srcT": 106.83,
+     "f0": 181.8,
+     "own": 0.4414,
+     "other": {
+      "Michael Meyen": 0.1085
+     }
+    },
+    {
+     "a": 135.63,
+     "b": 137.15,
+     "who": "Heike Egner",
+     "srcT": 106.59,
+     "f0": 181.8,
+     "own": 0.4088,
+     "other": {
+      "Michael Meyen": 0.1001
+     }
+    },
+    {
+     "a": 137.15,
+     "b": 138.93,
+     "who": "Heike Egner",
+     "srcT": 119.79,
+     "f0": 190.5,
+     "own": 0.2752,
+     "other": {
+      "Michael Meyen": 0.0877
+     }
+    },
+    {
+     "a": 138.93,
+     "b": 139.91,
+     "who": "Heike Egner",
+     "srcT": 114.39,
+     "f0": 181.8,
+     "own": 0.3135,
+     "other": {
+      "Michael Meyen": 0.0265
+     }
+    },
+    {
+     "a": 139.91,
+     "b": 142.41,
+     "who": "Heike Egner",
+     "srcT": 122.91,
+     "f0": 190.5,
+     "own": 0.3202,
+     "other": {
+      "Michael Meyen": 0.1169
+     }
+    },
+    {
+     "a": 142.41,
+     "b": 144.2,
+     "who": "Heike Egner",
+     "srcT": 128.43,
+     "f0": 190.5,
+     "own": 0.2657,
+     "other": {
+      "Michael Meyen": 0.0252
+     }
+    },
+    {
+     "a": 144.82,
+     "b": 146.61,
+     "who": "Heike Egner",
+     "srcT": 123.03,
+     "f0": 190.5,
+     "own": 0.3712,
+     "other": {
+      "Michael Meyen": 0.0582
+     }
+    },
+    {
+     "a": 146.61,
+     "b": 149.03,
+     "who": "Heike Egner",
+     "srcT": 126.87,
+     "f0": 181.8,
+     "own": 0.3334,
+     "other": {
+      "Michael Meyen": 0.1718
+     }
+    },
+    {
+     "a": 149.03,
+     "b": 151.36,
+     "who": "Michael Meyen",
+     "srcT": 134.97,
+     "f0": 129.0,
+     "own": 0.5128,
+     "other": {
+      "Heike Egner": 0.0469
+     }
+    },
+    {
+     "a": 151.36,
+     "b": 153.85,
+     "who": "Michael Meyen",
+     "srcT": 136.65,
+     "f0": 133.3,
+     "own": 0.52,
+     "other": {
+      "Heike Egner": 0.0766
+     }
+    },
+    {
+     "a": 153.85,
+     "b": 155.62,
+     "who": "Michael Meyen",
+     "srcT": 137.85,
+     "f0": 125.1,
+     "own": 0.4955,
+     "other": {
+      "Heike Egner": 0.0996
+     }
+    },
+    {
+     "a": 155.62,
+     "b": 157.18,
+     "who": "Michael Meyen",
+     "srcT": 139.17,
+     "f0": 142.9,
+     "own": 0.5382,
+     "other": {
+      "Heike Egner": 0.2136
+     }
+    },
+    {
+     "a": 157.18,
+     "b": 158.35,
+     "who": "Michael Meyen",
+     "srcT": 138.87,
+     "f0": 112.7,
+     "own": 0.5601,
+     "other": {
+      "Heike Egner": 0.0857
+     }
+    },
+    {
+     "a": 158.35,
+     "b": 160.27,
+     "who": "Michael Meyen",
+     "srcT": 140.85,
+     "f0": 125.0,
+     "own": 0.4997,
+     "other": {
+      "Heike Egner": 0.1558
+     }
+    },
+    {
+     "a": 160.27,
+     "b": 161.58,
+     "who": "Michael Meyen",
+     "srcT": 139.17,
+     "f0": 140.7,
+     "own": 0.4676,
+     "other": {
+      "Heike Egner": 0.0551
+     }
+    },
+    {
+     "a": 161.58,
+     "b": 163.76,
+     "who": "Michael Meyen",
+     "srcT": 137.25,
+     "f0": 131.2,
+     "own": 0.6333,
+     "other": {
+      "Heike Egner": 0.2128
+     }
+    },
+    {
+     "a": 163.76,
+     "b": 164.88,
+     "who": "Michael Meyen",
+     "srcT": 137.91,
+     "f0": 121.2,
+     "own": 0.584,
+     "other": {
+      "Heike Egner": 0.1088
+     }
+    },
+    {
+     "a": 164.88,
+     "b": 166.53,
+     "who": "Michael Meyen",
+     "srcT": 139.29,
+     "f0": 125.1,
+     "own": 0.5356,
+     "other": {
+      "Heike Egner": -0.0201
+     }
+    },
+    {
+     "a": 166.53,
+     "b": 167.98,
+     "who": "Michael Meyen",
+     "srcT": 141.63,
+     "f0": 121.2,
+     "own": 0.467,
+     "other": {
+      "Heike Egner": 0.0559
+     }
+    },
+    {
+     "a": 167.98,
+     "b": 170.02,
+     "who": "Michael Meyen",
+     "srcT": 145.95,
+     "f0": 121.2,
+     "own": 0.4311,
+     "other": {
+      "Heike Egner": 0.0919
+     }
+    },
+    {
+     "a": 170.02,
+     "b": 172.51,
+     "who": "Heike Egner",
+     "srcT": 152.37,
+     "f0": 190.5,
+     "own": 0.2887,
+     "other": {
+      "Michael Meyen": 0.1089
+     }
+    },
+    {
+     "a": 172.51,
+     "b": 174.65,
+     "who": "Heike Egner",
+     "srcT": 153.15,
+     "f0": 181.8,
+     "own": 0.4927,
+     "other": {
+      "Michael Meyen": 0.1994
+     }
+    },
+    {
+     "a": 174.65,
+     "b": 176.85,
+     "who": "Heike Egner",
+     "srcT": 155.55,
+     "f0": 200.0,
+     "own": 0.292,
+     "other": {
+      "Michael Meyen": 0.0501
+     }
+    },
+    {
+     "a": 176.85,
+     "b": 178.45,
+     "who": "Heike Egner",
+     "srcT": 155.13,
+     "f0": 181.8,
+     "own": 0.2476,
+     "other": {
+      "Michael Meyen": 0.1036
+     }
+    },
+    {
+     "a": 178.45,
+     "b": 179.98,
+     "who": "Heike Egner",
+     "srcT": 158.97,
+     "f0": 190.5,
+     "own": 0.5018,
+     "other": {
+      "Michael Meyen": 0.1232
+     }
+    },
+    {
+     "a": 179.98,
+     "b": 182.69,
+     "who": "Heike Egner",
+     "srcT": 154.35,
+     "f0": 181.8,
+     "own": 0.3709,
+     "other": {
+      "Michael Meyen": 0.1528
+     }
+    },
+    {
+     "a": 182.69,
+     "b": 184.29,
+     "who": "Heike Egner",
+     "srcT": 155.55,
+     "f0": 210.5,
+     "own": 0.3825,
+     "other": {
+      "Michael Meyen": 0.0905
+     }
+    },
+    {
+     "a": 184.29,
+     "b": 185.38,
+     "who": "Heike Egner",
+     "srcT": 164.31,
+     "f0": 190.5,
+     "own": 0.4191,
+     "other": {
+      "Michael Meyen": 0.0698
+     }
+    },
+    {
+     "a": 185.38,
+     "b": 188.25,
+     "who": "Heike Egner",
+     "srcT": 163.29,
+     "f0": 181.8,
+     "own": 0.3577,
+     "other": {
+      "Michael Meyen": 0.1459
+     }
+    },
+    {
+     "a": 188.25,
+     "b": 189.61,
+     "who": "Heike Egner",
+     "srcT": 160.53,
+     "f0": 190.5,
+     "own": 0.288,
+     "other": {
+      "Michael Meyen": 0.1412
+     }
+    },
+    {
+     "a": 189.61,
+     "b": 191.74,
+     "who": "Heike Egner",
+     "srcT": 172.05,
+     "f0": 200.0,
+     "own": 0.4019,
+     "other": {
+      "Michael Meyen": 0.0898
+     }
+    },
+    {
+     "a": 191.74,
+     "b": 193.97,
+     "who": "Heike Egner",
+     "srcT": 175.65,
+     "f0": 190.5,
+     "own": 0.2969,
+     "other": {
+      "Michael Meyen": 0.0618
+     }
+    },
+    {
+     "a": 193.97,
+     "b": 195.26,
+     "who": "Heike Egner",
+     "srcT": 172.05,
+     "f0": 181.8,
+     "own": 0.2858,
+     "other": {
+      "Michael Meyen": 0.1288
+     }
+    },
+    {
+     "a": 195.26,
+     "b": 198.22,
+     "who": "Heike Egner",
+     "srcT": 172.05,
+     "f0": 200.0,
+     "own": 0.3974,
+     "other": {
+      "Michael Meyen": 0.1037
+     }
+    },
+    {
+     "a": 198.22,
+     "b": 201.04,
+     "who": "Heike Egner",
+     "srcT": 181.17,
+     "f0": 190.5,
+     "own": 0.4577,
+     "other": {
+      "Michael Meyen": 0.1431
+     }
+    },
+    {
+     "a": 201.04,
+     "b": 203.54,
+     "who": "Heike Egner",
+     "srcT": 183.51,
+     "f0": 200.0,
+     "own": 0.378,
+     "other": {
+      "Michael Meyen": 0.032
+     }
+    },
+    {
+     "a": 203.54,
+     "b": 205.58,
+     "who": "Heike Egner",
+     "srcT": 181.17,
+     "f0": 181.8,
+     "own": 0.3759,
+     "other": {
+      "Michael Meyen": 0.0381
+     }
+    },
+    {
+     "a": 205.58,
+     "b": 207.01,
+     "who": "Michael Meyen",
+     "srcT": 190.17,
+     "f0": 127.0,
+     "own": 0.4455,
+     "other": {
+      "Heike Egner": 0.1083
+     }
+    },
+    {
+     "a": 207.01,
+     "b": 208.76,
+     "who": "Michael Meyen",
+     "srcT": 191.61,
+     "f0": 117.6,
+     "own": 0.5052,
+     "other": {
+      "Heike Egner": 0.0785
+     }
+    },
+    {
+     "a": 208.76,
+     "b": 210.22,
+     "who": "Michael Meyen",
+     "srcT": 192.87,
+     "f0": 129.0,
+     "own": 0.4119,
+     "other": {
+      "Heike Egner": -0.0368
+     }
+    },
+    {
+     "a": 210.22,
+     "b": 211.96,
+     "who": "Michael Meyen",
+     "srcT": 193.71,
+     "f0": 129.0,
+     "own": 0.5656,
+     "other": {
+      "Heike Egner": 0.0708
+     }
+    },
+    {
+     "a": 211.96,
+     "b": 213.24,
+     "who": "Michael Meyen",
+     "srcT": 193.89,
+     "f0": 127.0,
+     "own": 0.2479,
+     "other": {
+      "Heike Egner": 0.0213
+     }
+    },
+    {
+     "a": 213.24,
+     "b": 215.33,
+     "who": "Michael Meyen",
+     "srcT": 191.85,
+     "f0": 121.2,
+     "own": 0.4196,
+     "other": {
+      "Heike Egner": 0.066
+     }
+    },
+    {
+     "a": 215.33,
+     "b": 216.97,
+     "who": "Michael Meyen",
+     "srcT": 191.67,
+     "f0": 114.3,
+     "own": 0.4961,
+     "other": {
+      "Heike Egner": 0.0138
+     }
+    },
+    {
+     "a": 216.97,
+     "b": 217.84,
+     "who": "Michael Meyen",
+     "srcT": 192.57,
+     "f0": 133.3,
+     "own": 0.4258,
+     "other": {
+      "Heike Egner": 0.0264
+     }
+    },
+    {
+     "a": 217.84,
+     "b": 218.94,
+     "who": "Michael Meyen",
+     "srcT": 195.57,
+     "f0": 125.0,
+     "own": 0.4377,
+     "other": {
+      "Heike Egner": 0.0437
+     }
+    },
+    {
+     "a": 218.94,
+     "b": 219.97,
+     "who": "Michael Meyen",
+     "srcT": 195.57,
+     "f0": 129.0,
+     "own": 0.3226,
+     "other": {
+      "Heike Egner": 0.0628
+     }
+    },
+    {
+     "a": 219.97,
+     "b": 221.36,
+     "who": "Michael Meyen",
+     "srcT": 196.71,
+     "f0": 121.2,
+     "own": 0.5669,
+     "other": {
+      "Heike Egner": -0.0328
+     }
+    },
+    {
+     "a": 221.36,
+     "b": 222.55,
+     "who": "Michael Meyen",
+     "srcT": 193.65,
+     "f0": 133.3,
+     "own": 0.4865,
+     "other": {
+      "Heike Egner": -0.0158
+     }
+    },
+    {
+     "a": 222.55,
+     "b": 223.7,
+     "who": "Michael Meyen",
+     "srcT": 191.01,
+     "f0": 129.0,
+     "own": 0.3293,
+     "other": {
+      "Heike Egner": 0.0155
+     }
+    },
+    {
+     "a": 223.7,
+     "b": 225.2,
+     "who": "Michael Meyen",
+     "srcT": 193.53,
+     "f0": 117.6,
+     "own": 0.4318,
+     "other": {
+      "Heike Egner": -0.0127
+     }
+    },
+    {
+     "a": 225.75,
+     "b": 227.66,
+     "who": "Heike Egner",
+     "srcT": 207.09,
+     "f0": 181.8,
+     "own": 0.2177,
+     "other": {
+      "Michael Meyen": 0.1554
+     }
+    },
+    {
+     "a": 227.66,
+     "b": 228.88,
+     "who": "Heike Egner",
+     "srcT": 208.05,
+     "f0": 210.5,
+     "own": 0.2933,
+     "other": {
+      "Michael Meyen": 0.1368
+     }
+    },
+    {
+     "a": 228.88,
+     "b": 230.15,
+     "who": "Heike Egner",
+     "srcT": 208.05,
+     "f0": 190.5,
+     "own": 0.2557,
+     "other": {
+      "Michael Meyen": 0.0752
+     }
+    },
+    {
+     "a": 230.15,
+     "b": 232.23,
+     "who": "Heike Egner",
+     "srcT": 208.65,
+     "f0": 186.1,
+     "own": 0.2886,
+     "other": {
+      "Michael Meyen": 0.0969
+     }
+    },
+    {
+     "a": 232.23,
+     "b": 233.84,
+     "who": "Michael Meyen",
+     "srcT": 202.65,
+     "f0": 105.3,
+     "own": 0.6067,
+     "other": {
+      "Heike Egner": 0.1332
+     }
+    },
+    {
+     "a": 233.84,
+     "b": 235.71,
+     "who": "Michael Meyen",
+     "srcT": 204.27,
+     "f0": 133.3,
+     "own": 0.5349,
+     "other": {
+      "Heike Egner": 0.0054
+     }
+    },
+    {
+     "a": 235.71,
+     "b": 236.91,
+     "who": "Michael Meyen",
+     "srcT": 212.85,
+     "f0": 112.7,
+     "own": 0.4244,
+     "other": {
+      "Heike Egner": -0.0006
+     }
+    },
+    {
+     "a": 236.91,
+     "b": 237.77,
+     "who": "Heike Egner",
+     "srcT": 208.95,
+     "f0": 181.8,
+     "own": 0.0803,
+     "other": {
+      "Michael Meyen": 0.0344
+     }
+    },
+    {
+     "a": 237.77,
+     "b": 240.15,
+     "who": "Michael Meyen",
+     "srcT": 213.51,
+     "f0": 117.6,
+     "own": 0.4564,
+     "other": {
+      "Heike Egner": 0.0747
+     }
+    },
+    {
+     "a": 240.15,
+     "b": 241.03,
+     "who": "Heike Egner",
+     "srcT": 208.95,
+     "f0": 181.8,
+     "own": 0.355,
+     "other": {
+      "Michael Meyen": 0.1064
+     }
+    },
+    {
+     "a": 241.03,
+     "b": 242.93,
+     "who": "Heike Egner",
+     "srcT": 208.65,
+     "f0": 200.0,
+     "own": 0.4961,
+     "other": {
+      "Michael Meyen": 0.0702
+     }
+    },
+    {
+     "a": 242.93,
+     "b": 245.85,
+     "who": "Heike Egner",
+     "srcT": 210.51,
+     "f0": 190.5,
+     "own": 0.3095,
+     "other": {
+      "Michael Meyen": 0.0807
+     }
+    },
+    {
+     "a": 245.85,
+     "b": 248.04,
+     "who": "Heike Egner",
+     "srcT": 211.41,
+     "f0": 190.5,
+     "own": 0.2859,
+     "other": {
+      "Michael Meyen": 0.0982
+     }
+    },
+    {
+     "a": 248.04,
+     "b": 249.49,
+     "who": "Heike Egner",
+     "srcT": 225.81,
+     "f0": 177.9,
+     "own": 0.3158,
+     "other": {
+      "Michael Meyen": 0.1156
+     }
+    },
+    {
+     "a": 249.49,
+     "b": 252.2,
+     "who": "Heike Egner",
+     "srcT": 226.89,
+     "f0": 200.0,
+     "own": 0.3792,
+     "other": {
+      "Michael Meyen": 0.1763
+     }
+    },
+    {
+     "a": 252.2,
+     "b": 253.56,
+     "who": "Heike Egner",
+     "srcT": 226.83,
+     "f0": 181.8,
+     "own": 0.357,
+     "other": {
+      "Michael Meyen": 0.0454
+     }
+    },
+    {
+     "a": 253.56,
+     "b": 255.08,
+     "who": "Heike Egner",
+     "srcT": 226.05,
+     "f0": 200.0,
+     "own": 0.3113,
+     "other": {
+      "Michael Meyen": 0.1491
+     }
+    },
+    {
+     "a": 255.08,
+     "b": 256.76,
+     "who": "Heike Egner",
+     "srcT": 229.71,
+     "f0": 190.5,
+     "own": 0.439,
+     "other": {
+      "Michael Meyen": 0.2347
+     }
+    },
+    {
+     "a": 256.76,
+     "b": 259.59,
+     "who": "Heike Egner",
+     "srcT": 228.27,
+     "f0": 190.5,
+     "own": 0.4005,
+     "other": {
+      "Michael Meyen": 0.0277
+     }
+    },
+    {
+     "a": 259.59,
+     "b": 261.44,
+     "who": "Heike Egner",
+     "srcT": 228.75,
+     "f0": 190.5,
+     "own": 0.2749,
+     "other": {
+      "Michael Meyen": 0.1249
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 247,
+     "promptTokens": 6175,
+     "responseTokens": 6175,
+     "estUsdPaid": 0.151287,
+     "estUsdPerMinPaid": 0.03666,
+     "estUsdPerHourPaid": 2.1996
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.08,
+    "bestLagSec": 2.0,
+    "headToVoiceP50Sec": 1.155,
+    "headToVoiceP95Sec": 2.31,
+    "endToVoiceP50Sec": -8.172,
+    "endToVoiceP95Sec": -0.485,
+    "driftSec": 1.35,
+    "tailOverrunSec": 2.09,
+    "nMatched": 22
+   },
+   "quality": {
+    "activeSec": 218.9,
+    "dbfsMedian": -19.1,
+    "dbfsStdev": 1.55,
+    "clipPpm": 0.0,
+    "microGaps": 98
+   },
+   "voiceAll": {
+    "segments": 22,
+    "ownCos": 0.1501,
+    "wrongShare": 0.455,
+    "dubBetweenCos": 0.9508,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 22,
+     "sameSideShare": 0.545
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 14,
+      "ownCos": 0.1672,
+      "f0MedianHz": 166.7
+     },
+     "Michael Meyen": {
+      "n": 8,
+      "ownCos": 0.1201,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 18,
+    "ownCos": 0.165,
+    "wrongShare": 0.444,
+    "dubBetweenCos": 0.9604,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 18,
+     "sameSideShare": 0.556
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 12,
+      "ownCos": 0.1928,
+      "f0MedianHz": 166.7
+     },
+     "Michael Meyen": {
+      "n": 6,
+      "ownCos": 0.1094,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1260
+    },
+    "confidence_mean": 0.984,
+    "chars": 4205
+   },
+   "rows": [
+    {
+     "a": 2.51,
+     "b": 3.71,
+     "who": "Heike Egner",
+     "srcT": 0.51,
+     "f0": 190.5,
+     "own": -0.0273,
+     "other": {
+      "Michael Meyen": 0.0048
+     }
+    },
+    {
+     "a": 4.37,
+     "b": 12.35,
+     "who": "Michael Meyen",
+     "srcT": 2.37,
+     "f0": 181.8,
+     "own": 0.1252,
+     "other": {
+      "Heike Egner": 0.0901
+     }
+    },
+    {
+     "a": 12.65,
+     "b": 22.01,
+     "who": "Heike Egner",
+     "srcT": 10.65,
+     "f0": 173.9,
+     "own": 0.0546,
+     "other": {
+      "Michael Meyen": 0.132
+     }
+    },
+    {
+     "a": 22.01,
+     "b": 43.19,
+     "who": "Michael Meyen",
+     "srcT": 20.01,
+     "f0": 173.9,
+     "own": 0.1795,
+     "other": {
+      "Heike Egner": 0.147
+     }
+    },
+    {
+     "a": 43.49,
+     "b": 51.35,
+     "who": "Heike Egner",
+     "srcT": 41.49,
+     "f0": 166.7,
+     "own": 0.1551,
+     "other": {
+      "Michael Meyen": 0.2082
+     }
+    },
+    {
+     "a": 51.53,
+     "b": 60.53,
+     "who": "Michael Meyen",
+     "srcT": 49.53,
+     "f0": 166.7,
+     "own": 0.1294,
+     "other": {
+      "Heike Egner": 0.1618
+     }
+    },
+    {
+     "a": 60.83,
+     "b": 63.65,
+     "who": "Heike Egner",
+     "srcT": 58.83,
+     "f0": 160.0,
+     "own": 0.097,
+     "other": {
+      "Michael Meyen": 0.142
+     }
+    },
+    {
+     "a": 63.77,
+     "b": 83.27,
+     "who": "Michael Meyen",
+     "srcT": 61.77,
+     "f0": 166.7,
+     "own": 0.1349,
+     "other": {
+      "Heike Egner": 0.2193
+     }
+    },
+    {
+     "a": 85.25,
+     "b": 91.61,
+     "who": "Michael Meyen",
+     "srcT": 83.25,
+     "f0": 160.0,
+     "own": 0.031,
+     "other": {
+      "Heike Egner": 0.0735
+     }
+    },
+    {
+     "a": 92.15,
+     "b": 103.13,
+     "who": "Heike Egner",
+     "srcT": 90.15,
+     "f0": 181.8,
+     "own": 0.1564,
+     "other": {
+      "Michael Meyen": 0.0428
+     }
+    },
+    {
+     "a": 105.23,
+     "b": 118.19,
+     "who": "Heike Egner",
+     "srcT": 103.23,
+     "f0": 173.9,
+     "own": 0.2646,
+     "other": {
+      "Michael Meyen": 0.0889
+     }
+    },
+    {
+     "a": 120.29,
+     "b": 123.05,
+     "who": "Heike Egner",
+     "srcT": 118.29,
+     "f0": 190.5,
+     "own": 0.2153,
+     "other": {
+      "Michael Meyen": 0.0589
+     }
+    },
+    {
+     "a": 124.91,
+     "b": 132.71,
+     "who": "Heike Egner",
+     "srcT": 122.91,
+     "f0": 173.9,
+     "own": 0.2077,
+     "other": {
+      "Michael Meyen": 0.0769
+     }
+    },
+    {
+     "a": 134.21,
+     "b": 136.73,
+     "who": "Heike Egner",
+     "srcT": 132.21,
+     "f0": 166.7,
+     "own": 0.2435,
+     "other": {
+      "Michael Meyen": 0.1617
+     }
+    },
+    {
+     "a": 136.85,
+     "b": 154.07,
+     "who": "Michael Meyen",
+     "srcT": 134.85,
+     "f0": 166.7,
+     "own": 0.0505,
+     "other": {
+      "Heike Egner": 0.1696
+     }
+    },
+    {
+     "a": 154.19,
+     "b": 178.07,
+     "who": "Heike Egner",
+     "srcT": 152.19,
+     "f0": 160.0,
+     "own": 0.2317,
+     "other": {
+      "Michael Meyen": 0.0997
+     }
+    },
+    {
+     "a": 179.63,
+     "b": 191.63,
+     "who": "Heike Egner",
+     "srcT": 177.63,
+     "f0": 166.7,
+     "own": 0.2043,
+     "other": {
+      "Michael Meyen": 0.1212
+     }
+    },
+    {
+     "a": 192.11,
+     "b": 207.95,
+     "who": "Michael Meyen",
+     "srcT": 190.11,
+     "f0": 166.7,
+     "own": 0.1075,
+     "other": {
+      "Heike Egner": 0.1666
+     }
+    },
+    {
+     "a": 208.13,
+     "b": 213.83,
+     "who": "Heike Egner",
+     "srcT": 206.13,
+     "f0": 160.0,
+     "own": 0.2322,
+     "other": {
+      "Michael Meyen": 0.1908
+     }
+    },
+    {
+     "a": 213.95,
+     "b": 219.41,
+     "who": "Michael Meyen",
+     "srcT": 211.95,
+     "f0": 160.0,
+     "own": 0.2029,
+     "other": {
+      "Heike Egner": 0.1449
+     }
+    },
+    {
+     "a": 219.77,
+     "b": 222.11,
+     "who": "Heike Egner",
+     "srcT": 217.77,
+     "f0": 160.0,
+     "own": 0.0731,
+     "other": {
+      "Michael Meyen": 0.149
+     }
+    },
+    {
+     "a": 223.61,
+     "b": 241.55,
+     "who": "Heike Egner",
+     "srcT": 221.61,
+     "f0": 166.7,
+     "own": 0.2324,
+     "other": {
+      "Michael Meyen": 0.1094
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.79,
+    "bestLagSec": 2.3,
+    "headToVoiceP50Sec": 5.671,
+    "headToVoiceP95Sec": 18.101,
+    "endToVoiceP50Sec": -2.498,
+    "endToVoiceP95Sec": 3.347,
+    "driftSec": 1.23,
+    "tailOverrunSec": 3.89,
+    "nMatched": 14
+   },
+   "quality": {
+    "activeSec": 188.7,
+    "dbfsMedian": -28.4,
+    "dbfsStdev": 3.48,
+    "clipPpm": 0.0,
+    "microGaps": 141
+   },
+   "voiceAll": {
+    "segments": 22,
+    "ownCos": 0.1007,
+    "wrongShare": 0.364,
+    "dubBetweenCos": 0.72,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 22,
+     "sameSideShare": 0.773
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 14,
+      "ownCos": 0.084,
+      "f0MedianHz": 197.6
+     },
+     "Michael Meyen": {
+      "n": 8,
+      "ownCos": 0.1299,
+      "f0MedianHz": 160.0
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 18,
+    "ownCos": 0.0976,
+    "wrongShare": 0.444,
+    "dubBetweenCos": 0.6691,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 18,
+     "sameSideShare": 0.778
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 12,
+      "ownCos": 0.0842,
+      "f0MedianHz": 192.8
+     },
+     "Michael Meyen": {
+      "n": 6,
+      "ownCos": 0.1245,
+      "f0MedianHz": 160.0
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1285
+    },
+    "confidence_mean": 0.978,
+    "chars": 4165
+   },
+   "rows": [
+    {
+     "a": 2.81,
+     "b": 4.01,
+     "who": "Heike Egner",
+     "srcT": 0.51,
+     "f0": 222.2,
+     "own": 0.0525,
+     "other": {
+      "Michael Meyen": -0.0703
+     }
+    },
+    {
+     "a": 4.67,
+     "b": 12.65,
+     "who": "Michael Meyen",
+     "srcT": 2.37,
+     "f0": 200.0,
+     "own": 0.0651,
+     "other": {
+      "Heike Egner": 0.035
+     }
+    },
+    {
+     "a": 12.95,
+     "b": 22.31,
+     "who": "Heike Egner",
+     "srcT": 10.65,
+     "f0": 216.4,
+     "own": 0.1141,
+     "other": {
+      "Michael Meyen": 0.0951
+     }
+    },
+    {
+     "a": 22.31,
+     "b": 43.49,
+     "who": "Michael Meyen",
+     "srcT": 20.01,
+     "f0": 160.0,
+     "own": 0.2268,
+     "other": {
+      "Heike Egner": 0.044
+     }
+    },
+    {
+     "a": 43.79,
+     "b": 51.65,
+     "who": "Heike Egner",
+     "srcT": 41.49,
+     "f0": 210.5,
+     "own": 0.0561,
+     "other": {
+      "Michael Meyen": 0.0797
+     }
+    },
+    {
+     "a": 51.83,
+     "b": 60.83,
+     "who": "Michael Meyen",
+     "srcT": 49.53,
+     "f0": 173.9,
+     "own": 0.0741,
+     "other": {
+      "Heike Egner": 0.0069
+     }
+    },
+    {
+     "a": 61.13,
+     "b": 63.95,
+     "who": "Heike Egner",
+     "srcT": 58.83,
+     "f0": 153.8,
+     "own": -0.0514,
+     "other": {
+      "Michael Meyen": 0.0948
+     }
+    },
+    {
+     "a": 64.07,
+     "b": 83.57,
+     "who": "Michael Meyen",
+     "srcT": 61.77,
+     "f0": 160.0,
+     "own": 0.0973,
+     "other": {
+      "Heike Egner": -0.1132
+     }
+    },
+    {
+     "a": 85.55,
+     "b": 91.91,
+     "who": "Michael Meyen",
+     "srcT": 83.25,
+     "f0": 160.0,
+     "own": 0.0427,
+     "other": {
+      "Heike Egner": -0.0615
+     }
+    },
+    {
+     "a": 92.45,
+     "b": 103.43,
+     "who": "Heike Egner",
+     "srcT": 90.15,
+     "f0": 200.0,
+     "own": 0.0632,
+     "other": {
+      "Michael Meyen": 0.1499
+     }
+    },
+    {
+     "a": 105.53,
+     "b": 118.49,
+     "who": "Heike Egner",
+     "srcT": 103.23,
+     "f0": 200.0,
+     "own": 0.2069,
+     "other": {
+      "Michael Meyen": 0.1431
+     }
+    },
+    {
+     "a": 120.59,
+     "b": 123.35,
+     "who": "Heike Egner",
+     "srcT": 118.29,
+     "f0": 190.5,
+     "own": 0.1729,
+     "other": {
+      "Michael Meyen": -0.0201
+     }
+    },
+    {
+     "a": 125.21,
+     "b": 133.01,
+     "who": "Heike Egner",
+     "srcT": 122.91,
+     "f0": 190.5,
+     "own": 0.2199,
+     "other": {
+      "Michael Meyen": 0.0998
+     }
+    },
+    {
+     "a": 134.51,
+     "b": 137.03,
+     "who": "Heike Egner",
+     "srcT": 132.21,
+     "f0": 181.8,
+     "own": 0.078,
+     "other": {
+      "Michael Meyen": 0.0914
+     }
+    },
+    {
+     "a": 137.15,
+     "b": 154.37,
+     "who": "Michael Meyen",
+     "srcT": 134.85,
+     "f0": 133.3,
+     "own": 0.1875,
+     "other": {
+      "Heike Egner": -0.0186
+     }
+    },
+    {
+     "a": 154.49,
+     "b": 178.37,
+     "who": "Heike Egner",
+     "srcT": 152.19,
+     "f0": 210.5,
+     "own": 0.029,
+     "other": {
+      "Michael Meyen": 0.1525
+     }
+    },
+    {
+     "a": 179.93,
+     "b": 191.93,
+     "who": "Heike Egner",
+     "srcT": 177.63,
+     "f0": 195.2,
+     "own": 0.1588,
+     "other": {
+      "Michael Meyen": 0.0987
+     }
+    },
+    {
+     "a": 192.41,
+     "b": 208.25,
+     "who": "Michael Meyen",
+     "srcT": 190.11,
+     "f0": 129.0,
+     "own": 0.2107,
+     "other": {
+      "Heike Egner": 0.0186
+     }
+    },
+    {
+     "a": 208.43,
+     "b": 214.13,
+     "who": "Heike Egner",
+     "srcT": 206.13,
+     "f0": 190.5,
+     "own": 0.0814,
+     "other": {
+      "Michael Meyen": 0.198
+     }
+    },
+    {
+     "a": 214.25,
+     "b": 219.71,
+     "who": "Michael Meyen",
+     "srcT": 211.95,
+     "f0": 173.9,
+     "own": 0.135,
+     "other": {
+      "Heike Egner": 0.1026
+     }
+    },
+    {
+     "a": 220.07,
+     "b": 222.41,
+     "who": "Heike Egner",
+     "srcT": 217.77,
+     "f0": 142.9,
+     "own": -0.0858,
+     "other": {
+      "Michael Meyen": 0.0715
+     }
+    },
+    {
+     "a": 223.91,
+     "b": 241.85,
+     "who": "Heike Egner",
+     "srcT": 221.61,
+     "f0": 210.5,
+     "own": 0.081,
+     "other": {
+      "Michael Meyen": 0.1381
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 243492,
+     "total_tokens": 6967,
+     "input_tokens": 1826,
+     "output_tokens": 5141,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 1778
+     },
+     "output_tokens_details": {
+      "text_tokens": 1462,
+      "audio_tokens": 3679
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.37,
+    "bestLagSec": 2.7,
+    "headToVoiceP50Sec": 38.591,
+    "headToVoiceP95Sec": 179.905,
+    "endToVoiceP50Sec": 0.072,
+    "endToVoiceP95Sec": 5.175,
+    "driftSec": null,
+    "tailOverrunSec": 63.31,
+    "nMatched": 10
+   },
+   "quality": {
+    "activeSec": 194.1,
+    "dbfsMedian": -24.6,
+    "dbfsStdev": 2.95,
+    "clipPpm": 0.0,
+    "microGaps": 31
+   },
+   "voiceAll": {
+    "segments": 106,
+    "ownCos": 0.4019,
+    "wrongShare": 0.094,
+    "dubBetweenCos": 0.4565,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 106,
+     "sameSideShare": 0.896
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 53,
+      "ownCos": 0.3373,
+      "f0MedianHz": 190.5
+     },
+     "Michael Meyen": {
+      "n": 53,
+      "ownCos": 0.4666,
+      "f0MedianHz": 121.2
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 27,
+    "ownCos": 0.3815,
+    "wrongShare": 0.074,
+    "dubBetweenCos": null,
+    "pitch": {
+     "midHz": 162.5,
+     "judged": 27,
+     "sameSideShare": 0.926
+    },
+    "perPerson": {
+     "Heike Egner": {
+      "n": 27,
+      "ownCos": 0.3815,
+      "f0MedianHz": 190.5
+     },
+     "Michael Meyen": {
+      "n": 0,
+      "ownCos": null,
+      "f0MedianHz": null
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1323
+    },
+    "confidence_mean": 0.986,
+    "chars": 4412
+   },
+   "rows": [
+    {
+     "a": 3.95,
+     "b": 4.85,
+     "who": "Heike Egner",
+     "srcT": 0.81,
+     "f0": 200.0,
+     "own": 0.3347,
+     "other": {
+      "Michael Meyen": 0.0558
+     }
+    },
+    {
+     "a": 7.25,
+     "b": 8.65,
+     "who": "Michael Meyen",
+     "srcT": 2.85,
+     "f0": 125.0,
+     "own": 0.4275,
+     "other": {
+      "Heike Egner": -0.0095
+     }
+    },
+    {
+     "a": 9.55,
+     "b": 10.65,
+     "who": "Michael Meyen",
+     "srcT": 2.85,
+     "f0": 129.0,
+     "own": 0.4628,
+     "other": {
+      "Heike Egner": -0.0879
+     }
+    },
+    {
+     "a": 11.05,
+     "b": 12.4,
+     "who": "Michael Meyen",
+     "srcT": 2.85,
+     "f0": 121.2,
+     "own": 0.3647,
+     "other": {
+      "Heike Egner": -0.0091
+     }
+    },
+    {
+     "a": 12.85,
+     "b": 14.95,
+     "who": "Michael Meyen",
+     "srcT": 2.85,
+     "f0": 117.6,
+     "own": 0.4048,
+     "other": {
+      "Heike Egner": -0.0477
+     }
+    },
+    {
+     "a": 15.35,
+     "b": 16.3,
+     "who": "Michael Meyen",
+     "srcT": 3.69,
+     "f0": 135.6,
+     "own": 0.5574,
+     "other": {
+      "Heike Egner": 0.0633
+     }
+    },
+    {
+     "a": 17.65,
+     "b": 20.1,
+     "who": "Heike Egner",
+     "srcT": 12.09,
+     "f0": 190.5,
+     "own": 0.4542,
+     "other": {
+      "Michael Meyen": 0.0671
+     }
+    },
+    {
+     "a": 21.15,
+     "b": 23.5,
+     "who": "Heike Egner",
+     "srcT": 12.09,
+     "f0": 190.5,
+     "own": 0.5371,
+     "other": {
+      "Michael Meyen": 0.0649
+     }
+    },
+    {
+     "a": 24.55,
+     "b": 26.35,
+     "who": "Heike Egner",
+     "srcT": 12.09,
+     "f0": 190.5,
+     "own": 0.5095,
+     "other": {
+      "Michael Meyen": 0.0896
+     }
+    },
+    {
+     "a": 27.75,
+     "b": 29.0,
+     "who": "Heike Egner",
+     "srcT": 12.09,
+     "f0": 117.6,
+     "own": 0.0036,
+     "other": {
+      "Michael Meyen": 0.4924
+     }
+    },
+    {
+     "a": 32.85,
+     "b": 36.7,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 125.0,
+     "own": 0.5638,
+     "other": {
+      "Heike Egner": 0.0995
+     }
+    },
+    {
+     "a": 38.0,
+     "b": 39.2,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 121.2,
+     "own": 0.4168,
+     "other": {
+      "Heike Egner": 0.024
+     }
+    },
+    {
+     "a": 40.2,
+     "b": 41.75,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 133.3,
+     "own": 0.5247,
+     "other": {
+      "Heike Egner": 0.1308
+     }
+    },
+    {
+     "a": 46.4,
+     "b": 47.5,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 137.9,
+     "own": 0.4353,
+     "other": {
+      "Heike Egner": 0.0474
+     }
+    },
+    {
+     "a": 48.5,
+     "b": 51.65,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 142.9,
+     "own": 0.5107,
+     "other": {
+      "Heike Egner": 0.0276
+     }
+    },
+    {
+     "a": 52.55,
+     "b": 56.3,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 125.0,
+     "own": 0.4771,
+     "other": {
+      "Heike Egner": 0.0871
+     }
+    },
+    {
+     "a": 58.0,
+     "b": 61.1,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 133.3,
+     "own": 0.5393,
+     "other": {
+      "Heike Egner": 0.0892
+     }
+    },
+    {
+     "a": 63.05,
+     "b": 65.1,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 210.5,
+     "own": 0.3934,
+     "other": {
+      "Michael Meyen": 0.0732
+     }
+    },
+    {
+     "a": 65.85,
+     "b": 67.85,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 200.0,
+     "own": 0.3471,
+     "other": {
+      "Michael Meyen": 0.0669
+     }
+    },
+    {
+     "a": 68.3,
+     "b": 69.3,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 181.8,
+     "own": 0.4043,
+     "other": {
+      "Michael Meyen": 0.0087
+     }
+    },
+    {
+     "a": 69.95,
+     "b": 71.2,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 200.0,
+     "own": 0.2078,
+     "other": {
+      "Michael Meyen": 0.0571
+     }
+    },
+    {
+     "a": 71.7,
+     "b": 73.0,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 117.6,
+     "own": 0.0668,
+     "other": {
+      "Michael Meyen": 0.4977
+     }
+    },
+    {
+     "a": 73.55,
+     "b": 76.15,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 121.2,
+     "own": 0.6571,
+     "other": {
+      "Heike Egner": 0.1221
+     }
+    },
+    {
+     "a": 77.7,
+     "b": 78.8,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 121.2,
+     "own": 0.4726,
+     "other": {
+      "Heike Egner": 0.1257
+     }
+    },
+    {
+     "a": 79.25,
+     "b": 80.75,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 114.3,
+     "own": 0.5329,
+     "other": {
+      "Heike Egner": 0.0339
+     }
+    },
+    {
+     "a": 81.2,
+     "b": 83.15,
+     "who": "Michael Meyen",
+     "srcT": 9.03,
+     "f0": 117.6,
+     "own": 0.4425,
+     "other": {
+      "Heike Egner": 0.0103
+     }
+    },
+    {
+     "a": 86.65,
+     "b": 88.35,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 200.0,
+     "own": 0.3314,
+     "other": {
+      "Michael Meyen": 0.0904
+     }
+    },
+    {
+     "a": 88.75,
+     "b": 89.7,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 114.3,
+     "own": -0.0408,
+     "other": {
+      "Michael Meyen": 0.34
+     }
+    },
+    {
+     "a": 90.3,
+     "b": 91.45,
+     "who": "Heike Egner",
+     "srcT": 14.31,
+     "f0": 133.3,
+     "own": 0.1596,
+     "other": {
+      "Michael Meyen": 0.5594
+     }
+    },
+    {
+     "a": 93.3,
+     "b": 94.55,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 114.3,
+     "own": 0.4316,
+     "other": {
+      "Heike Egner": 0.0743
+     }
+    },
+    {
+     "a": 96.35,
+     "b": 98.8,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 121.2,
+     "own": 0.5829,
+     "other": {
+      "Heike Egner": 0.0109
+     }
+    },
+    {
+     "a": 99.2,
+     "b": 100.25,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 117.6,
+     "own": 0.3803,
+     "other": {
+      "Heike Egner": 0.1097
+     }
+    },
+    {
+     "a": 100.65,
+     "b": 102.5,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 121.2,
+     "own": 0.5316,
+     "other": {
+      "Heike Egner": 0.0823
+     }
+    },
+    {
+     "a": 104.65,
+     "b": 106.8,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 117.6,
+     "own": 0.5337,
+     "other": {
+      "Heike Egner": -0.0142
+     }
+    },
+    {
+     "a": 108.15,
+     "b": 109.95,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 131.2,
+     "own": 0.4808,
+     "other": {
+      "Heike Egner": 0.045
+     }
+    },
+    {
+     "a": 110.35,
+     "b": 111.8,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 121.2,
+     "own": 0.5429,
+     "other": {
+      "Heike Egner": 0.0271
+     }
+    },
+    {
+     "a": 112.15,
+     "b": 113.1,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 111.1,
+     "own": 0.3905,
+     "other": {
+      "Heike Egner": -0.0227
+     }
+    },
+    {
+     "a": 113.55,
+     "b": 115.9,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 117.6,
+     "own": 0.512,
+     "other": {
+      "Heike Egner": 0.0377
+     }
+    },
+    {
+     "a": 116.25,
+     "b": 117.5,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 114.3,
+     "own": 0.4475,
+     "other": {
+      "Heike Egner": 0.0507
+     }
+    },
+    {
+     "a": 117.85,
+     "b": 119.05,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 121.2,
+     "own": 0.4892,
+     "other": {
+      "Heike Egner": 0.0328
+     }
+    },
+    {
+     "a": 119.4,
+     "b": 120.35,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 121.2,
+     "own": 0.4665,
+     "other": {
+      "Heike Egner": 0.0644
+     }
+    },
+    {
+     "a": 120.75,
+     "b": 122.1,
+     "who": "Michael Meyen",
+     "srcT": 20.79,
+     "f0": 228.8,
+     "own": 0.1335,
+     "other": {
+      "Heike Egner": 0.4545
+     }
+    },
+    {
+     "a": 122.65,
+     "b": 125.6,
+     "who": "Michael Meyen",
+     "srcT": 22.89,
+     "f0": 129.0,
+     "own": 0.5232,
+     "other": {
+      "Heike Egner": -0.0165
+     }
+    },
+    {
+     "a": 127.75,
+     "b": 129.4,
+     "who": "Michael Meyen",
+     "srcT": 22.89,
+     "f0": 131.2,
+     "own": 0.5515,
+     "other": {
+      "Heike Egner": 0.0064
+     }
+    },
+    {
+     "a": 129.75,
+     "b": 131.15,
+     "who": "Michael Meyen",
+     "srcT": 22.89,
+     "f0": 125.0,
+     "own": 0.459,
+     "other": {
+      "Heike Egner": 0.0229
+     }
+    },
+    {
+     "a": 134.95,
+     "b": 136.65,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.4799,
+     "other": {
+      "Michael Meyen": 0.157
+     }
+    },
+    {
+     "a": 138.55,
+     "b": 140.75,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 190.5,
+     "own": 0.3448,
+     "other": {
+      "Michael Meyen": 0.2331
+     }
+    },
+    {
+     "a": 142.55,
+     "b": 143.95,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 190.5,
+     "own": 0.3264,
+     "other": {
+      "Michael Meyen": 0.0791
+     }
+    },
+    {
+     "a": 145.05,
+     "b": 148.25,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.2954,
+     "other": {
+      "Michael Meyen": 0.1356
+     }
+    },
+    {
+     "a": 150.15,
+     "b": 151.55,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.2308,
+     "other": {
+      "Michael Meyen": 0.0799
+     }
+    },
+    {
+     "a": 154.9,
+     "b": 156.1,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.3021,
+     "other": {
+      "Michael Meyen": 0.1226
+     }
+    },
+    {
+     "a": 157.75,
+     "b": 159.35,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 200.0,
+     "own": 0.3316,
+     "other": {
+      "Michael Meyen": 0.1534
+     }
+    },
+    {
+     "a": 160.3,
+     "b": 162.6,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 190.5,
+     "own": 0.3389,
+     "other": {
+      "Michael Meyen": 0.1474
+     }
+    },
+    {
+     "a": 163.15,
+     "b": 165.0,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 173.9,
+     "own": 0.3213,
+     "other": {
+      "Michael Meyen": 0.172
+     }
+    },
+    {
+     "a": 168.8,
+     "b": 170.15,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.265,
+     "other": {
+      "Michael Meyen": 0.0963
+     }
+    },
+    {
+     "a": 173.7,
+     "b": 176.1,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 190.5,
+     "own": 0.2782,
+     "other": {
+      "Michael Meyen": 0.129
+     }
+    },
+    {
+     "a": 176.65,
+     "b": 178.75,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 181.8,
+     "own": 0.3346,
+     "other": {
+      "Michael Meyen": 0.1319
+     }
+    },
+    {
+     "a": 180.6,
+     "b": 182.35,
+     "who": "Heike Egner",
+     "srcT": 19.11,
+     "f0": 133.3,
+     "own": 0.0161,
+     "other": {
+      "Michael Meyen": 0.5194
+     }
+    },
+    {
+     "a": 182.8,
+     "b": 185.2,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 121.2,
+     "own": 0.5549,
+     "other": {
+      "Heike Egner": 0.039
+     }
+    },
+    {
+     "a": 186.6,
+     "b": 188.8,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 117.6,
+     "own": 0.4855,
+     "other": {
+      "Heike Egner": 0.1556
+     }
+    },
+    {
+     "a": 189.2,
+     "b": 190.7,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 109.6,
+     "own": 0.4838,
+     "other": {
+      "Heike Egner": 0.0648
+     }
+    },
+    {
+     "a": 192.15,
+     "b": 193.95,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 125.0,
+     "own": 0.4726,
+     "other": {
+      "Heike Egner": 0.0181
+     }
+    },
+    {
+     "a": 194.35,
+     "b": 195.45,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 114.3,
+     "own": 0.5377,
+     "other": {
+      "Heike Egner": 0.1188
+     }
+    },
+    {
+     "a": 195.85,
+     "b": 197.6,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 108.1,
+     "own": 0.5507,
+     "other": {
+      "Heike Egner": 0.1049
+     }
+    },
+    {
+     "a": 198.0,
+     "b": 199.15,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 117.6,
+     "own": 0.4768,
+     "other": {
+      "Heike Egner": 0.1004
+     }
+    },
+    {
+     "a": 199.55,
+     "b": 200.75,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 121.2,
+     "own": 0.3586,
+     "other": {
+      "Heike Egner": -0.0563
+     }
+    },
+    {
+     "a": 202.2,
+     "b": 205.45,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 105.3,
+     "own": 0.4739,
+     "other": {
+      "Heike Egner": 0.0662
+     }
+    },
+    {
+     "a": 206.05,
+     "b": 207.0,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 200.0,
+     "own": 0.057,
+     "other": {
+      "Heike Egner": 0.3742
+     }
+    },
+    {
+     "a": 207.5,
+     "b": 209.1,
+     "who": "Michael Meyen",
+     "srcT": 22.71,
+     "f0": 190.5,
+     "own": 0.1126,
+     "other": {
+      "Heike Egner": 0.427
+     }
+    },
+    {
+     "a": 209.6,
+     "b": 211.35,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 200.0,
+     "own": 0.4612,
+     "other": {
+      "Michael Meyen": 0.0157
+     }
+    },
+    {
+     "a": 213.85,
+     "b": 215.4,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.333,
+     "other": {
+      "Michael Meyen": 0.0217
+     }
+    },
+    {
+     "a": 215.95,
+     "b": 216.8,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 181.8,
+     "own": 0.4263,
+     "other": {
+      "Michael Meyen": 0.1161
+     }
+    },
+    {
+     "a": 217.2,
+     "b": 218.35,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.4265,
+     "other": {
+      "Michael Meyen": 0.0423
+     }
+    },
+    {
+     "a": 219.05,
+     "b": 221.15,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 200.0,
+     "own": 0.369,
+     "other": {
+      "Michael Meyen": 0.0864
+     }
+    },
+    {
+     "a": 221.6,
+     "b": 223.8,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 181.8,
+     "own": 0.4389,
+     "other": {
+      "Michael Meyen": 0.0329
+     }
+    },
+    {
+     "a": 224.15,
+     "b": 225.0,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.3478,
+     "other": {
+      "Michael Meyen": -0.062
+     }
+    },
+    {
+     "a": 225.4,
+     "b": 226.65,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.3785,
+     "other": {
+      "Michael Meyen": 0.0823
+     }
+    },
+    {
+     "a": 227.25,
+     "b": 228.25,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 210.5,
+     "own": 0.297,
+     "other": {
+      "Michael Meyen": 0.0093
+     }
+    },
+    {
+     "a": 228.65,
+     "b": 230.55,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 181.8,
+     "own": 0.4022,
+     "other": {
+      "Michael Meyen": -0.0002
+     }
+    },
+    {
+     "a": 231.1,
+     "b": 232.8,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.3932,
+     "other": {
+      "Michael Meyen": 0.0402
+     }
+    },
+    {
+     "a": 233.2,
+     "b": 234.45,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 181.8,
+     "own": 0.2034,
+     "other": {
+      "Michael Meyen": 0.071
+     }
+    },
+    {
+     "a": 234.95,
+     "b": 236.05,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 200.0,
+     "own": 0.4012,
+     "other": {
+      "Michael Meyen": 0.0361
+     }
+    },
+    {
+     "a": 236.4,
+     "b": 239.8,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 181.8,
+     "own": 0.4122,
+     "other": {
+      "Michael Meyen": 0.0318
+     }
+    },
+    {
+     "a": 240.25,
+     "b": 242.0,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 200.0,
+     "own": 0.4153,
+     "other": {
+      "Michael Meyen": 0.0795
+     }
+    },
+    {
+     "a": 243.2,
+     "b": 244.7,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 190.5,
+     "own": 0.4704,
+     "other": {
+      "Michael Meyen": 0.0207
+     }
+    },
+    {
+     "a": 245.75,
+     "b": 246.9,
+     "who": "Heike Egner",
+     "srcT": 42.39,
+     "f0": 148.1,
+     "own": -0.0276,
+     "other": {
+      "Michael Meyen": 0.5357
+     }
+    },
+    {
+     "a": 247.4,
+     "b": 250.05,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 121.2,
+     "own": 0.6018,
+     "other": {
+      "Heike Egner": 0.0292
+     }
+    },
+    {
+     "a": 250.4,
+     "b": 252.3,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 117.6,
+     "own": 0.5047,
+     "other": {
+      "Heike Egner": 0.0565
+     }
+    },
+    {
+     "a": 252.85,
+     "b": 254.7,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 125.0,
+     "own": 0.5709,
+     "other": {
+      "Heike Egner": 0.0123
+     }
+    },
+    {
+     "a": 255.25,
+     "b": 256.65,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 125.0,
+     "own": 0.5155,
+     "other": {
+      "Heike Egner": -0.066
+     }
+    },
+    {
+     "a": 257.05,
+     "b": 260.0,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 127.0,
+     "own": 0.4587,
+     "other": {
+      "Heike Egner": 0.0189
+     }
+    },
+    {
+     "a": 260.6,
+     "b": 261.95,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 121.2,
+     "own": 0.4289,
+     "other": {
+      "Heike Egner": 0.0384
+     }
+    },
+    {
+     "a": 262.5,
+     "b": 264.05,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 131.2,
+     "own": 0.5188,
+     "other": {
+      "Heike Egner": -0.005
+     }
+    },
+    {
+     "a": 264.35,
+     "b": 265.5,
+     "who": "Michael Meyen",
+     "srcT": 26.13,
+     "f0": 121.2,
+     "own": 0.4473,
+     "other": {
+      "Heike Egner": 0.0042
+     }
+    },
+    {
+     "a": 267.35,
+     "b": 269.9,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 200.0,
+     "own": 0.3923,
+     "other": {
+      "Michael Meyen": 0.1651
+     }
+    },
+    {
+     "a": 270.5,
+     "b": 272.8,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 210.5,
+     "own": 0.3945,
+     "other": {
+      "Michael Meyen": 0.1677
+     }
+    },
+    {
+     "a": 273.15,
+     "b": 275.05,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 142.9,
+     "own": 0.0893,
+     "other": {
+      "Michael Meyen": 0.5222
+     }
+    },
+    {
+     "a": 275.45,
+     "b": 276.45,
+     "who": "Michael Meyen",
+     "srcT": 24.87,
+     "f0": 173.9,
+     "own": 0.4416,
+     "other": {
+      "Heike Egner": 0.0087
+     }
+    },
+    {
+     "a": 278.95,
+     "b": 281.05,
+     "who": "Michael Meyen",
+     "srcT": 24.87,
+     "f0": 129.0,
+     "own": 0.4327,
+     "other": {
+      "Heike Egner": 0.0302
+     }
+    },
+    {
+     "a": 284.15,
+     "b": 286.75,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 181.8,
+     "own": 0.4004,
+     "other": {
+      "Michael Meyen": 0.0581
+     }
+    },
+    {
+     "a": 287.6,
+     "b": 290.0,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 190.5,
+     "own": 0.4721,
+     "other": {
+      "Michael Meyen": 0.0327
+     }
+    },
+    {
+     "a": 291.75,
+     "b": 293.45,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 200.0,
+     "own": 0.3665,
+     "other": {
+      "Michael Meyen": 0.0882
+     }
+    },
+    {
+     "a": 293.75,
+     "b": 294.95,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 190.5,
+     "own": 0.6536,
+     "other": {
+      "Michael Meyen": -0.042
+     }
+    },
+    {
+     "a": 295.75,
+     "b": 296.7,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 210.5,
+     "own": 0.3953,
+     "other": {
+      "Michael Meyen": 0.0553
+     }
+    },
+    {
+     "a": 297.0,
+     "b": 299.1,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 190.5,
+     "own": 0.5016,
+     "other": {
+      "Michael Meyen": 0.0978
+     }
+    },
+    {
+     "a": 299.85,
+     "b": 303.25,
+     "who": "Heike Egner",
+     "srcT": 44.01,
+     "f0": 200.0,
+     "own": 0.4864,
+     "other": {
+      "Michael Meyen": 0.1277
+     }
+    }
+   ]
+  }
+ }
+}

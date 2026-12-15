@@ -1,0 +1,304 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "[warm-up] Dub starts at ~4.4s with ~4s lag, growing to ~8s by 30s. Two distinct male voices accurately track Jianli and Eddie; '禾木' is mistranslated as '八木' at ~16s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "[warm-up -> steady-state at 34.45s] Eddie's 10.2-34.8s turn finishes in dub past ~45s, pushing lag to ~10-20s over Jianli's background speech; voice separation and tone remain consistent."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "[steady-state] Lag widens to ~20-30s. Proper-noun/homophone errors appear in this segment: '景美' becomes '警備' (~70s) and '干贝' becomes '感慨' (~90s)."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "[steady-state] Lag reaches ~30-35s; Eddie's 89.9s turn only begins in the dub near 120s. Japanese phrasing is fluent and natural."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "[steady-state] Lag grows to ~35-50s; foreground dub covers Eddie's 94.7-119.1s turn while the -18 dB original is already at Jianli's 140s+ turn."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "[steady-state] Lag reaches ~50-65s; Eddie's 122s turn is dubbed around 165-180s with '味素' rendered as 'メシイ', while original is at 170-180s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 1,
+   "overall": 2,
+   "note": "[steady-state] Lag widens to ~65-80s; dub translates Jianli's 140-158s turns while original finishes Jianli's 186-206s turns and begins Eddie's 207.5s story."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 1,
+   "overall": 2,
+   "note": "[steady-state] Severe desync (~80-109s lag); original ends at 240s while dub is still on Jianli's 158-180s turns and continues until 349.3s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そういうことです。もちろん作る過程もそうです。実はとても難しかったです。"
+  },
+  {
+   "origSec": 10.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そうなんです。あの、八木には御社に1つあるのですが、私が初めて行った時"
+  },
+  {
+   "origSec": 39.4,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それは私たちが本当に心を込めてスープを作っているからです。"
+  },
+  {
+   "origSec": 45.8,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "他の人が良心がないと言っているわけではありません。ただ私はそう思うんです。"
+  },
+  {
+   "origSec": 51.9,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "それから以前警備でやっていた時、そこの客層に合わせる必要があったんです。"
+  },
+  {
+   "origSec": 60.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そうですね。最初からまずは味を追求しようと思っていました。"
+  },
+  {
+   "origSec": 75.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そういうことです。でも私自身は祖母が牛肉を食べないということもあり"
+  },
+  {
+   "origSec": 79.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "祖母が私を訪ねてきた時、本当にこのスープを作って飲ませていました。"
+  },
+  {
+   "origSec": 85.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですからその点については私たちはとてもうまく維持できていると思います。今もそうです。"
+  },
+  {
+   "origSec": 89.9,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね。本当にそうです。そして良心的な鶏スープ麺に鶏肉を添える。"
+  },
+  {
+   "origSec": 94.7,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "すごくかっこいいですね。もし近くを通りかかったら、ぜひ食べてみてください。"
+  },
+  {
+   "origSec": 122.0,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "自分の良心と葛藤している時、どうしようかと考えたことはありますか？"
+  },
+  {
+   "origSec": 136.8,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それで、その点についてあなたは葛藤したことがありますか？"
+  },
+  {
+   "origSec": 140.1,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "正直に言うともちろんあります。ええ。でも私はこのビジネスは長く"
+  },
+  {
+   "origSec": 147.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そして自分でも心配になるのは、従業員が辞めた後に悪口を言ったり"
+  },
+  {
+   "origSec": 158.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だから私はあえて彼らにこう言いました。なぜなら今私が彼らに教えている"
+  },
+  {
+   "origSec": 169.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですから私はそれを喜んで教えられると思っています。今はインターネットが"
+  },
+  {
+   "origSec": 180.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "本物の味にはならないでしょう。"
+  },
+  {
+   "origSec": 182.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね。でも私は喜んで彼らに教えます。それを共有したいと思っています。"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "なぜ今この材料を加えるのか、その理由を詳しく説明してあげます。"
+  },
+  {
+   "origSec": 195.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "彼らはきちんと手順を守って仕事をしてくれます。そして問題点も指摘してくれます。"
+  },
+  {
+   "origSec": 200.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですからこのこだわりは最後まで貫くべきだと私は思います。どんな業界でも"
+  },
+  {
+   "origSec": 207.5,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね。わかりました。ではなぜそのオーナーを呼んだのかというと"
+  }
+ ],
+ "strengths": [
+  "Zero speaker-attribution errors: both speakers are assigned distinct, natural-sounding male voices that closely match the original speakers' pitch and vibe with no voice swaps across all 240s.",
+  "Consistent polite conversational Japanese persona (desu/masu) and clean, distortion-free TTS audio with no dropouts or cut-offs.",
+  "High semantic completeness: all reference turns >= 2.0s are translated accurately without omissions."
+ ],
+ "failures": [
+  "Severe, monotonically growing latency/drift: dub duration is 349.3s for a 240s source, falling ~109s behind by the end and causing massive mismatch against the -18 dB background original.",
+  "Occasional proper-noun and homophone mistranslations: '禾木' -> '八木', '景美' -> '警備', '干贝' -> '感慨', and '味素' -> 'メシイ'."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

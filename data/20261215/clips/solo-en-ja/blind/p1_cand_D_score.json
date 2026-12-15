@@ -1,0 +1,165 @@
+{
+ "candidate": "p1_cand_D",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up (0-26.53s) transitioning to steady-state (26.53-30s). Consistent female voice matching LesleyOtt's calm, informative tone. Starts ~2s after original (around 3.5s) and trails slightly past 30s. Minor literal phrasing '衛星の群れ' for 'fleet of satellites' around 15s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Previous turn finishes cleanly around 33s; silent gap 33-41.9s is respected. Resumes at ~44s (~2s behind original) with fluent, idiomatic Japanese for 'bizarre weather' and 'greenhouse gas concentrations', spilling past 60s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Previous turn finishes around 69s with a very slight click artifact at the end. Resumes at ~83s (~2s after 80.9s original) with natural phrasing on wildfires; translates 'has been increasing' cleanly while omitting the cut-off fragment 'There's been.' at 88.5-89.5s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 1.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね、多くの人はNASAというと、私たちが宇宙を見ていると思っていますが、"
+  },
+  {
+   "origSec": 4.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "NASAの最も重要なミッションの1つは、私たちの地球を振り返り観測することです。"
+  },
+  {
+   "origSec": 9.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そしてNASAが保有する地球観測衛星の群れは何十年にもわたる観測を可能にしてきました。"
+  },
+  {
+   "origSec": 15.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "これにより、地球が複雑で相互に関連したシステムとしてどのように機能しているのか、大気の質や"
+  },
+  {
+   "origSec": 21.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "雲、海洋の生産性といったものがどのように関連しているのかを理解することができます。"
+  },
+  {
+   "origSec": 24.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですから、これは毎年この時期に私が振り返ることの1つです。"
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ええ、それで、残念ながら異常気象、こういった変化や極端な状況は、気候科学者が"
+  },
+  {
+   "origSec": 48.0,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "予測していたことの1つで、何十年にもわたって温室効果ガスの濃度の上昇の結果として起こるとされていました。"
+  },
+  {
+   "origSec": 52.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そしてそのような極端な変化が年々見られるということは、残念ながら気候"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "変動が将来起こることではないという別の兆候です。それが私たちが今日常的に直面している問題なのです。"
+  },
+  {
+   "origSec": 80.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "さて、山火事は本当に複雑な話です。"
+  },
+  {
+   "origSec": 83.1,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "一般的に、そしておそらく視聴者のほとんどが知っているように、米国西部での山火事の頻度は"
+  },
+  {
+   "origSec": 88.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "増加しています。"
+  }
+ ],
+ "strengths": [
+  "Consistent female voice timbre, pitch, and polite informative register matching LesleyOtt across both warm-up and steady-state.",
+  "Accurate, fluent Japanese translation that smoothly stitches sentence fragments split across reference turn boundaries (e.g., 9.6-21.3s and 52.6-63.1s).",
+  "Clean handling of long silent pauses (28-41.9s and 63.1-80.9s) with zero hallucinated speech."
+ ],
+ "failures": [
+  "Consistent 2-5 second lag behind the original speech, causing each speech block to spill into the subsequent silence or window boundary (e.g., ~33s and ~69s).",
+  "Minor literal word choice '衛星の群れ' for 'fleet of satellites' around 15s.",
+  "Tiny click artifact at the end of the second speech block (~69s), and omission of the final cut-off fragment 'There's been.' at 88.5-89.5s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

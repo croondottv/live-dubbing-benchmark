@@ -1,0 +1,1091 @@
+{
+ "clip": "r1",
+ "durationSec": 90.0,
+ "people": [
+  "LesleyOtt"
+ ],
+ "origBetweenCos": null,
+ "origF0": {
+  "LesleyOtt": 228.8
+ },
+ "cloneCut": {
+  "LesleyOtt": {
+   "fromSrcSec": 26.53
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 1.53,
+   "e": 4.47,
+   "text": "Yeah, you know, a lot of people think NASA, they think of us looking out into space.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 4.47,
+   "e": 9.45,
+   "text": " But one of the most important missions that NASA has is looking back and observing our own planet.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 9.63,
+   "e": 15.57,
+   "text": " And the fleet of Earth-observing satellites that NASA has has allowed us to take decades of observations that really allow us to under",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 15.57,
+   "e": 21.27,
+   "text": "stand how the Earth functions as a complex, interconnected system, and how things like air quality",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 21.51,
+   "e": 24.27,
+   "text": " and clouds and ocean productivity are all connected.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 24.57,
+   "e": 27.87,
+   "text": " So that's one of the things I reflect on at this time of year, every year.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 41.91,
+   "e": 47.85,
+   "text": " Yeah, so unfortunately, bizarre weather, these kinds of changes in extremes, are one of the things that climate scientists have",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 47.97,
+   "e": 52.47,
+   "text": " predicted would happen for decades as a result of increases in greenhouse gas concentrations.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 52.65,
+   "e": 58.59,
+   "text": " And when we see those changes of extremes year after year, unfortunately, it's another sign that climate",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 58.77,
+   "e": 63.09,
+   "text": " change isn't something that's going to happen in the future. That's something we're dealing with on a daily basis right now.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 80.91,
+   "e": 83.01,
+   "text": " Yeah, wildfires are a really complicated story.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 83.07,
+   "e": 88.41,
+   "text": " We know that in general, and probably most of your viewers know, that wildfire frequency in the Western U.S.",
+   "who": "LesleyOtt"
+  },
+  {
+   "spk": "1",
+   "s": 88.47,
+   "e": 89.55,
+   "text": " has been increasing. There's been.",
+   "who": "LesleyOtt"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 28,
+    "voicedLines": 28,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.87,
+    "headToVoiceP50Sec": 5.433,
+    "headToVoiceP95Sec": 11.589,
+    "endToVoiceP50Sec": 1.338,
+    "endToVoiceP95Sec": 2.262,
+    "driftSec": 0.25,
+    "tailOverrunSec": 3.8,
+    "nMatched": 28
+   },
+   "quality": {
+    "activeSec": 61.7,
+    "dbfsMedian": -15.6,
+    "dbfsStdev": 0.81,
+    "clipPpm": 0.0,
+    "microGaps": 23
+   },
+   "voiceAll": {
+    "segments": 27,
+    "ownCos": 0.242,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 27,
+      "ownCos": 0.242,
+      "f0MedianHz": 210.5
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 15,
+    "ownCos": 0.2711,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 15,
+      "ownCos": 0.2711,
+      "f0MedianHz": 222.2
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 364
+    },
+    "confidence_mean": 0.957,
+    "chars": 500
+   },
+   "rows": [
+    {
+     "a": 5.4,
+     "b": 7.73,
+     "who": "LesleyOtt",
+     "srcT": 1.65,
+     "f0": 210.5,
+     "own": 0.1273,
+     "other": {}
+    },
+    {
+     "a": 7.73,
+     "b": 10.27,
+     "who": "LesleyOtt",
+     "srcT": 3.03,
+     "f0": 200.0,
+     "own": 0.0401,
+     "other": {}
+    },
+    {
+     "a": 10.27,
+     "b": 13.38,
+     "who": "LesleyOtt",
+     "srcT": 4.47,
+     "f0": 235.3,
+     "own": 0.1242,
+     "other": {}
+    },
+    {
+     "a": 13.38,
+     "b": 18.3,
+     "who": "LesleyOtt",
+     "srcT": 3.63,
+     "f0": 200.0,
+     "own": 0.1044,
+     "other": {}
+    },
+    {
+     "a": 18.3,
+     "b": 20.32,
+     "who": "LesleyOtt",
+     "srcT": 7.41,
+     "f0": 200.0,
+     "own": 0.0891,
+     "other": {}
+    },
+    {
+     "a": 20.32,
+     "b": 22.91,
+     "who": "LesleyOtt",
+     "srcT": 5.91,
+     "f0": 173.9,
+     "own": 0.3691,
+     "other": {}
+    },
+    {
+     "a": 22.91,
+     "b": 24.77,
+     "who": "LesleyOtt",
+     "srcT": 9.63,
+     "f0": 250.0,
+     "own": 0.1411,
+     "other": {}
+    },
+    {
+     "a": 24.77,
+     "b": 27.49,
+     "who": "LesleyOtt",
+     "srcT": 10.59,
+     "f0": 250.0,
+     "own": 0.3338,
+     "other": {}
+    },
+    {
+     "a": 27.49,
+     "b": 30.97,
+     "who": "LesleyOtt",
+     "srcT": 16.23,
+     "f0": 190.5,
+     "own": 0.2656,
+     "other": {}
+    },
+    {
+     "a": 30.97,
+     "b": 32.05,
+     "who": "LesleyOtt",
+     "srcT": 14.85,
+     "f0": 200.0,
+     "own": 0.2107,
+     "other": {}
+    },
+    {
+     "a": 32.05,
+     "b": 34.69,
+     "who": "LesleyOtt",
+     "srcT": 19.77,
+     "f0": 235.3,
+     "own": 0.3486,
+     "other": {}
+    },
+    {
+     "a": 34.69,
+     "b": 36.24,
+     "who": "LesleyOtt",
+     "srcT": 23.37,
+     "f0": 222.2,
+     "own": 0.3142,
+     "other": {}
+    },
+    {
+     "a": 45.36,
+     "b": 47.52,
+     "who": "LesleyOtt",
+     "srcT": 42.03,
+     "f0": 228.8,
+     "own": 0.4086,
+     "other": {}
+    },
+    {
+     "a": 47.52,
+     "b": 49.07,
+     "who": "LesleyOtt",
+     "srcT": 44.19,
+     "f0": 236.1,
+     "own": 0.2628,
+     "other": {}
+    },
+    {
+     "a": 49.56,
+     "b": 52.21,
+     "who": "LesleyOtt",
+     "srcT": 45.87,
+     "f0": 222.2,
+     "own": 0.1916,
+     "other": {}
+    },
+    {
+     "a": 52.21,
+     "b": 54.63,
+     "who": "LesleyOtt",
+     "srcT": 45.87,
+     "f0": 210.5,
+     "own": 0.3711,
+     "other": {}
+    },
+    {
+     "a": 54.63,
+     "b": 57.07,
+     "who": "LesleyOtt",
+     "srcT": 50.91,
+     "f0": 181.8,
+     "own": 0.2783,
+     "other": {}
+    },
+    {
+     "a": 57.07,
+     "b": 59.79,
+     "who": "LesleyOtt",
+     "srcT": 44.79,
+     "f0": 173.9,
+     "own": 0.2421,
+     "other": {}
+    },
+    {
+     "a": 59.79,
+     "b": 62.52,
+     "who": "LesleyOtt",
+     "srcT": 48.75,
+     "f0": 210.5,
+     "own": 0.4394,
+     "other": {}
+    },
+    {
+     "a": 62.52,
+     "b": 65.4,
+     "who": "LesleyOtt",
+     "srcT": 46.71,
+     "f0": 235.3,
+     "own": 0.2883,
+     "other": {}
+    },
+    {
+     "a": 65.4,
+     "b": 68.25,
+     "who": "LesleyOtt",
+     "srcT": 57.75,
+     "f0": 235.3,
+     "own": 0.2084,
+     "other": {}
+    },
+    {
+     "a": 68.25,
+     "b": 69.76,
+     "who": "LesleyOtt",
+     "srcT": 61.71,
+     "f0": 200.0,
+     "own": 0.2518,
+     "other": {}
+    },
+    {
+     "a": 84.14,
+     "b": 86.39,
+     "who": "LesleyOtt",
+     "srcT": 81.27,
+     "f0": 250.0,
+     "own": 0.2518,
+     "other": {}
+    },
+    {
+     "a": 86.39,
+     "b": 87.53,
+     "who": "LesleyOtt",
+     "srcT": 83.19,
+     "f0": 266.7,
+     "own": 0.2231,
+     "other": {}
+    },
+    {
+     "a": 87.53,
+     "b": 90.1,
+     "who": "LesleyOtt",
+     "srcT": 84.15,
+     "f0": 210.5,
+     "own": 0.2913,
+     "other": {}
+    },
+    {
+     "a": 90.1,
+     "b": 92.12,
+     "who": "LesleyOtt",
+     "srcT": 81.51,
+     "f0": 222.2,
+     "own": 0.2621,
+     "other": {}
+    },
+    {
+     "a": 92.12,
+     "b": 93.04,
+     "who": "LesleyOtt",
+     "srcT": 83.61,
+     "f0": 190.5,
+     "own": 0.0961,
+     "other": {}
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 98,
+     "promptTokens": 2450,
+     "responseTokens": 2450,
+     "estUsdPaid": 0.060025,
+     "estUsdPerMinPaid": 0.03638,
+     "estUsdPerHourPaid": 2.1827
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.96,
+    "bestLagSec": 2.1,
+    "headToVoiceP50Sec": 1.619,
+    "headToVoiceP95Sec": 2.309,
+    "endToVoiceP50Sec": -3.434,
+    "endToVoiceP95Sec": -0.445,
+    "driftSec": 0.86,
+    "tailOverrunSec": 3.52,
+    "nMatched": 12
+   },
+   "quality": {
+    "activeSec": 60.05,
+    "dbfsMedian": -24.4,
+    "dbfsStdev": 1.41,
+    "clipPpm": 0.0,
+    "microGaps": 23
+   },
+   "voiceAll": {
+    "segments": 12,
+    "ownCos": 0.0763,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 12,
+      "ownCos": 0.0763,
+      "f0MedianHz": 216.3
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 6,
+    "ownCos": 0.069,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 6,
+      "ownCos": 0.069,
+      "f0MedianHz": 228.8
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 380
+    },
+    "confidence_mean": 0.988,
+    "chars": 496
+   },
+   "rows": [
+    {
+     "a": 3.63,
+     "b": 6.57,
+     "who": "LesleyOtt",
+     "srcT": 1.53,
+     "f0": 200.0,
+     "own": -0.023,
+     "other": {}
+    },
+    {
+     "a": 6.57,
+     "b": 11.55,
+     "who": "LesleyOtt",
+     "srcT": 4.47,
+     "f0": 210.5,
+     "own": 0.0406,
+     "other": {}
+    },
+    {
+     "a": 11.73,
+     "b": 17.67,
+     "who": "LesleyOtt",
+     "srcT": 9.63,
+     "f0": 250.0,
+     "own": 0.0871,
+     "other": {}
+    },
+    {
+     "a": 17.67,
+     "b": 23.37,
+     "who": "LesleyOtt",
+     "srcT": 15.57,
+     "f0": 190.5,
+     "own": 0.0983,
+     "other": {}
+    },
+    {
+     "a": 23.61,
+     "b": 26.37,
+     "who": "LesleyOtt",
+     "srcT": 21.51,
+     "f0": 186.1,
+     "own": 0.1548,
+     "other": {}
+    },
+    {
+     "a": 26.67,
+     "b": 29.97,
+     "who": "LesleyOtt",
+     "srcT": 24.57,
+     "f0": 200.0,
+     "own": 0.1442,
+     "other": {}
+    },
+    {
+     "a": 44.01,
+     "b": 49.95,
+     "who": "LesleyOtt",
+     "srcT": 41.91,
+     "f0": 222.2,
+     "own": 0.0825,
+     "other": {}
+    },
+    {
+     "a": 50.07,
+     "b": 54.57,
+     "who": "LesleyOtt",
+     "srcT": 47.97,
+     "f0": 222.2,
+     "own": 0.1272,
+     "other": {}
+    },
+    {
+     "a": 54.75,
+     "b": 60.69,
+     "who": "LesleyOtt",
+     "srcT": 52.65,
+     "f0": 210.5,
+     "own": 0.0715,
+     "other": {}
+    },
+    {
+     "a": 60.87,
+     "b": 65.19,
+     "who": "LesleyOtt",
+     "srcT": 58.77,
+     "f0": 266.7,
+     "own": 0.097,
+     "other": {}
+    },
+    {
+     "a": 83.01,
+     "b": 85.11,
+     "who": "LesleyOtt",
+     "srcT": 80.91,
+     "f0": 285.7,
+     "own": -0.0062,
+     "other": {}
+    },
+    {
+     "a": 85.17,
+     "b": 90.51,
+     "who": "LesleyOtt",
+     "srcT": 83.07,
+     "f0": 235.3,
+     "own": 0.0418,
+     "other": {}
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.1,
+    "bestLagSec": 5.8,
+    "headToVoiceP50Sec": 7.871,
+    "headToVoiceP95Sec": 12.381,
+    "endToVoiceP50Sec": 4.851,
+    "endToVoiceP95Sec": 7.314,
+    "driftSec": -0.61,
+    "tailOverrunSec": 5.29,
+    "nMatched": 7
+   },
+   "quality": {
+    "activeSec": 49.35,
+    "dbfsMedian": -34.9,
+    "dbfsStdev": 3.18,
+    "clipPpm": 0.0,
+    "microGaps": 82
+   },
+   "voiceAll": {
+    "segments": 12,
+    "ownCos": 0.1442,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 12,
+      "ownCos": 0.1442,
+      "f0MedianHz": 228.8
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 6,
+    "ownCos": 0.1251,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 6,
+      "ownCos": 0.1251,
+      "f0MedianHz": 222.2
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 376
+    },
+    "confidence_mean": 0.967,
+    "chars": 482
+   },
+   "rows": [
+    {
+     "a": 7.33,
+     "b": 10.27,
+     "who": "LesleyOtt",
+     "srcT": 1.53,
+     "f0": 250.0,
+     "own": 0.0681,
+     "other": {}
+    },
+    {
+     "a": 10.27,
+     "b": 15.25,
+     "who": "LesleyOtt",
+     "srcT": 4.47,
+     "f0": 250.0,
+     "own": 0.201,
+     "other": {}
+    },
+    {
+     "a": 15.43,
+     "b": 21.37,
+     "who": "LesleyOtt",
+     "srcT": 9.63,
+     "f0": 235.3,
+     "own": 0.2503,
+     "other": {}
+    },
+    {
+     "a": 21.37,
+     "b": 27.07,
+     "who": "LesleyOtt",
+     "srcT": 15.57,
+     "f0": 250.0,
+     "own": 0.1322,
+     "other": {}
+    },
+    {
+     "a": 27.31,
+     "b": 30.07,
+     "who": "LesleyOtt",
+     "srcT": 21.51,
+     "f0": 210.5,
+     "own": 0.1783,
+     "other": {}
+    },
+    {
+     "a": 30.37,
+     "b": 33.67,
+     "who": "LesleyOtt",
+     "srcT": 24.57,
+     "f0": 222.2,
+     "own": 0.1499,
+     "other": {}
+    },
+    {
+     "a": 47.71,
+     "b": 53.65,
+     "who": "LesleyOtt",
+     "srcT": 41.91,
+     "f0": 210.5,
+     "own": 0.1072,
+     "other": {}
+    },
+    {
+     "a": 53.77,
+     "b": 58.27,
+     "who": "LesleyOtt",
+     "srcT": 47.97,
+     "f0": 250.0,
+     "own": 0.2163,
+     "other": {}
+    },
+    {
+     "a": 58.45,
+     "b": 64.39,
+     "who": "LesleyOtt",
+     "srcT": 52.65,
+     "f0": 222.2,
+     "own": 0.1208,
+     "other": {}
+    },
+    {
+     "a": 64.57,
+     "b": 68.89,
+     "who": "LesleyOtt",
+     "srcT": 58.77,
+     "f0": 210.5,
+     "own": 0.2338,
+     "other": {}
+    },
+    {
+     "a": 86.71,
+     "b": 88.81,
+     "who": "LesleyOtt",
+     "srcT": 80.91,
+     "f0": 222.2,
+     "own": -0.0689,
+     "other": {}
+    },
+    {
+     "a": 88.87,
+     "b": 94.21,
+     "who": "LesleyOtt",
+     "srcT": 83.07,
+     "f0": 266.7,
+     "own": 0.1416,
+     "other": {}
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 93798,
+     "total_tokens": 2041,
+     "input_tokens": 552,
+     "output_tokens": 1489,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 504
+     },
+     "output_tokens_details": {
+      "text_tokens": 369,
+      "audio_tokens": 1120
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.06,
+    "bestLagSec": 4.2,
+    "headToVoiceP50Sec": 73.832,
+    "headToVoiceP95Sec": 73.832,
+    "endToVoiceP50Sec": -2.548,
+    "endToVoiceP95Sec": -2.548,
+    "driftSec": null,
+    "tailOverrunSec": 7.46,
+    "nMatched": 1
+   },
+   "quality": {
+    "activeSec": 68.7,
+    "dbfsMedian": -25.7,
+    "dbfsStdev": 1.32,
+    "clipPpm": 0.0,
+    "microGaps": 21
+   },
+   "voiceAll": {
+    "segments": 29,
+    "ownCos": 0.3052,
+    "wrongShare": 0.0,
+    "dubBetweenCos": null,
+    "pitch": null,
+    "perPerson": {
+     "LesleyOtt": {
+      "n": 29,
+      "ownCos": 0.3052,
+      "f0MedianHz": 222.2
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 0
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 464
+    },
+    "confidence_mean": 0.993,
+    "chars": 590
+   },
+   "rows": [
+    {
+     "a": 4.8,
+     "b": 6.55,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 190.5,
+     "own": 0.2642,
+     "other": {}
+    },
+    {
+     "a": 6.95,
+     "b": 8.5,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 200.0,
+     "own": 0.3841,
+     "other": {}
+    },
+    {
+     "a": 8.85,
+     "b": 11.05,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 195.2,
+     "own": 0.2951,
+     "other": {}
+    },
+    {
+     "a": 12.2,
+     "b": 15.3,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 200.0,
+     "own": 0.3451,
+     "other": {}
+    },
+    {
+     "a": 15.7,
+     "b": 17.4,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 222.2,
+     "own": 0.3288,
+     "other": {}
+    },
+    {
+     "a": 17.75,
+     "b": 18.85,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 235.3,
+     "own": 0.2638,
+     "other": {}
+    },
+    {
+     "a": 19.6,
+     "b": 22.55,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 222.2,
+     "own": 0.2473,
+     "other": {}
+    },
+    {
+     "a": 22.95,
+     "b": 24.05,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 181.8,
+     "own": 0.2121,
+     "other": {}
+    },
+    {
+     "a": 24.4,
+     "b": 28.05,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 200.0,
+     "own": 0.2748,
+     "other": {}
+    },
+    {
+     "a": 29.55,
+     "b": 31.4,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 228.8,
+     "own": 0.2712,
+     "other": {}
+    },
+    {
+     "a": 31.95,
+     "b": 35.85,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 258.3,
+     "own": 0.2991,
+     "other": {}
+    },
+    {
+     "a": 36.6,
+     "b": 37.8,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 200.0,
+     "own": 0.2954,
+     "other": {}
+    },
+    {
+     "a": 38.3,
+     "b": 39.65,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 266.7,
+     "own": 0.1649,
+     "other": {}
+    },
+    {
+     "a": 40.0,
+     "b": 43.45,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 205.3,
+     "own": 0.2998,
+     "other": {}
+    },
+    {
+     "a": 44.85,
+     "b": 48.6,
+     "who": "LesleyOtt",
+     "srcT": 3.51,
+     "f0": 210.5,
+     "own": 0.2964,
+     "other": {}
+    },
+    {
+     "a": 49.85,
+     "b": 53.55,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 266.7,
+     "own": 0.415,
+     "other": {}
+    },
+    {
+     "a": 53.95,
+     "b": 57.65,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 242.6,
+     "own": 0.388,
+     "other": {}
+    },
+    {
+     "a": 58.95,
+     "b": 63.2,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 235.3,
+     "own": 0.3649,
+     "other": {}
+    },
+    {
+     "a": 64.65,
+     "b": 67.15,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 250.0,
+     "own": 0.3859,
+     "other": {}
+    },
+    {
+     "a": 68.85,
+     "b": 70.5,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 250.0,
+     "own": 0.2914,
+     "other": {}
+    },
+    {
+     "a": 72.5,
+     "b": 74.55,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 200.0,
+     "own": 0.3208,
+     "other": {}
+    },
+    {
+     "a": 74.95,
+     "b": 77.4,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 235.3,
+     "own": 0.3039,
+     "other": {}
+    },
+    {
+     "a": 78.15,
+     "b": 79.1,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 210.5,
+     "own": 0.1711,
+     "other": {}
+    },
+    {
+     "a": 79.5,
+     "b": 80.95,
+     "who": "LesleyOtt",
+     "srcT": 9.81,
+     "f0": 200.0,
+     "own": 0.2715,
+     "other": {}
+    },
+    {
+     "a": 86.3,
+     "b": 88.25,
+     "who": "LesleyOtt",
+     "srcT": 11.31,
+     "f0": 235.3,
+     "own": 0.3545,
+     "other": {}
+    },
+    {
+     "a": 88.7,
+     "b": 89.55,
+     "who": "LesleyOtt",
+     "srcT": 11.31,
+     "f0": 266.7,
+     "own": 0.2638,
+     "other": {}
+    },
+    {
+     "a": 89.9,
+     "b": 91.9,
+     "who": "LesleyOtt",
+     "srcT": 11.31,
+     "f0": 222.2,
+     "own": 0.3163,
+     "other": {}
+    },
+    {
+     "a": 92.35,
+     "b": 93.6,
+     "who": "LesleyOtt",
+     "srcT": 11.31,
+     "f0": 200.0,
+     "own": 0.389,
+     "other": {}
+    },
+    {
+     "a": 93.95,
+     "b": 96.3,
+     "who": "LesleyOtt",
+     "srcT": 11.31,
+     "f0": 200.0,
+     "own": 0.3731,
+     "other": {}
+    }
+   ]
+  }
+ }
+}

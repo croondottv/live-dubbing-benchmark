@@ -1,0 +1,297 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up window (0-27.37s Michael, 0-30s Heike): distinct generic male/female voices with ~2-3s lag; minor phrasing repetition at 4-6s ('talk about choosing subjects, talk about it real quick') and slight female voice shift around 17s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Heike enters steady-state at 34.45s (Michael already steady-state); strong voice cloning for both speakers, including Heike's backchannel 'Oh really' at ~54s, with ~2-3s lag."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state: accurate and distinct voices, including Heike's interjection 'There was another solution' at ~84s, but duplicates a sentence at 60-63s ('One day we'll make a professor out of you. One day we'll make you a professor.')."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 5,
+   "note": "Steady-state: seamless speaker handoff at ~95s and very natural, accurate translation of Heike's career background with ~2-4s lag."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 2,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state: smooth delivery and voice match, but severely mistranslates 'NC' (Numerus Clausus) as 'essay' repeatedly (~122s, ~138s, ~143s), distorting the admission-cutoff explanation."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state: consistent voice quality and flow, but continues mistranslating 'NC' as 'essay' (~151s, ~152s, ~166s) and uses literal 'Abi average' (~157s, ~164s)."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: excellent voice cloning, natural idiomatic English, and smooth turn-taking with ~2s lag."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 5,
+   "note": "Steady-state: crisp speaker separation even on short overlaps ('Exactly' at ~219s, ~221s) and natural translation; final phrase finishes ~2s past 240s due to lag."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Good thing I got to study."
+  },
+  {
+   "origSec": 2.4,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Yeah, we need to talk about choosing subjects, talk about it real quick"
+  },
+  {
+   "origSec": 10.7,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Not the obvious choice, no. So basically this whole path isn't straight at all."
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, maybe that needs some explaining. Today some of our students are bachelor students"
+  },
+  {
+   "origSec": 41.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. And maybe at 20, basically on the first day of their studies"
+  },
+  {
+   "origSec": 49.5,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "But that's how it was for me. In my first semester in East Germany"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh wow. Okay, my story is completely different."
+  },
+  {
+   "origSec": 61.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And I was grateful. I studied journalism and always had, it was 1988"
+  },
+  {
+   "origSec": 83.2,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "But that's why I was really grateful that this lecturer came up to me"
+  },
+  {
+   "origSec": 90.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Okay. No, that kind of access I didn't have. After my paralegal training job"
+  },
+  {
+   "origSec": 103.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "handled legal specialist literature in the editorial department, and then at the trade journal"
+  },
+  {
+   "origSec": 118.3,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "and only in the second semester did I find out that it's an essay subject."
+  },
+  {
+   "origSec": 122.9,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "I hadn't had to worry about that, so to speak, because with that late decision"
+  },
+  {
+   "origSec": 132.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "that time counted as waiting semesters."
+  },
+  {
+   "origSec": 134.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Yeah, maybe you have to explain that to people, an essay counts toward your Abitur"
+  },
+  {
+   "origSec": 152.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Exactly, but I wasn't even aware of that. My Abi average wasn't good at all."
+  },
+  {
+   "origSec": 177.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "their self-image about the good grades. But at the same time, I was quite surprised"
+  },
+  {
+   "origSec": 190.1,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, I see that a lot when people decide later on to go to university"
+  },
+  {
+   "origSec": 206.1,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah. Yeah, though with the goal, I also thought I'm very focused"
+  },
+  {
+   "origSec": 211.9,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Being focused isn't the point. I mean, people ask questions, different questions"
+  },
+  {
+   "origSec": 217.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. Yeah, and for me it was, for me the great thing at university"
+  },
+  {
+   "origSec": 221.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 5,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "this variety of possibilities that you still had back then. Today with bachelor's, master's"
+  }
+ ],
+ "strengths": [
+  "Once past the initial warm-up, steady-state voice cloning closely matches both Heike Egner and Michael Meyen in timbre, cadence, and natural German-accented English.",
+  "Zero speaker swaps across all 240 seconds, even on short backchannels and overlaps ('Oh really' at ~54s, 'There was another solution' at ~84s, 'Exactly' at ~219s and ~221s).",
+  "Consistent ~2-3s live dubbing latency without runaway drift, dropouts, or audio distortion.",
+  "Strong idiomatic translation of complex academic and historical references outside of the NC term error."
+ ],
+ "failures": [
+  "Repeatedly mistranslates the German academic abbreviation 'NC' (Numerus Clausus) as 'essay' across 120-180s (~122s, ~138s, ~143s, ~151s, ~152s, ~166s), confusing the admission-cutoff explanation.",
+  "Duplicates a translated clause at 60-63s ('One day we'll make a professor out of you. One day we'll make you a professor.').",
+  "Minor phrasing repetition during early warm-up at 4-6s ('talk about choosing subjects, talk about it real quick') and literal calque 'Abi average' at ~157s and ~164s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

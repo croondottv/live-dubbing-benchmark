@@ -1,0 +1,3353 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Cassie",
+  "Jake"
+ ],
+ "origBetweenCos": 0.2732,
+ "origF0": {
+  "Cassie": 200.0,
+  "Jake": 129.0
+ },
+ "cloneCut": {
+  "Cassie": {
+   "fromSrcSec": 25.69
+  },
+  "Jake": {
+   "fromSrcSec": 31.87
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.69,
+   "e": 6.69,
+   "text": "Parts. Um, so we're going to be demystifying SVG paths today, but like—",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 6.87,
+   "e": 20.85,
+   "text": " That's good, because I have written SVG paths before, and I feel like, yep, that's it. And then I close my eyes for five seconds and open them again, and I'm like, I don't understand a word of this. I wrote it, but it's write-only, write-only syntax.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 21.03,
+   "e": 26.01,
+   "text": " Mm-hm. So I think it's demystifying SVG paths a bit, because—",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 26.13,
+   "e": 26.49,
+   "text": " Huh?",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 26.85,
+   "e": 29.91,
+   "text": " Just a bit. Just like a bit more.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 29.97,
+   "e": 31.23,
+   "text": " It's good to set expectations.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 31.41,
+   "e": 32.25,
+   "text": " Setting expectations.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 32.43,
+   "e": 32.67,
+   "text": " Yep.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 33.81,
+   "e": 63.57,
+   "text": " Just because SVG paths are complicated, because they're made to be read by computers and put together in graphics editors, and to be as concise as possible. So they can be read and written by humans, but they can also be read and written by computers, and that's where, like, the disconnect comes, I think. And I'll often see SVG paths that are written by humans, and you can read them to some degree, and then you see something that a graphics editor spits out, and it gets really, really confusing.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 64.05,
+   "e": 77.31,
+   "text": " Yes. There would have been a spec discussion at some point where someone was saying the path should be done in XML, with every instruction being a separate tag, and then the other person arguing that it should be this concise thing that we have now. And I still, I think, probably the right thing happened.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 77.49,
+   "e": 77.91,
+   "text": " Mm-hm.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 78.09,
+   "e": 81.45,
+   "text": " Otherwise, you know, even the simplest thing is going to be like 100K or whatever.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 81.57,
+   "e": 81.81,
+   "text": " Huge.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 81.87,
+   "e": 82.05,
+   "text": " Yeah.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 82.11,
+   "e": 93.39,
+   "text": " Yeah. And I have had some SVG files in the past that have been huge already, so. So a question for you, Jake. Have you ever hand-coded an SVG?",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 93.99,
+   "e": 95.31,
+   "text": " Yes, I have.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 96.27,
+   "e": 98.85,
+   "text": " On a scale of 1 to 10, how smug did you feel?",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 99.69,
+   "e": 115.59,
+   "text": " Yeah, really. So the one I've got is on Squoosh. There's a little button for toggling pixelated versus smoothed when you zoom in, and the icon is a circle. And then when you click on it, it turns into a pixelated circle.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 115.77,
+   "e": 116.01,
+   "text": " Oh.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 116.13,
+   "e": 129.39,
+   "text": " And our icons are SVG and stuff. So the way I did it was, I scaled down a circle in Photoshop to find out where it would put all of the pixels, and then I did that as a path. And yeah, exactly.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 129.39,
+   "e": 129.51,
+   "text": " Got it.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 129.51,
+   "e": 131.43,
+   "text": " Exactly. As you said, afterwards, I was like, I.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 132.15,
+   "e": 132.45,
+   "text": " Smug.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 132.51,
+   "e": 139.65,
+   "text": " I think I might be the best programmer in the world. But again, I have looked at that code since, and I'm like, I'm never touching that again. Absolutely not.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 139.83,
+   "e": 169.83,
+   "text": " I think that some people start off not quite sure how to hand-code an SVG, and I always like to think about SVG as, like, an infinite piece of grid paper that you can just plot things onto. And then the view box is kind of letting you know how big that piece of grid paper is. This is like easy mode hand-coding SVG, like a little hamburger. I like it because, like, it kind of,",
+   "who": "Cassie"
+  },
+  {
+   "spk": "1",
+   "s": 171.39,
+   "e": 176.19,
+   "text": " there's a similarity between the markup and the lines. It looks.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 176.43,
+   "e": 176.67,
+   "text": " Yeah.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 177.81,
+   "e": 177.99,
+   "text": " Um.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 178.05,
+   "e": 188.55,
+   "text": " I see. So then it's just the four corners of the... hang on. What? Oh, OK. OK, it's x and y, and then x and y, so it's a line. Yeah. OK. I had a breakdown for a second there.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 191.13,
+   "e": 194.25,
+   "text": " Well, we're on easy mode, so if Jake's having a breakdown, we're off to a good start.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 194.43,
+   "e": 195.39,
+   "text": " We just had lunch, and",
+   "who": "Jake"
+  },
+  {
+   "spk": "2",
+   "s": 196.89,
+   "e": 202.71,
+   "text": " my brain hasn't woken up yet. All right, yes. A line is x, y, and x, y. Yeah. OK. This is going to be a difficult episode.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 203.43,
+   "e": 223.17,
+   "text": " So there's a lot of that in SVG. There's x and y coordinates. So the view box, you've got the x and y coordinates of the starting point, and then you've got the width and height, and then the lines, you've got x and y coordinates for the starting point, x and y coordinates for the end points. Lots of x and y coordinates in SVG land.",
+   "who": "Cassie"
+  },
+  {
+   "spk": "2",
+   "s": 223.41,
+   "e": 223.65,
+   "text": " Yes.",
+   "who": "Jake"
+  },
+  {
+   "spk": "1",
+   "s": 224.55,
+   "e": 239.55,
+   "text": " But curves are a little bit more complicated, because you start getting Bezier handles and a bit more maths and stuff involved. So for this episode, we're not going to.",
+   "who": "Cassie"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 125,
+    "voicedLines": 125,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 5.36,
+    "headToVoiceP50Sec": 3.767,
+    "headToVoiceP95Sec": 12.646,
+    "endToVoiceP50Sec": 1.395,
+    "endToVoiceP95Sec": 2.478,
+    "driftSec": 0.36,
+    "tailOverrunSec": 4.75,
+    "nMatched": 125
+   },
+   "quality": {
+    "activeSec": 226.8,
+    "dbfsMedian": -15.7,
+    "dbfsStdev": 0.73,
+    "clipPpm": 0.0,
+    "microGaps": 167
+   },
+   "voiceAll": {
+    "segments": 98,
+    "ownCos": 0.3288,
+    "wrongShare": 0.031,
+    "dubBetweenCos": 0.3244,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 98,
+     "sameSideShare": 0.959
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 55,
+      "ownCos": 0.2901,
+      "f0MedianHz": 210.5
+     },
+     "Jake": {
+      "n": 43,
+      "ownCos": 0.3783,
+      "f0MedianHz": 137.9
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 86,
+    "ownCos": 0.3382,
+    "wrongShare": 0.012,
+    "dubBetweenCos": 0.3113,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 86,
+     "sameSideShare": 0.965
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 50,
+      "ownCos": 0.2949,
+      "f0MedianHz": 210.5
+     },
+     "Jake": {
+      "n": 36,
+      "ownCos": 0.3984,
+      "f0MedianHz": 129.1
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1469
+    },
+    "confidence_mean": 0.974,
+    "chars": 1813
+   },
+   "rows": [
+    {
+     "a": 6.05,
+     "b": 10.32,
+     "who": "Cassie",
+     "srcT": 1.83,
+     "f0": 250.0,
+     "own": 0.0904,
+     "other": {
+      "Jake": 0.0684
+     }
+    },
+    {
+     "a": 10.32,
+     "b": 12.52,
+     "who": "Cassie",
+     "srcT": 6.15,
+     "f0": 250.0,
+     "own": 0.1113,
+     "other": {
+      "Jake": 0.1193
+     }
+    },
+    {
+     "a": 12.52,
+     "b": 17.57,
+     "who": "Jake",
+     "srcT": 6.87,
+     "f0": 173.9,
+     "own": 0.1398,
+     "other": {
+      "Cassie": 0.0913
+     }
+    },
+    {
+     "a": 17.57,
+     "b": 19.89,
+     "who": "Jake",
+     "srcT": 10.77,
+     "f0": 153.8,
+     "own": 0.1111,
+     "other": {
+      "Cassie": 0.1183
+     }
+    },
+    {
+     "a": 19.89,
+     "b": 21.8,
+     "who": "Jake",
+     "srcT": 13.11,
+     "f0": 153.8,
+     "own": 0.1209,
+     "other": {
+      "Cassie": 0.0937
+     }
+    },
+    {
+     "a": 21.8,
+     "b": 23.2,
+     "who": "Jake",
+     "srcT": 11.91,
+     "f0": 137.9,
+     "own": 0.2328,
+     "other": {
+      "Cassie": 0.0835
+     }
+    },
+    {
+     "a": 23.2,
+     "b": 24.56,
+     "who": "Jake",
+     "srcT": 13.11,
+     "f0": 148.1,
+     "own": 0.4183,
+     "other": {
+      "Cassie": 0.119
+     }
+    },
+    {
+     "a": 24.56,
+     "b": 27.74,
+     "who": "Jake",
+     "srcT": 18.09,
+     "f0": 133.3,
+     "own": 0.3936,
+     "other": {
+      "Cassie": 0.0796
+     }
+    },
+    {
+     "a": 28.14,
+     "b": 33.09,
+     "who": "Cassie",
+     "srcT": 22.23,
+     "f0": 210.5,
+     "own": 0.3772,
+     "other": {
+      "Jake": 0.1582
+     }
+    },
+    {
+     "a": 33.43,
+     "b": 34.97,
+     "who": "Cassie",
+     "srcT": 25.59,
+     "f0": 235.3,
+     "own": 0.1917,
+     "other": {
+      "Jake": 0.1597
+     }
+    },
+    {
+     "a": 34.97,
+     "b": 36.0,
+     "who": "Cassie",
+     "srcT": 26.85,
+     "f0": 228.8,
+     "own": 0.3646,
+     "other": {
+      "Jake": 0.1591
+     }
+    },
+    {
+     "a": 36.0,
+     "b": 37.8,
+     "who": "Jake",
+     "srcT": 29.97,
+     "f0": 125.0,
+     "own": 0.5082,
+     "other": {
+      "Cassie": 0.0909
+     }
+    },
+    {
+     "a": 37.8,
+     "b": 39.29,
+     "who": "Cassie",
+     "srcT": 31.41,
+     "f0": 200.0,
+     "own": 0.374,
+     "other": {
+      "Jake": 0.1628
+     }
+    },
+    {
+     "a": 39.7,
+     "b": 41.91,
+     "who": "Cassie",
+     "srcT": 23.85,
+     "f0": 210.5,
+     "own": 0.4412,
+     "other": {
+      "Jake": 0.1547
+     }
+    },
+    {
+     "a": 41.91,
+     "b": 44.73,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 210.5,
+     "own": 0.2999,
+     "other": {
+      "Jake": 0.1472
+     }
+    },
+    {
+     "a": 44.73,
+     "b": 47.92,
+     "who": "Cassie",
+     "srcT": 39.09,
+     "f0": 222.2,
+     "own": 0.3244,
+     "other": {
+      "Jake": 0.1625
+     }
+    },
+    {
+     "a": 47.92,
+     "b": 50.35,
+     "who": "Cassie",
+     "srcT": 41.97,
+     "f0": 235.3,
+     "own": 0.3223,
+     "other": {
+      "Jake": 0.1527
+     }
+    },
+    {
+     "a": 50.35,
+     "b": 52.42,
+     "who": "Cassie",
+     "srcT": 39.87,
+     "f0": 235.3,
+     "own": 0.2523,
+     "other": {
+      "Jake": 0.1178
+     }
+    },
+    {
+     "a": 52.42,
+     "b": 54.37,
+     "who": "Cassie",
+     "srcT": 38.73,
+     "f0": 210.5,
+     "own": 0.2926,
+     "other": {
+      "Jake": 0.112
+     }
+    },
+    {
+     "a": 54.37,
+     "b": 56.56,
+     "who": "Cassie",
+     "srcT": 41.55,
+     "f0": 190.5,
+     "own": 0.3201,
+     "other": {
+      "Jake": 0.13
+     }
+    },
+    {
+     "a": 56.56,
+     "b": 59.61,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 210.5,
+     "own": 0.4068,
+     "other": {
+      "Jake": 0.2286
+     }
+    },
+    {
+     "a": 59.61,
+     "b": 60.94,
+     "who": "Cassie",
+     "srcT": 45.87,
+     "f0": 235.3,
+     "own": 0.3,
+     "other": {
+      "Jake": 0.1932
+     }
+    },
+    {
+     "a": 60.94,
+     "b": 62.27,
+     "who": "Cassie",
+     "srcT": 46.77,
+     "f0": 195.2,
+     "own": 0.2271,
+     "other": {
+      "Jake": 0.1192
+     }
+    },
+    {
+     "a": 63.26,
+     "b": 66.3,
+     "who": "Cassie",
+     "srcT": 50.25,
+     "f0": 190.5,
+     "own": 0.3187,
+     "other": {
+      "Jake": 0.2181
+     }
+    },
+    {
+     "a": 66.3,
+     "b": 68.61,
+     "who": "Cassie",
+     "srcT": 55.95,
+     "f0": 200.0,
+     "own": 0.1645,
+     "other": {
+      "Jake": 0.0624
+     }
+    },
+    {
+     "a": 69.04,
+     "b": 72.01,
+     "who": "Jake",
+     "srcT": 64.65,
+     "f0": 117.6,
+     "own": 0.4247,
+     "other": {
+      "Cassie": 0.1646
+     }
+    },
+    {
+     "a": 72.01,
+     "b": 75.04,
+     "who": "Jake",
+     "srcT": 66.51,
+     "f0": 142.9,
+     "own": 0.5041,
+     "other": {
+      "Cassie": 0.0914
+     }
+    },
+    {
+     "a": 75.04,
+     "b": 78.16,
+     "who": "Jake",
+     "srcT": 68.07,
+     "f0": 121.2,
+     "own": 0.4405,
+     "other": {
+      "Cassie": 0.0932
+     }
+    },
+    {
+     "a": 78.16,
+     "b": 81.04,
+     "who": "Jake",
+     "srcT": 66.51,
+     "f0": 125.0,
+     "own": 0.3653,
+     "other": {
+      "Cassie": 0.0817
+     }
+    },
+    {
+     "a": 81.04,
+     "b": 84.11,
+     "who": "Jake",
+     "srcT": 68.49,
+     "f0": 137.9,
+     "own": 0.4872,
+     "other": {
+      "Cassie": 0.1375
+     }
+    },
+    {
+     "a": 84.11,
+     "b": 87.38,
+     "who": "Jake",
+     "srcT": 70.05,
+     "f0": 119.4,
+     "own": 0.4753,
+     "other": {
+      "Cassie": 0.1064
+     }
+    },
+    {
+     "a": 87.76,
+     "b": 90.19,
+     "who": "Jake",
+     "srcT": 70.95,
+     "f0": 129.0,
+     "own": 0.4629,
+     "other": {
+      "Cassie": 0.1418
+     }
+    },
+    {
+     "a": 90.19,
+     "b": 92.12,
+     "who": "Jake",
+     "srcT": 70.95,
+     "f0": 129.2,
+     "own": 0.3818,
+     "other": {
+      "Cassie": 0.1114
+     }
+    },
+    {
+     "a": 93.15,
+     "b": 95.52,
+     "who": "Cassie",
+     "srcT": 82.53,
+     "f0": 210.5,
+     "own": 0.3935,
+     "other": {
+      "Jake": 0.1515
+     }
+    },
+    {
+     "a": 95.52,
+     "b": 97.31,
+     "who": "Cassie",
+     "srcT": 83.25,
+     "f0": 222.2,
+     "own": 0.2262,
+     "other": {
+      "Jake": 0.1875
+     }
+    },
+    {
+     "a": 97.71,
+     "b": 100.56,
+     "who": "Cassie",
+     "srcT": 89.13,
+     "f0": 200.0,
+     "own": 0.2932,
+     "other": {
+      "Jake": 0.1699
+     }
+    },
+    {
+     "a": 100.56,
+     "b": 102.88,
+     "who": "Cassie",
+     "srcT": 83.25,
+     "f0": 210.5,
+     "own": 0.2225,
+     "other": {
+      "Jake": 0.1567
+     }
+    },
+    {
+     "a": 103.97,
+     "b": 106.46,
+     "who": "Cassie",
+     "srcT": 96.93,
+     "f0": 222.2,
+     "own": 0.224,
+     "other": {
+      "Jake": 0.1882
+     }
+    },
+    {
+     "a": 106.46,
+     "b": 107.92,
+     "who": "Cassie",
+     "srcT": 91.17,
+     "f0": 205.3,
+     "own": 0.1847,
+     "other": {
+      "Jake": 0.2034
+     }
+    },
+    {
+     "a": 107.92,
+     "b": 108.97,
+     "who": "Jake",
+     "srcT": 99.69,
+     "f0": 121.2,
+     "own": 0.2582,
+     "other": {
+      "Cassie": 0.0651
+     }
+    },
+    {
+     "a": 108.97,
+     "b": 112.24,
+     "who": "Jake",
+     "srcT": 101.79,
+     "f0": 156.9,
+     "own": 0.3962,
+     "other": {
+      "Cassie": 0.1163
+     }
+    },
+    {
+     "a": 112.24,
+     "b": 113.64,
+     "who": "Jake",
+     "srcT": 104.31,
+     "f0": 166.7,
+     "own": 0.3184,
+     "other": {
+      "Cassie": 0.049
+     }
+    },
+    {
+     "a": 113.64,
+     "b": 116.39,
+     "who": "Jake",
+     "srcT": 106.05,
+     "f0": 137.9,
+     "own": 0.4928,
+     "other": {
+      "Cassie": 0.1594
+     }
+    },
+    {
+     "a": 116.39,
+     "b": 117.99,
+     "who": "Jake",
+     "srcT": 108.93,
+     "f0": 137.9,
+     "own": 0.3778,
+     "other": {
+      "Cassie": 0.0836
+     }
+    },
+    {
+     "a": 118.44,
+     "b": 120.57,
+     "who": "Jake",
+     "srcT": 104.31,
+     "f0": 166.7,
+     "own": 0.3427,
+     "other": {
+      "Cassie": 0.0602
+     }
+    },
+    {
+     "a": 120.57,
+     "b": 122.02,
+     "who": "Jake",
+     "srcT": 108.93,
+     "f0": 160.0,
+     "own": 0.3461,
+     "other": {
+      "Cassie": 0.1427
+     }
+    },
+    {
+     "a": 122.02,
+     "b": 124.01,
+     "who": "Jake",
+     "srcT": 107.73,
+     "f0": 111.1,
+     "own": 0.4475,
+     "other": {
+      "Cassie": 0.1302
+     }
+    },
+    {
+     "a": 124.01,
+     "b": 125.07,
+     "who": "Cassie",
+     "srcT": 115.64,
+     "f0": 200.0,
+     "own": 0.1598,
+     "other": {
+      "Jake": -0.0266
+     }
+    },
+    {
+     "a": 125.07,
+     "b": 127.45,
+     "who": "Jake",
+     "srcT": 110.31,
+     "f0": 142.9,
+     "own": 0.594,
+     "other": {
+      "Cassie": 0.113
+     }
+    },
+    {
+     "a": 127.45,
+     "b": 130.31,
+     "who": "Jake",
+     "srcT": 111.87,
+     "f0": 142.9,
+     "own": 0.4042,
+     "other": {
+      "Cassie": 0.1235
+     }
+    },
+    {
+     "a": 130.31,
+     "b": 133.61,
+     "who": "Jake",
+     "srcT": 114.51,
+     "f0": 117.6,
+     "own": 0.5219,
+     "other": {
+      "Cassie": 0.0626
+     }
+    },
+    {
+     "a": 133.61,
+     "b": 135.21,
+     "who": "Jake",
+     "srcT": 119.25,
+     "f0": 156.9,
+     "own": 0.3518,
+     "other": {
+      "Cassie": 0.0424
+     }
+    },
+    {
+     "a": 135.21,
+     "b": 137.12,
+     "who": "Jake",
+     "srcT": 125.37,
+     "f0": 121.2,
+     "own": 0.2705,
+     "other": {
+      "Cassie": 0.0493
+     }
+    },
+    {
+     "a": 137.12,
+     "b": 138.36,
+     "who": "Jake",
+     "srcT": 129.87,
+     "f0": 105.3,
+     "own": 0.2837,
+     "other": {
+      "Cassie": 0.0319
+     }
+    },
+    {
+     "a": 139.14,
+     "b": 142.22,
+     "who": "Jake",
+     "srcT": 132.51,
+     "f0": 121.2,
+     "own": 0.3875,
+     "other": {
+      "Cassie": 0.0397
+     }
+    },
+    {
+     "a": 142.54,
+     "b": 145.51,
+     "who": "Jake",
+     "srcT": 134.79,
+     "f0": 121.2,
+     "own": 0.4412,
+     "other": {
+      "Cassie": 0.0669
+     }
+    },
+    {
+     "a": 145.51,
+     "b": 147.46,
+     "who": "Jake",
+     "srcT": 126.21,
+     "f0": 121.2,
+     "own": 0.3253,
+     "other": {
+      "Cassie": -0.0322
+     }
+    },
+    {
+     "a": 147.46,
+     "b": 148.78,
+     "who": "Jake",
+     "srcT": 138.93,
+     "f0": 148.1,
+     "own": 0.3056,
+     "other": {
+      "Cassie": 0.0672
+     }
+    },
+    {
+     "a": 148.78,
+     "b": 151.54,
+     "who": "Cassie",
+     "srcT": 139.95,
+     "f0": 190.5,
+     "own": 0.2461,
+     "other": {
+      "Jake": 0.1168
+     }
+    },
+    {
+     "a": 151.54,
+     "b": 153.89,
+     "who": "Cassie",
+     "srcT": 144.81,
+     "f0": 210.5,
+     "own": 0.2486,
+     "other": {
+      "Jake": 0.1064
+     }
+    },
+    {
+     "a": 153.89,
+     "b": 157.49,
+     "who": "Cassie",
+     "srcT": 146.73,
+     "f0": 200.0,
+     "own": 0.3264,
+     "other": {
+      "Jake": 0.1503
+     }
+    },
+    {
+     "a": 157.49,
+     "b": 160.14,
+     "who": "Cassie",
+     "srcT": 150.57,
+     "f0": 222.2,
+     "own": 0.3216,
+     "other": {
+      "Jake": 0.1773
+     }
+    },
+    {
+     "a": 160.5,
+     "b": 162.41,
+     "who": "Cassie",
+     "srcT": 153.09,
+     "f0": 210.5,
+     "own": 0.223,
+     "other": {
+      "Jake": 0.1033
+     }
+    },
+    {
+     "a": 162.41,
+     "b": 165.87,
+     "who": "Cassie",
+     "srcT": 156.39,
+     "f0": 200.0,
+     "own": 0.2879,
+     "other": {
+      "Jake": 0.162
+     }
+    },
+    {
+     "a": 165.87,
+     "b": 168.29,
+     "who": "Cassie",
+     "srcT": 151.29,
+     "f0": 250.0,
+     "own": 0.2876,
+     "other": {
+      "Jake": 0.1208
+     }
+    },
+    {
+     "a": 168.29,
+     "b": 171.31,
+     "who": "Cassie",
+     "srcT": 158.07,
+     "f0": 222.2,
+     "own": 0.3721,
+     "other": {
+      "Jake": 0.2309
+     }
+    },
+    {
+     "a": 171.31,
+     "b": 172.8,
+     "who": "Cassie",
+     "srcT": 163.83,
+     "f0": 210.5,
+     "own": 0.342,
+     "other": {
+      "Jake": 0.1912
+     }
+    },
+    {
+     "a": 172.8,
+     "b": 175.1,
+     "who": "Cassie",
+     "srcT": 162.21,
+     "f0": 210.5,
+     "own": 0.3532,
+     "other": {
+      "Jake": 0.1467
+     }
+    },
+    {
+     "a": 175.16,
+     "b": 176.29,
+     "who": "Cassie",
+     "srcT": 171.39,
+     "f0": 235.3,
+     "own": 0.3248,
+     "other": {
+      "Jake": 0.1263
+     }
+    },
+    {
+     "a": 176.29,
+     "b": 178.43,
+     "who": "Cassie",
+     "srcT": 168.09,
+     "f0": 222.2,
+     "own": 0.3321,
+     "other": {
+      "Jake": 0.1383
+     }
+    },
+    {
+     "a": 178.43,
+     "b": 179.37,
+     "who": "Cassie",
+     "srcT": 175.77,
+     "f0": 242.6,
+     "own": 0.2586,
+     "other": {
+      "Jake": 0.0922
+     }
+    },
+    {
+     "a": 179.73,
+     "b": 180.57,
+     "who": "Cassie",
+     "srcT": 177.79,
+     "f0": 190.5,
+     "own": 0.167,
+     "other": {
+      "Jake": 0.1164
+     }
+    },
+    {
+     "a": 181.8,
+     "b": 184.23,
+     "who": "Jake",
+     "srcT": 178.53,
+     "f0": 129.0,
+     "own": 0.427,
+     "other": {
+      "Cassie": 0.0299
+     }
+    },
+    {
+     "a": 184.23,
+     "b": 186.4,
+     "who": "Jake",
+     "srcT": 180.75,
+     "f0": 137.9,
+     "own": 0.323,
+     "other": {
+      "Cassie": 0.0356
+     }
+    },
+    {
+     "a": 186.4,
+     "b": 188.75,
+     "who": "Jake",
+     "srcT": 182.49,
+     "f0": 140.4,
+     "own": 0.394,
+     "other": {
+      "Cassie": 0.1122
+     }
+    },
+    {
+     "a": 188.75,
+     "b": 191.08,
+     "who": "Jake",
+     "srcT": 179.61,
+     "f0": 125.0,
+     "own": 0.5959,
+     "other": {
+      "Cassie": 0.0504
+     }
+    },
+    {
+     "a": 192.23,
+     "b": 194.41,
+     "who": "Jake",
+     "srcT": 186.15,
+     "f0": 137.9,
+     "own": 0.3875,
+     "other": {
+      "Cassie": 0.0844
+     }
+    },
+    {
+     "a": 195.08,
+     "b": 197.22,
+     "who": "Cassie",
+     "srcT": 191.19,
+     "f0": 210.5,
+     "own": 0.3642,
+     "other": {
+      "Jake": 0.1487
+     }
+    },
+    {
+     "a": 197.22,
+     "b": 198.83,
+     "who": "Cassie",
+     "srcT": 192.15,
+     "f0": 210.5,
+     "own": 0.2659,
+     "other": {
+      "Jake": 0.1696
+     }
+    },
+    {
+     "a": 198.83,
+     "b": 199.92,
+     "who": "Cassie",
+     "srcT": 191.37,
+     "f0": 250.0,
+     "own": 0.2294,
+     "other": {
+      "Jake": 0.1441
+     }
+    },
+    {
+     "a": 199.92,
+     "b": 201.48,
+     "who": "Jake",
+     "srcT": 194.43,
+     "f0": 186.1,
+     "own": 0.3496,
+     "other": {
+      "Cassie": 0.1155
+     }
+    },
+    {
+     "a": 201.48,
+     "b": 203.99,
+     "who": "Jake",
+     "srcT": 195.33,
+     "f0": 121.2,
+     "own": 0.2948,
+     "other": {
+      "Cassie": 0.1306
+     }
+    },
+    {
+     "a": 203.99,
+     "b": 205.54,
+     "who": "Jake",
+     "srcT": 198.69,
+     "f0": 142.9,
+     "own": 0.2664,
+     "other": {
+      "Cassie": 0.0788
+     }
+    },
+    {
+     "a": 205.54,
+     "b": 208.89,
+     "who": "Jake",
+     "srcT": 199.05,
+     "f0": 121.2,
+     "own": 0.5419,
+     "other": {
+      "Cassie": 0.0888
+     }
+    },
+    {
+     "a": 209.96,
+     "b": 211.53,
+     "who": "Jake",
+     "srcT": 201.57,
+     "f0": 125.0,
+     "own": 0.3548,
+     "other": {
+      "Cassie": -0.0079
+     }
+    },
+    {
+     "a": 211.53,
+     "b": 215.3,
+     "who": "Cassie",
+     "srcT": 203.43,
+     "f0": 181.8,
+     "own": 0.4824,
+     "other": {
+      "Jake": 0.1344
+     }
+    },
+    {
+     "a": 215.3,
+     "b": 217.15,
+     "who": "Cassie",
+     "srcT": 203.67,
+     "f0": 190.5,
+     "own": 0.2808,
+     "other": {
+      "Jake": 0.2414
+     }
+    },
+    {
+     "a": 217.15,
+     "b": 220.0,
+     "who": "Cassie",
+     "srcT": 206.13,
+     "f0": 190.5,
+     "own": 0.3788,
+     "other": {
+      "Jake": 0.1191
+     }
+    },
+    {
+     "a": 220.0,
+     "b": 220.96,
+     "who": "Cassie",
+     "srcT": 205.65,
+     "f0": 181.8,
+     "own": 0.2496,
+     "other": {
+      "Jake": 0.1457
+     }
+    },
+    {
+     "a": 220.96,
+     "b": 223.19,
+     "who": "Cassie",
+     "srcT": 207.09,
+     "f0": 235.3,
+     "own": 0.2944,
+     "other": {
+      "Jake": 0.1774
+     }
+    },
+    {
+     "a": 223.19,
+     "b": 226.16,
+     "who": "Cassie",
+     "srcT": 206.67,
+     "f0": 200.0,
+     "own": 0.2618,
+     "other": {
+      "Jake": 0.1559
+     }
+    },
+    {
+     "a": 226.16,
+     "b": 228.32,
+     "who": "Cassie",
+     "srcT": 206.67,
+     "f0": 210.5,
+     "own": 0.3817,
+     "other": {
+      "Jake": 0.1557
+     }
+    },
+    {
+     "a": 229.06,
+     "b": 232.74,
+     "who": "Cassie",
+     "srcT": 210.21,
+     "f0": 200.0,
+     "own": 0.2644,
+     "other": {
+      "Jake": 0.1755
+     }
+    },
+    {
+     "a": 233.14,
+     "b": 235.59,
+     "who": "Cassie",
+     "srcT": 224.55,
+     "f0": 222.2,
+     "own": 0.3844,
+     "other": {
+      "Jake": 0.2242
+     }
+    },
+    {
+     "a": 235.99,
+     "b": 237.93,
+     "who": "Cassie",
+     "srcT": 229.17,
+     "f0": 200.0,
+     "own": 0.3086,
+     "other": {
+      "Jake": 0.1413
+     }
+    },
+    {
+     "a": 238.48,
+     "b": 241.14,
+     "who": "Cassie",
+     "srcT": 226.17,
+     "f0": 210.5,
+     "own": 0.2972,
+     "other": {
+      "Jake": 0.1451
+     }
+    },
+    {
+     "a": 241.14,
+     "b": 243.51,
+     "who": "Cassie",
+     "srcT": 237.75,
+     "f0": 200.0,
+     "own": 0.2238,
+     "other": {
+      "Jake": 0.1453
+     }
+    },
+    {
+     "a": 243.51,
+     "b": 244.75,
+     "who": "Cassie",
+     "srcT": 238.95,
+     "f0": 190.5,
+     "own": 0.3158,
+     "other": {
+      "Jake": 0.1509
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 250,
+     "promptTokens": 6250,
+     "responseTokens": 6250,
+     "estUsdPaid": 0.153125,
+     "estUsdPerMinPaid": 0.03657,
+     "estUsdPerHourPaid": 2.1945
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.02,
+    "bestLagSec": 3.2,
+    "headToVoiceP50Sec": 1.215,
+    "headToVoiceP95Sec": 2.158,
+    "endToVoiceP50Sec": -5.727,
+    "endToVoiceP95Sec": -0.144,
+    "driftSec": -4.78,
+    "tailOverrunSec": 5.75,
+    "nMatched": 22
+   },
+   "quality": {
+    "activeSec": 188.2,
+    "dbfsMedian": -19.3,
+    "dbfsStdev": 1.91,
+    "clipPpm": 0.0,
+    "microGaps": 149
+   },
+   "voiceAll": {
+    "segments": 22,
+    "ownCos": 0.1467,
+    "wrongShare": 0.5,
+    "dubBetweenCos": 0.9638,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 22,
+     "sameSideShare": 0.545
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 11,
+      "ownCos": 0.1642,
+      "f0MedianHz": 173.9
+     },
+     "Jake": {
+      "n": 11,
+      "ownCos": 0.1291,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 18,
+    "ownCos": 0.1475,
+    "wrongShare": 0.556,
+    "dubBetweenCos": 0.9584,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 18,
+     "sameSideShare": 0.556
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 9,
+      "ownCos": 0.156,
+      "f0MedianHz": 173.9
+     },
+     "Jake": {
+      "n": 9,
+      "ownCos": 0.1391,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1433
+    },
+    "confidence_mean": 0.975,
+    "chars": 1843
+   },
+   "rows": [
+    {
+     "a": 3.89,
+     "b": 9.89,
+     "who": "Cassie",
+     "srcT": 0.69,
+     "f0": 210.5,
+     "own": 0.2099,
+     "other": {
+      "Jake": 0.0772
+     }
+    },
+    {
+     "a": 10.07,
+     "b": 24.05,
+     "who": "Jake",
+     "srcT": 6.87,
+     "f0": 190.5,
+     "own": 0.1094,
+     "other": {
+      "Cassie": 0.224
+     }
+    },
+    {
+     "a": 24.23,
+     "b": 29.21,
+     "who": "Cassie",
+     "srcT": 21.03,
+     "f0": 181.8,
+     "own": 0.193,
+     "other": {
+      "Jake": 0.1024
+     }
+    },
+    {
+     "a": 30.05,
+     "b": 33.11,
+     "who": "Cassie",
+     "srcT": 26.85,
+     "f0": 173.9,
+     "own": 0.1244,
+     "other": {
+      "Jake": 0.1113
+     }
+    },
+    {
+     "a": 33.17,
+     "b": 34.43,
+     "who": "Jake",
+     "srcT": 29.97,
+     "f0": 222.2,
+     "own": 0.0586,
+     "other": {
+      "Cassie": 0.0551
+     }
+    },
+    {
+     "a": 37.01,
+     "b": 66.77,
+     "who": "Cassie",
+     "srcT": 33.81,
+     "f0": 181.8,
+     "own": 0.269,
+     "other": {
+      "Jake": 0.1142
+     }
+    },
+    {
+     "a": 67.25,
+     "b": 80.51,
+     "who": "Jake",
+     "srcT": 64.05,
+     "f0": 173.9,
+     "own": 0.1387,
+     "other": {
+      "Cassie": 0.2725
+     }
+    },
+    {
+     "a": 81.29,
+     "b": 84.65,
+     "who": "Jake",
+     "srcT": 78.09,
+     "f0": 166.7,
+     "own": 0.0964,
+     "other": {
+      "Cassie": 0.173
+     }
+    },
+    {
+     "a": 85.31,
+     "b": 96.59,
+     "who": "Cassie",
+     "srcT": 82.11,
+     "f0": 173.9,
+     "own": 0.1622,
+     "other": {
+      "Jake": 0.1285
+     }
+    },
+    {
+     "a": 97.19,
+     "b": 98.51,
+     "who": "Jake",
+     "srcT": 93.99,
+     "f0": 148.1,
+     "own": 0.0714,
+     "other": {
+      "Cassie": 0.2187
+     }
+    },
+    {
+     "a": 99.47,
+     "b": 102.05,
+     "who": "Cassie",
+     "srcT": 96.27,
+     "f0": 181.8,
+     "own": 0.2681,
+     "other": {
+      "Jake": 0.1235
+     }
+    },
+    {
+     "a": 102.89,
+     "b": 118.79,
+     "who": "Jake",
+     "srcT": 99.69,
+     "f0": 173.9,
+     "own": 0.1137,
+     "other": {
+      "Cassie": 0.265
+     }
+    },
+    {
+     "a": 119.33,
+     "b": 132.59,
+     "who": "Jake",
+     "srcT": 116.13,
+     "f0": 173.9,
+     "own": 0.1613,
+     "other": {
+      "Cassie": 0.2066
+     }
+    },
+    {
+     "a": 132.71,
+     "b": 134.63,
+     "who": "Jake",
+     "srcT": 129.51,
+     "f0": 160.0,
+     "own": 0.2029,
+     "other": {
+      "Cassie": 0.1507
+     }
+    },
+    {
+     "a": 135.71,
+     "b": 142.85,
+     "who": "Jake",
+     "srcT": 132.51,
+     "f0": 160.0,
+     "own": 0.1753,
+     "other": {
+      "Cassie": 0.1166
+     }
+    },
+    {
+     "a": 143.03,
+     "b": 173.03,
+     "who": "Cassie",
+     "srcT": 139.83,
+     "f0": 160.0,
+     "own": 0.0796,
+     "other": {
+      "Jake": 0.1373
+     }
+    },
+    {
+     "a": 174.59,
+     "b": 179.39,
+     "who": "Cassie",
+     "srcT": 171.39,
+     "f0": 160.0,
+     "own": 0.0325,
+     "other": {
+      "Jake": 0.0761
+     }
+    },
+    {
+     "a": 181.25,
+     "b": 191.75,
+     "who": "Jake",
+     "srcT": 178.05,
+     "f0": 160.0,
+     "own": 0.1295,
+     "other": {
+      "Cassie": 0.1708
+     }
+    },
+    {
+     "a": 194.33,
+     "b": 197.45,
+     "who": "Cassie",
+     "srcT": 191.13,
+     "f0": 210.5,
+     "own": 0.1682,
+     "other": {
+      "Jake": 0.0833
+     }
+    },
+    {
+     "a": 200.09,
+     "b": 205.91,
+     "who": "Jake",
+     "srcT": 196.89,
+     "f0": 166.7,
+     "own": 0.1629,
+     "other": {
+      "Cassie": 0.2085
+     }
+    },
+    {
+     "a": 206.63,
+     "b": 226.37,
+     "who": "Cassie",
+     "srcT": 203.43,
+     "f0": 148.1,
+     "own": 0.1455,
+     "other": {
+      "Jake": 0.1623
+     }
+    },
+    {
+     "a": 227.75,
+     "b": 242.75,
+     "who": "Cassie",
+     "srcT": 224.55,
+     "f0": 166.7,
+     "own": 0.1542,
+     "other": {
+      "Jake": 0.1531
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 4.72,
+    "bestLagSec": 3.3,
+    "headToVoiceP50Sec": 5.602,
+    "headToVoiceP95Sec": 11.683,
+    "endToVoiceP50Sec": -1.278,
+    "endToVoiceP95Sec": 7.159,
+    "driftSec": -0.44,
+    "tailOverrunSec": 3.67,
+    "nMatched": 21
+   },
+   "quality": {
+    "activeSec": 165.05,
+    "dbfsMedian": -30.9,
+    "dbfsStdev": 5.39,
+    "clipPpm": 0.0,
+    "microGaps": 147
+   },
+   "voiceAll": {
+    "segments": 22,
+    "ownCos": 0.1389,
+    "wrongShare": 0.273,
+    "dubBetweenCos": 0.6223,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 21,
+     "sameSideShare": 0.571
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 11,
+      "ownCos": 0.1231,
+      "f0MedianHz": 216.3
+     },
+     "Jake": {
+      "n": 11,
+      "ownCos": 0.1547,
+      "f0MedianHz": 173.9
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 18,
+    "ownCos": 0.1547,
+    "wrongShare": 0.222,
+    "dubBetweenCos": 0.5881,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 17,
+     "sameSideShare": 0.588
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 9,
+      "ownCos": 0.1377,
+      "f0MedianHz": 216.3
+     },
+     "Jake": {
+      "n": 9,
+      "ownCos": 0.1717,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1304,
+     "en": 4
+    },
+    "confidence_mean": 0.961,
+    "chars": 1704
+   },
+   "rows": [
+    {
+     "a": 3.99,
+     "b": 9.99,
+     "who": "Cassie",
+     "srcT": 0.69,
+     "f0": 222.2,
+     "own": 0.0923,
+     "other": {
+      "Jake": 0.0722
+     }
+    },
+    {
+     "a": 10.17,
+     "b": 24.15,
+     "who": "Jake",
+     "srcT": 6.87,
+     "f0": 186.1,
+     "own": 0.1954,
+     "other": {
+      "Cassie": 0.1453
+     }
+    },
+    {
+     "a": 24.33,
+     "b": 29.31,
+     "who": "Cassie",
+     "srcT": 21.03,
+     "f0": 210.5,
+     "own": 0.0219,
+     "other": {
+      "Jake": 0.0713
+     }
+    },
+    {
+     "a": 30.15,
+     "b": 33.21,
+     "who": "Cassie",
+     "srcT": 26.85,
+     "f0": null,
+     "own": -0.1297,
+     "other": {
+      "Jake": -0.1219
+     }
+    },
+    {
+     "a": 33.27,
+     "b": 34.53,
+     "who": "Jake",
+     "srcT": 29.97,
+     "f0": 250.0,
+     "own": -0.0384,
+     "other": {
+      "Cassie": 0.1338
+     }
+    },
+    {
+     "a": 37.11,
+     "b": 66.87,
+     "who": "Cassie",
+     "srcT": 33.81,
+     "f0": 222.2,
+     "own": 0.1589,
+     "other": {
+      "Jake": 0.0873
+     }
+    },
+    {
+     "a": 67.35,
+     "b": 80.61,
+     "who": "Jake",
+     "srcT": 64.05,
+     "f0": 190.5,
+     "own": 0.2021,
+     "other": {
+      "Cassie": 0.0722
+     }
+    },
+    {
+     "a": 81.39,
+     "b": 84.75,
+     "who": "Jake",
+     "srcT": 78.09,
+     "f0": 166.7,
+     "own": 0.1626,
+     "other": {
+      "Cassie": 0.0566
+     }
+    },
+    {
+     "a": 85.41,
+     "b": 96.69,
+     "who": "Cassie",
+     "srcT": 82.11,
+     "f0": 210.5,
+     "own": 0.0455,
+     "other": {
+      "Jake": 0.0933
+     }
+    },
+    {
+     "a": 97.29,
+     "b": 98.61,
+     "who": "Jake",
+     "srcT": 93.99,
+     "f0": 266.7,
+     "own": -0.0152,
+     "other": {
+      "Cassie": -0.0007
+     }
+    },
+    {
+     "a": 99.57,
+     "b": 102.15,
+     "who": "Cassie",
+     "srcT": 96.27,
+     "f0": 210.5,
+     "own": 0.3815,
+     "other": {
+      "Jake": 0.1921
+     }
+    },
+    {
+     "a": 102.99,
+     "b": 118.89,
+     "who": "Jake",
+     "srcT": 99.69,
+     "f0": 166.7,
+     "own": 0.2042,
+     "other": {
+      "Cassie": 0.0646
+     }
+    },
+    {
+     "a": 119.43,
+     "b": 132.69,
+     "who": "Jake",
+     "srcT": 116.13,
+     "f0": 181.8,
+     "own": 0.1835,
+     "other": {
+      "Cassie": 0.0728
+     }
+    },
+    {
+     "a": 132.81,
+     "b": 134.73,
+     "who": "Jake",
+     "srcT": 129.51,
+     "f0": 142.9,
+     "own": 0.2438,
+     "other": {
+      "Cassie": 0.1999
+     }
+    },
+    {
+     "a": 135.81,
+     "b": 142.95,
+     "who": "Jake",
+     "srcT": 132.51,
+     "f0": 153.8,
+     "own": 0.1806,
+     "other": {
+      "Cassie": 0.0476
+     }
+    },
+    {
+     "a": 143.13,
+     "b": 173.13,
+     "who": "Cassie",
+     "srcT": 139.83,
+     "f0": 222.2,
+     "own": 0.1905,
+     "other": {
+      "Jake": 0.1264
+     }
+    },
+    {
+     "a": 174.69,
+     "b": 179.49,
+     "who": "Cassie",
+     "srcT": 171.39,
+     "f0": 235.3,
+     "own": 0.1391,
+     "other": {
+      "Jake": 0.0472
+     }
+    },
+    {
+     "a": 181.35,
+     "b": 191.85,
+     "who": "Jake",
+     "srcT": 178.05,
+     "f0": 166.7,
+     "own": 0.1958,
+     "other": {
+      "Cassie": 0.1239
+     }
+    },
+    {
+     "a": 194.43,
+     "b": 197.55,
+     "who": "Cassie",
+     "srcT": 191.13,
+     "f0": 222.2,
+     "own": 0.204,
+     "other": {
+      "Jake": 0.1381
+     }
+    },
+    {
+     "a": 200.19,
+     "b": 206.01,
+     "who": "Jake",
+     "srcT": 196.89,
+     "f0": 173.9,
+     "own": 0.1875,
+     "other": {
+      "Cassie": 0.0817
+     }
+    },
+    {
+     "a": 206.73,
+     "b": 226.47,
+     "who": "Cassie",
+     "srcT": 203.43,
+     "f0": 210.5,
+     "own": 0.1413,
+     "other": {
+      "Jake": 0.1063
+     }
+    },
+    {
+     "a": 227.85,
+     "b": 242.85,
+     "who": "Cassie",
+     "srcT": 224.55,
+     "f0": 210.5,
+     "own": 0.1083,
+     "other": {
+      "Jake": 0.1167
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 244152,
+     "total_tokens": 7475,
+     "input_tokens": 2092,
+     "output_tokens": 5383,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 2044
+     },
+     "output_tokens_details": {
+      "text_tokens": 1286,
+      "audio_tokens": 4097
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 4.68,
+    "bestLagSec": 2.3,
+    "headToVoiceP50Sec": 82.324,
+    "headToVoiceP95Sec": 194.898,
+    "endToVoiceP50Sec": 0.962,
+    "endToVoiceP95Sec": 17.321,
+    "driftSec": null,
+    "tailOverrunSec": 94.17,
+    "nMatched": 15
+   },
+   "quality": {
+    "activeSec": 205.55,
+    "dbfsMedian": -27.7,
+    "dbfsStdev": 2.01,
+    "clipPpm": 0.0,
+    "microGaps": 140
+   },
+   "voiceAll": {
+    "segments": 107,
+    "ownCos": 0.3032,
+    "wrongShare": 0.056,
+    "dubBetweenCos": 0.4141,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 107,
+     "sameSideShare": 0.841
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 60,
+      "ownCos": 0.3135,
+      "f0MedianHz": 210.5
+     },
+     "Jake": {
+      "n": 47,
+      "ownCos": 0.2901,
+      "f0MedianHz": 148.1
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 55,
+    "ownCos": 0.3081,
+    "wrongShare": 0.055,
+    "dubBetweenCos": 0.2948,
+    "pitch": {
+     "midHz": 164.5,
+     "judged": 55,
+     "sameSideShare": 0.927
+    },
+    "perPerson": {
+     "Cassie": {
+      "n": 53,
+      "ownCos": 0.3108,
+      "f0MedianHz": 210.5
+     },
+     "Jake": {
+      "n": 2,
+      "ownCos": 0.2368,
+      "f0MedianHz": 180.0
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1568
+    },
+    "confidence_mean": 0.984,
+    "chars": 1976
+   },
+   "rows": [
+    {
+     "a": 6.25,
+     "b": 9.65,
+     "who": "Cassie",
+     "srcT": 1.95,
+     "f0": 210.5,
+     "own": 0.2407,
+     "other": {
+      "Jake": 0.1545
+     }
+    },
+    {
+     "a": 11.2,
+     "b": 12.05,
+     "who": "Cassie",
+     "srcT": 1.95,
+     "f0": 200.0,
+     "own": 0.1872,
+     "other": {
+      "Jake": 0.1499
+     }
+    },
+    {
+     "a": 12.5,
+     "b": 13.35,
+     "who": "Jake",
+     "srcT": 6.87,
+     "f0": 133.3,
+     "own": 0.2467,
+     "other": {
+      "Cassie": 0.0042
+     }
+    },
+    {
+     "a": 17.4,
+     "b": 19.85,
+     "who": "Jake",
+     "srcT": 6.87,
+     "f0": 190.5,
+     "own": 0.3815,
+     "other": {
+      "Cassie": 0.0862
+     }
+    },
+    {
+     "a": 23.1,
+     "b": 24.65,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 148.1,
+     "own": 0.1944,
+     "other": {
+      "Cassie": -0.0226
+     }
+    },
+    {
+     "a": 26.95,
+     "b": 28.2,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 148.1,
+     "own": 0.2977,
+     "other": {
+      "Cassie": 0.1591
+     }
+    },
+    {
+     "a": 30.7,
+     "b": 31.9,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 160.0,
+     "own": 0.2928,
+     "other": {
+      "Cassie": 0.102
+     }
+    },
+    {
+     "a": 34.65,
+     "b": 35.7,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 190.5,
+     "own": 0.259,
+     "other": {
+      "Cassie": 0.0192
+     }
+    },
+    {
+     "a": 36.9,
+     "b": 37.9,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 190.5,
+     "own": 0.2614,
+     "other": {
+      "Cassie": 0.0238
+     }
+    },
+    {
+     "a": 38.6,
+     "b": 40.15,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 133.3,
+     "own": 0.2731,
+     "other": {
+      "Cassie": 0.0172
+     }
+    },
+    {
+     "a": 41.5,
+     "b": 43.15,
+     "who": "Jake",
+     "srcT": 10.59,
+     "f0": 190.5,
+     "own": 0.3633,
+     "other": {
+      "Cassie": 0.0742
+     }
+    },
+    {
+     "a": 46.0,
+     "b": 48.75,
+     "who": "Cassie",
+     "srcT": 3.33,
+     "f0": 210.5,
+     "own": 0.668,
+     "other": {
+      "Jake": 0.2544
+     }
+    },
+    {
+     "a": 49.3,
+     "b": 50.5,
+     "who": "Cassie",
+     "srcT": 3.33,
+     "f0": 173.9,
+     "own": 0.3907,
+     "other": {
+      "Jake": 0.0911
+     }
+    },
+    {
+     "a": 51.9,
+     "b": 53.1,
+     "who": "Cassie",
+     "srcT": 3.33,
+     "f0": 250.0,
+     "own": 0.3743,
+     "other": {
+      "Jake": 0.2429
+     }
+    },
+    {
+     "a": 54.0,
+     "b": 55.2,
+     "who": "Cassie",
+     "srcT": 3.33,
+     "f0": 200.0,
+     "own": 0.4118,
+     "other": {
+      "Jake": 0.1366
+     }
+    },
+    {
+     "a": 55.95,
+     "b": 58.0,
+     "who": "Cassie",
+     "srcT": 3.33,
+     "f0": 137.9,
+     "own": 0.065,
+     "other": {
+      "Jake": 0.4787
+     }
+    },
+    {
+     "a": 58.45,
+     "b": 59.55,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 195.2,
+     "own": 0.2576,
+     "other": {
+      "Jake": 0.1278
+     }
+    },
+    {
+     "a": 59.95,
+     "b": 61.75,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 235.3,
+     "own": 0.31,
+     "other": {
+      "Jake": 0.1372
+     }
+    },
+    {
+     "a": 62.55,
+     "b": 65.05,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 222.2,
+     "own": 0.4161,
+     "other": {
+      "Jake": 0.163
+     }
+    },
+    {
+     "a": 65.7,
+     "b": 67.9,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 222.2,
+     "own": 0.3749,
+     "other": {
+      "Jake": 0.1646
+     }
+    },
+    {
+     "a": 69.6,
+     "b": 72.05,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 250.0,
+     "own": 0.409,
+     "other": {
+      "Jake": 0.2388
+     }
+    },
+    {
+     "a": 72.9,
+     "b": 75.0,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 250.0,
+     "own": 0.2264,
+     "other": {
+      "Jake": 0.1991
+     }
+    },
+    {
+     "a": 75.5,
+     "b": 77.35,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 210.5,
+     "own": 0.2969,
+     "other": {
+      "Jake": 0.162
+     }
+    },
+    {
+     "a": 78.8,
+     "b": 82.05,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 210.5,
+     "own": 0.2925,
+     "other": {
+      "Jake": 0.1844
+     }
+    },
+    {
+     "a": 83.5,
+     "b": 86.0,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 235.3,
+     "own": 0.2268,
+     "other": {
+      "Jake": 0.1676
+     }
+    },
+    {
+     "a": 86.4,
+     "b": 87.5,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 235.3,
+     "own": 0.2132,
+     "other": {
+      "Jake": 0.2097
+     }
+    },
+    {
+     "a": 88.2,
+     "b": 89.15,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 222.2,
+     "own": 0.2486,
+     "other": {
+      "Jake": 0.2019
+     }
+    },
+    {
+     "a": 90.65,
+     "b": 93.0,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 250.0,
+     "own": 0.3146,
+     "other": {
+      "Jake": 0.2515
+     }
+    },
+    {
+     "a": 93.45,
+     "b": 95.05,
+     "who": "Cassie",
+     "srcT": 31.77,
+     "f0": 222.2,
+     "own": 0.288,
+     "other": {
+      "Jake": 0.2072
+     }
+    },
+    {
+     "a": 97.0,
+     "b": 99.4,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 148.1,
+     "own": 0.5153,
+     "other": {
+      "Cassie": 0.1487
+     }
+    },
+    {
+     "a": 99.85,
+     "b": 100.75,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 160.0,
+     "own": 0.2563,
+     "other": {
+      "Cassie": -0.0231
+     }
+    },
+    {
+     "a": 101.35,
+     "b": 102.25,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 119.4,
+     "own": 0.3265,
+     "other": {
+      "Cassie": 0.0162
+     }
+    },
+    {
+     "a": 103.6,
+     "b": 105.75,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 142.9,
+     "own": 0.4105,
+     "other": {
+      "Cassie": 0.0621
+     }
+    },
+    {
+     "a": 106.7,
+     "b": 109.35,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 137.9,
+     "own": 0.3946,
+     "other": {
+      "Cassie": 0.0658
+     }
+    },
+    {
+     "a": 112.65,
+     "b": 113.5,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 205.3,
+     "own": 0.2641,
+     "other": {
+      "Cassie": 0.0122
+     }
+    },
+    {
+     "a": 114.55,
+     "b": 118.3,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 151.0,
+     "own": 0.4266,
+     "other": {
+      "Cassie": 0.0333
+     }
+    },
+    {
+     "a": 120.9,
+     "b": 122.8,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 133.3,
+     "own": 0.3081,
+     "other": {
+      "Cassie": -0.0193
+     }
+    },
+    {
+     "a": 123.85,
+     "b": 124.8,
+     "who": "Jake",
+     "srcT": 15.33,
+     "f0": 222.2,
+     "own": 0.2683,
+     "other": {
+      "Cassie": 0.1591
+     }
+    },
+    {
+     "a": 125.3,
+     "b": 127.25,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 148.1,
+     "own": 0.3611,
+     "other": {
+      "Cassie": 0.201
+     }
+    },
+    {
+     "a": 127.65,
+     "b": 130.3,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 148.4,
+     "own": 0.3166,
+     "other": {
+      "Cassie": 0.0606
+     }
+    },
+    {
+     "a": 130.75,
+     "b": 132.1,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 210.5,
+     "own": 0.1323,
+     "other": {
+      "Cassie": 0.3905
+     }
+    },
+    {
+     "a": 133.8,
+     "b": 138.35,
+     "who": "Cassie",
+     "srcT": 41.97,
+     "f0": 235.3,
+     "own": 0.3974,
+     "other": {
+      "Jake": 0.1201
+     }
+    },
+    {
+     "a": 142.4,
+     "b": 145.45,
+     "who": "Cassie",
+     "srcT": 41.97,
+     "f0": 266.7,
+     "own": 0.2402,
+     "other": {
+      "Jake": 0.1201
+     }
+    },
+    {
+     "a": 145.85,
+     "b": 147.5,
+     "who": "Cassie",
+     "srcT": 47.91,
+     "f0": 200.0,
+     "own": 0.3912,
+     "other": {
+      "Jake": 0.1912
+     }
+    },
+    {
+     "a": 147.9,
+     "b": 149.35,
+     "who": "Cassie",
+     "srcT": 47.91,
+     "f0": 210.5,
+     "own": 0.3592,
+     "other": {
+      "Jake": 0.1205
+     }
+    },
+    {
+     "a": 150.4,
+     "b": 151.6,
+     "who": "Cassie",
+     "srcT": 47.91,
+     "f0": 210.5,
+     "own": 0.3465,
+     "other": {
+      "Jake": 0.2104
+     }
+    },
+    {
+     "a": 152.1,
+     "b": 152.95,
+     "who": "Cassie",
+     "srcT": 47.91,
+     "f0": 108.1,
+     "own": 0.123,
+     "other": {
+      "Jake": 0.1234
+     }
+    },
+    {
+     "a": 153.5,
+     "b": 154.45,
+     "who": "Cassie",
+     "srcT": 45.33,
+     "f0": 222.2,
+     "own": 0.0155,
+     "other": {
+      "Jake": 0.236
+     }
+    },
+    {
+     "a": 154.75,
+     "b": 155.85,
+     "who": "Cassie",
+     "srcT": 45.33,
+     "f0": 123.1,
+     "own": 0.2163,
+     "other": {
+      "Jake": 0.1847
+     }
+    },
+    {
+     "a": 156.25,
+     "b": 157.2,
+     "who": "Jake",
+     "srcT": 20.07,
+     "f0": 102.6,
+     "own": 0.3961,
+     "other": {
+      "Cassie": 0.087
+     }
+    },
+    {
+     "a": 157.65,
+     "b": 159.15,
+     "who": "Jake",
+     "srcT": 20.07,
+     "f0": 102.6,
+     "own": 0.25,
+     "other": {
+      "Cassie": 0.0421
+     }
+    },
+    {
+     "a": 159.6,
+     "b": 162.4,
+     "who": "Jake",
+     "srcT": 16.89,
+     "f0": 166.7,
+     "own": 0.3303,
+     "other": {
+      "Cassie": 0.1053
+     }
+    },
+    {
+     "a": 163.25,
+     "b": 164.55,
+     "who": "Jake",
+     "srcT": 16.89,
+     "f0": 121.2,
+     "own": 0.3096,
+     "other": {
+      "Cassie": 0.0989
+     }
+    },
+    {
+     "a": 165.5,
+     "b": 167.2,
+     "who": "Jake",
+     "srcT": 16.89,
+     "f0": 105.3,
+     "own": 0.2672,
+     "other": {
+      "Cassie": 0.0154
+     }
+    },
+    {
+     "a": 168.15,
+     "b": 169.25,
+     "who": "Jake",
+     "srcT": 16.89,
+     "f0": 142.9,
+     "own": 0.3038,
+     "other": {
+      "Cassie": 0.0531
+     }
+    },
+    {
+     "a": 169.65,
+     "b": 171.35,
+     "who": "Jake",
+     "srcT": 16.89,
+     "f0": 166.7,
+     "own": 0.263,
+     "other": {
+      "Cassie": 0.1069
+     }
+    },
+    {
+     "a": 172.1,
+     "b": 174.3,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 114.3,
+     "own": 0.2606,
+     "other": {
+      "Cassie": 0.0901
+     }
+    },
+    {
+     "a": 174.7,
+     "b": 175.8,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 129.0,
+     "own": 0.246,
+     "other": {
+      "Cassie": 0.0782
+     }
+    },
+    {
+     "a": 176.2,
+     "b": 178.15,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 170.3,
+     "own": 0.3337,
+     "other": {
+      "Cassie": 0.1255
+     }
+    },
+    {
+     "a": 178.55,
+     "b": 181.55,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 111.1,
+     "own": 0.2887,
+     "other": {
+      "Cassie": 0.1281
+     }
+    },
+    {
+     "a": 183.1,
+     "b": 184.8,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 129.0,
+     "own": 0.2765,
+     "other": {
+      "Cassie": 0.0897
+     }
+    },
+    {
+     "a": 186.35,
+     "b": 187.35,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 137.9,
+     "own": 0.2557,
+     "other": {
+      "Cassie": -0.0205
+     }
+    },
+    {
+     "a": 187.85,
+     "b": 188.85,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 119.4,
+     "own": 0.1967,
+     "other": {
+      "Cassie": 0.0147
+     }
+    },
+    {
+     "a": 190.1,
+     "b": 193.45,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 129.0,
+     "own": 0.2714,
+     "other": {
+      "Cassie": 0.0684
+     }
+    },
+    {
+     "a": 194.95,
+     "b": 196.95,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 153.8,
+     "own": 0.2804,
+     "other": {
+      "Cassie": 0.0589
+     }
+    },
+    {
+     "a": 197.35,
+     "b": 199.3,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 114.3,
+     "own": 0.2865,
+     "other": {
+      "Cassie": 0.0384
+     }
+    },
+    {
+     "a": 199.9,
+     "b": 200.85,
+     "who": "Jake",
+     "srcT": 15.63,
+     "f0": 195.2,
+     "own": 0.1895,
+     "other": {
+      "Cassie": 0.1388
+     }
+    },
+    {
+     "a": 202.2,
+     "b": 205.8,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 190.5,
+     "own": 0.4947,
+     "other": {
+      "Jake": 0.1924
+     }
+    },
+    {
+     "a": 206.55,
+     "b": 210.0,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 210.5,
+     "own": 0.3695,
+     "other": {
+      "Jake": 0.1098
+     }
+    },
+    {
+     "a": 210.8,
+     "b": 211.75,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 242.6,
+     "own": 0.3027,
+     "other": {
+      "Jake": 0.064
+     }
+    },
+    {
+     "a": 212.1,
+     "b": 214.4,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 210.5,
+     "own": 0.3666,
+     "other": {
+      "Jake": 0.11
+     }
+    },
+    {
+     "a": 215.25,
+     "b": 217.1,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 210.5,
+     "own": 0.2874,
+     "other": {
+      "Jake": 0.1348
+     }
+    },
+    {
+     "a": 217.85,
+     "b": 219.55,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 235.3,
+     "own": 0.2042,
+     "other": {
+      "Jake": 0.1438
+     }
+    },
+    {
+     "a": 221.2,
+     "b": 222.05,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 235.3,
+     "own": 0.1884,
+     "other": {
+      "Jake": 0.1275
+     }
+    },
+    {
+     "a": 222.55,
+     "b": 225.75,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 210.5,
+     "own": 0.2881,
+     "other": {
+      "Jake": 0.1603
+     }
+    },
+    {
+     "a": 227.45,
+     "b": 229.6,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 222.2,
+     "own": 0.2655,
+     "other": {
+      "Jake": 0.0645
+     }
+    },
+    {
+     "a": 231.5,
+     "b": 235.45,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 222.2,
+     "own": 0.2899,
+     "other": {
+      "Jake": 0.1154
+     }
+    },
+    {
+     "a": 236.3,
+     "b": 238.55,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 200.0,
+     "own": 0.3275,
+     "other": {
+      "Jake": 0.1652
+     }
+    },
+    {
+     "a": 239.55,
+     "b": 240.85,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 266.7,
+     "own": 0.2498,
+     "other": {
+      "Jake": 0.1034
+     }
+    },
+    {
+     "a": 242.75,
+     "b": 243.65,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 222.2,
+     "own": 0.2475,
+     "other": {
+      "Jake": 0.1137
+     }
+    },
+    {
+     "a": 244.15,
+     "b": 245.45,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 200.0,
+     "own": 0.2848,
+     "other": {
+      "Jake": 0.1336
+     }
+    },
+    {
+     "a": 245.95,
+     "b": 247.1,
+     "who": "Cassie",
+     "srcT": 33.93,
+     "f0": 216.4,
+     "own": 0.2287,
+     "other": {
+      "Jake": 0.113
+     }
+    },
+    {
+     "a": 249.95,
+     "b": 252.75,
+     "who": "Jake",
+     "srcT": 64.53,
+     "f0": 160.0,
+     "own": 0.3628,
+     "other": {
+      "Cassie": 0.1208
+     }
+    },
+    {
+     "a": 253.45,
+     "b": 254.55,
+     "who": "Jake",
+     "srcT": 64.53,
+     "f0": 200.0,
+     "own": 0.1107,
+     "other": {
+      "Cassie": -0.0043
+     }
+    },
+    {
+     "a": 256.9,
+     "b": 260.6,
+     "who": "Jake",
+     "srcT": 14.37,
+     "f0": 142.9,
+     "own": 0.3583,
+     "other": {
+      "Cassie": 0.1074
+     }
+    },
+    {
+     "a": 262.7,
+     "b": 264.5,
+     "who": "Jake",
+     "srcT": 14.37,
+     "f0": 153.8,
+     "own": 0.223,
+     "other": {
+      "Cassie": 0.1353
+     }
+    },
+    {
+     "a": 265.75,
+     "b": 267.6,
+     "who": "Jake",
+     "srcT": 14.37,
+     "f0": 222.2,
+     "own": 0.0501,
+     "other": {
+      "Cassie": 0.4292
+     }
+    },
+    {
+     "a": 268.55,
+     "b": 270.15,
+     "who": "Cassie",
+     "srcT": 38.19,
+     "f0": 222.2,
+     "own": 0.3552,
+     "other": {
+      "Jake": 0.1376
+     }
+    },
+    {
+     "a": 271.95,
+     "b": 273.8,
+     "who": "Cassie",
+     "srcT": 38.19,
+     "f0": 137.9,
+     "own": 0.12,
+     "other": {
+      "Jake": 0.3409
+     }
+    },
+    {
+     "a": 274.7,
+     "b": 276.8,
+     "who": "Jake",
+     "srcT": 17.67,
+     "f0": 153.8,
+     "own": 0.3442,
+     "other": {
+      "Cassie": 0.0835
+     }
+    },
+    {
+     "a": 279.6,
+     "b": 282.85,
+     "who": "Jake",
+     "srcT": 17.67,
+     "f0": 137.9,
+     "own": 0.2843,
+     "other": {
+      "Cassie": 0.1124
+     }
+    },
+    {
+     "a": 283.3,
+     "b": 285.2,
+     "who": "Jake",
+     "srcT": 17.67,
+     "f0": 137.9,
+     "own": 0.3438,
+     "other": {
+      "Cassie": 0.0927
+     }
+    },
+    {
+     "a": 285.7,
+     "b": 288.1,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 210.5,
+     "own": 0.3979,
+     "other": {
+      "Jake": 0.1323
+     }
+    },
+    {
+     "a": 289.25,
+     "b": 290.85,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 190.5,
+     "own": 0.4504,
+     "other": {
+      "Jake": 0.1492
+     }
+    },
+    {
+     "a": 292.75,
+     "b": 293.85,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 200.0,
+     "own": 0.2669,
+     "other": {
+      "Jake": 0.2304
+     }
+    },
+    {
+     "a": 295.25,
+     "b": 297.55,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 190.5,
+     "own": 0.4222,
+     "other": {
+      "Jake": 0.1385
+     }
+    },
+    {
+     "a": 299.5,
+     "b": 300.75,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 200.0,
+     "own": 0.3534,
+     "other": {
+      "Jake": 0.192
+     }
+    },
+    {
+     "a": 301.75,
+     "b": 302.95,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 235.3,
+     "own": 0.307,
+     "other": {
+      "Jake": 0.159
+     }
+    },
+    {
+     "a": 303.35,
+     "b": 305.55,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 195.2,
+     "own": 0.4014,
+     "other": {
+      "Jake": 0.1546
+     }
+    },
+    {
+     "a": 306.1,
+     "b": 308.35,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 200.0,
+     "own": 0.4391,
+     "other": {
+      "Jake": 0.1995
+     }
+    },
+    {
+     "a": 309.45,
+     "b": 311.55,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 200.0,
+     "own": 0.471,
+     "other": {
+      "Jake": 0.1834
+     }
+    },
+    {
+     "a": 312.35,
+     "b": 313.65,
+     "who": "Cassie",
+     "srcT": 47.79,
+     "f0": 250.0,
+     "own": 0.3302,
+     "other": {
+      "Jake": 0.0878
+     }
+    },
+    {
+     "a": 318.1,
+     "b": 320.0,
+     "who": "Cassie",
+     "srcT": 35.07,
+     "f0": 266.7,
+     "own": 0.52,
+     "other": {
+      "Jake": 0.2427
+     }
+    },
+    {
+     "a": 322.0,
+     "b": 323.7,
+     "who": "Cassie",
+     "srcT": 28.95,
+     "f0": 200.0,
+     "own": 0.3575,
+     "other": {
+      "Jake": 0.177
+     }
+    },
+    {
+     "a": 325.35,
+     "b": 328.3,
+     "who": "Cassie",
+     "srcT": 28.95,
+     "f0": 235.3,
+     "own": 0.376,
+     "other": {
+      "Jake": 0.1767
+     }
+    },
+    {
+     "a": 330.35,
+     "b": 331.65,
+     "who": "Cassie",
+     "srcT": 28.95,
+     "f0": 205.3,
+     "own": 0.3052,
+     "other": {
+      "Jake": 0.1052
+     }
+    },
+    {
+     "a": 332.2,
+     "b": 334.1,
+     "who": "Cassie",
+     "srcT": 28.95,
+     "f0": 200.0,
+     "own": 0.24,
+     "other": {
+      "Jake": 0.1331
+     }
+    }
+   ]
+  }
+ }
+}

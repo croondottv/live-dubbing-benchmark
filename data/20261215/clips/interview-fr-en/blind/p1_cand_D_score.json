@@ -1,0 +1,359 @@
+{
+ "candidate": "p1_cand_D",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up window (Bruni steady-state at 25.39s, Ghebali in warm-up). Single generic American female TTS voice is used for both speakers, making the speaker switch at 25.3s indistinguishable by voice; omits 'justement' at ~26s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up for Ghebali / steady-state for Bruni. Single voice for all turns; Ghebali's 48.8s turn is dropped, 50.5s renders awkwardly as 'I'm neither seen', and 54.2s mistranslates 'Moi aussi, je ne regarde pas' as 'I understand if I don't watch'."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Ghebali reaches steady-state at 69.25s. No voice differentiation at 67.8s or 85.0s; mirrors French hesitation with 'the, the, the, the' at ~71s, but pacing and clarity are otherwise smooth."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Same generic voice across speaker switches at 102.5s and 119.3s; awkward repetition 'and people, and also people, vulnerable people' around 116s, but flow is smooth."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. Mistranslates 'pas dupes' as 'not at all' around 130s; rapid back-and-forth from 131s to 142s merges into a single speaker monologue with no voice separation."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Six speaker switches occur in the exact same voice; omits 'TikTok France' at ~156s, omits 'Julia' at ~173s, and mistranslates 'les filleux sont détestés' as 'girls hate each other' at ~169s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Ghebali's 'It's incredible' (~193s) and 'of course' (~204s) blend into Bruni's monologue in the same voice; literal calque 'if you want that it doesn't affect her deep structure' at ~198s."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Same voice for both speakers; omits 'Or true' at ~225s and mistranslates 'je n'en parle jamais à personne' as 'I never talk about them on TV' at ~239s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.4,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, I'm not in love with women. I've always only been in love with men"
+  },
+  {
+   "origSec": 25.3,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Have you ever been attracted to a place that society imposed on you?"
+  },
+  {
+   "origSec": 28.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Not really, on the contrary, it doesn't particularly attract me and I don't"
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "But I've never read a comment. I'm sometimes embarrassed with people because they greet me"
+  },
+  {
+   "origSec": 50.5,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "And really, I'm neither seen nor have I ever watched TV show, a podcast"
+  },
+  {
+   "origSec": 54.2,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "I understand if I don't watch. But earlier you said, I'd like to bounce back"
+  },
+  {
+   "origSec": 67.8,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "That makes me happy, but social media is really not a thing for our generation."
+  },
+  {
+   "origSec": 74.8,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "it's that people of my generation, they can get into it in a fun way"
+  },
+  {
+   "origSec": 86.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "That is to say, we're not used to it. You have to understand that"
+  },
+  {
+   "origSec": 104.0,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, it's extremely dangerous for children, extremely dangerous. It has to be absolutely monitored."
+  },
+  {
+   "origSec": 114.6,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "mentally ill people, and people, and also people, vulnerable people."
+  },
+  {
+   "origSec": 119.3,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "How do you approach the subject with your children about social media?"
+  },
+  {
+   "origSec": 122.3,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "My children are children of social media, so they are both at the same time"
+  },
+  {
+   "origSec": 131.4,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "You know that your daughter Julia has become an icon on TikTok."
+  },
+  {
+   "origSec": 141.2,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "But they banned her even though there are fake accounts of her that have"
+  },
+  {
+   "origSec": 149.1,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "We write to them, we write to them, we write to them, but we have"
+  },
+  {
+   "origSec": 152.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh well, maybe TikTok France will see this interview and reactivate her account."
+  },
+  {
+   "origSec": 155.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "It's not nice. There are a lot of fake accounts, you know."
+  },
+  {
+   "origSec": 160.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No, no, it's not her, the poor girl, no, it's not."
+  },
+  {
+   "origSec": 162.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "But do you know that with the little we've seen, because ultimately it was"
+  },
+  {
+   "origSec": 177.5,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "She was very, very cute. And when I told her, you're not going to"
+  },
+  {
+   "origSec": 193.0,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "of the new, totally new generation, and she's not at all, if you want"
+  },
+  {
+   "origSec": 204.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Of course. And she also has the right to do like all young girls"
+  },
+  {
+   "origSec": 207.9,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "make funny videos. There's no harm in that."
+  },
+  {
+   "origSec": 211.1,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Really no harm in that. She has a personality a bit like you"
+  },
+  {
+   "origSec": 213.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "She has a good personality. She has a very cheerful personality. She also has a"
+  },
+  {
+   "origSec": 219.6,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Incredible. So, Carla, you've been attributed many false relationships, for example with"
+  },
+  {
+   "origSec": 225.8,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "For example with Mick Jagger, who was just a friend, or even Donald Trump himself"
+  },
+  {
+   "origSec": 234.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Yes, it was false. Donald Trump, it was false. The relationships, obviously, I never"
+  }
+ ],
+ "strengths": [
+  "Clean, clear TTS audio quality without static, clipping, or major audio distortion.",
+  "Consistent pacing and low overall lag across the 240-second clip, keeping up with the conversation without growing delay.",
+  "High overall semantic coverage: almost all turns >= 2.0s are translated and audible."
+ ],
+ "failures": [
+  "Complete lack of speaker differentiation: both Carla Bruni and Carla Ghebali are voiced by the exact same generic American female TTS voice, making it impossible for an English-only listener to tell who is speaking.",
+  "No voice cloning or persona preservation: Carla Bruni's warm, raspy contralto and Carla Ghebali's younger, brighter tone are both replaced by a single neutral voice.",
+  "Notable mistranslations and omissions: 'I understand if I don't watch' (54.2s), 'not at all' for 'pas dupes' (~130s), 'girls hate each other' for 'les filleux sont détestés' (~169s), 'on TV' for 'à personne' (~239s), and dropped 48.8s turn."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

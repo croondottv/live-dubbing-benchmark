@@ -1,0 +1,305 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 3,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up window (健利 steady-state at 25.27s, Eddie still warming up). At 3.0s there is an awkward pause mid-sentence, and at 23.0s '你们有一个特色菜' is flipped to 'うちの看板メニュー' (perspective error)."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state begins (Eddie at 34.45s). Speaker voices separate well; Eddie's 44.7s laugh is replaced by 'はいはいはいはい' and at 52.5s '卖得很高价' is rendered awkwardly as 'あまり高くは入れなかった'."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth flow and consistent calm persona for 健利, including Eddie's backchannels. At 77.5s '我奶奶不吃牛' is mistranslated as 'うちは牛肉を食べないから', omitting grandma until the next sentence."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Eddie's energetic host persona ('めちゃくちゃいけてる') and natural localization of 'blah blah blah' to '雑費' (around 115s) work very well with zero lag."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Clear speaker turns with no voice swaps. At 126s '加一点味素' (MSG) is mistranslated as '少し量を増やして' (increase the amount); slight pause at 142s."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. 健利's short turn at 156.2s ('对啦，我真的会怕') is merged/omitted, and at 176s '实际操作过' is literally translated as '実際に操作してみて' instead of cooking/making."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth turn-taking between Eddie (180.2s) and 健利. At 190s '蛮幸运的，员工其实都还不错' is misattached to 'こうして解説するのはとても幸運だ'; '坚持' at 201s becomes '継続'."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Eddie's long anecdote flows naturally with expressive storytelling tone, even correctly recovering the ASR typo '印针酒吧' as 'バーに応募しようか', finishing cleanly around 237s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "もちろん、その過程も、実はかなり大変です。スープの出汁を安定させるのは"
+  },
+  {
+   "origSec": 10.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "実はね、そのカマっていうのは貴社にもありますよね。うちの看板メニューの一つが"
+  },
+  {
+   "origSec": 39.4,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だってうちは本当に良心を持ってあのスープを作ってるから"
+  },
+  {
+   "origSec": 45.8,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "他の人に良心がないっていう意味じゃない。ただ、私はこのスープを炊くのは"
+  },
+  {
+   "origSec": 51.9,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "それで、当初は景美のあたりで、あそこの客層に合わせて学生向けだったので"
+  },
+  {
+   "origSec": 60.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うん。だって最初からこの料理を美味しく作ろうと思ってたし"
+  },
+  {
+   "origSec": 75.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "そうなんだけど、でも自分ではね、うちは牛肉を食べないから"
+  },
+  {
+   "origSec": 79.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "前に祖母が来た時は、本当にこのスープを作って飲ませてた"
+  },
+  {
+   "origSec": 85.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからこの点は、実際すごくよく守れてると思う。今もそう。うん"
+  },
+  {
+   "origSec": 89.9,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "確かにそうだね、本当に。で、良心鶏スープ麺に、さらに鶏もも肉を合わせてて"
+  },
+  {
+   "origSec": 94.7,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "めちゃくちゃいけてる。通ったことがあるなら、ぜひ一度試してみてほしい"
+  },
+  {
+   "origSec": 122.0,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "自分の良心と折り合いをつける時に、いっそ少し量を増やして鶏ガラスープの素を足すとか"
+  },
+  {
+   "origSec": 136.8,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからこの点について悩んだことはありますか？"
+  },
+  {
+   "origSec": 140.1,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "正直あります。うん、そう。でも私は商売って、やっぱり続けないといけないと思う"
+  },
+  {
+   "origSec": 147.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "あと、私自身、従業員が最後に辞めた後、何かを暴露したりしないかって"
+  },
+  {
+   "origSec": 158.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからいっそそのことをみんなに話したんです。だって今これを教えてるのは"
+  },
+  {
+   "origSec": 169.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "だから私はできると思うんです。でも実際に操作してみて、多分100回、200回"
+  },
+  {
+   "origSec": 180.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "本当にそんな風にはならないかもしれない"
+  },
+  {
+   "origSec": 182.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うんうん。でも私は喜んで彼らと共有できます"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "こうして解説するのはとても幸運だと思います。従業員も実はみんな良いです"
+  },
+  {
+   "origSec": 195.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "要するに手順通りに進んで、そこで問題点が出たら、また微調整する"
+  },
+  {
+   "origSec": 200.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "だからこの継続は最後までやり抜くべきです。どんな業界でも、そう思います"
+  },
+  {
+   "origSec": 207.5,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "なんであの社長をお呼びしたかというと、実はもう一つ理由があって"
+  }
+ ],
+ "strengths": [
+  "Strong speaker separation and voice consistency after warm-up: Eddie's energetic, brighter host tone and 健利's calmer, deeper tone are clearly distinguishable with zero speaker swaps across the 240s clip.",
+  "Excellent real-time pacing and low latency: even in long 24-31s turns (94.7s, 207.5s), the dub keeps up cleanly without growing lag, dropouts, or end-of-clip cutoffs.",
+  "Natural Japanese conversational idioms and backchannel handling (e.g., '雑費' for 'blah blah blah', 'めちゃくちゃいけてる' for '超酷', and context-aware recovery of '应征酒吧')."
+ ],
+ "failures": [
+  "Perspective/pronoun flip during warm-up (23s): '你们有一个特色菜叫鸡汤面' was translated as 'うちの看板メニュー', reversing who owns the restaurant.",
+  "Specific lexical mistranslations in steady-state: '我奶奶不吃牛' became 'うちは牛肉を食べないから' (77s), and '加一点味素' (MSG) became '少し量を増やして' (126s).",
+  "Clause-boundary misattachment at 190s ('蛮幸运的' attached to explaining rather than having good employees) and minor awkward literalisms ('高くは入れなかった' at 58s, '実際に操作してみて' at 176s)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

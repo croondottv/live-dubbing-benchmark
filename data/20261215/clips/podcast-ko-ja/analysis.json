@@ -1,0 +1,2894 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Didi",
+  "Taewoong"
+ ],
+ "origBetweenCos": 0.2273,
+ "origF0": {
+  "Didi": 210.5,
+  "Taewoong": 111.1
+ },
+ "cloneCut": {
+  "Didi": {
+   "fromSrcSec": 28.99
+  },
+  "Taewoong": {
+   "fromSrcSec": 31.99
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.45,
+   "e": 3.27,
+   "text": "반갑습니다. 오늘은 일하셨어요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 3.57,
+   "e": 5.85,
+   "text": " 아니요, 제가 요즘 일이 없어가지고.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 5.97,
+   "e": 6.45,
+   "text": " 아, 그래요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 6.69,
+   "e": 7.29,
+   "text": " 네, 일이 없어서요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 7.29,
+   "e": 9.51,
+   "text": " 지금 한국어 선생님 하고 계시는 거 맞나요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 9.87,
+   "e": 18.69,
+   "text": " 지금은 따로 수업을 하고 있진 않아요. 마지막 수업이 계약이, 그러니까 일 계약이 작년 7월에 끝나서.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 19.23,
+   "e": 19.59,
+   "text": " 아.",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 20.01,
+   "e": 25.41,
+   "text": " 네, 외국에 있다가 돌아와서 지금 딱히 정규 수업을 하고 있지는 않아요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 25.89,
+   "e": 29.01,
+   "text": " 한국어 선생님은 혹시 언제부터 하셨어요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 29.61,
+   "e": 44.97,
+   "text": " 자격을 딴 건 한 3년 전인가? 3년쯤 됐을 거예요. 네, 얼마 안 됐어요. 뭐 옛날부터 한국어 선생님이 되려고 준비했던 사람은 아니고, 그냥 어쩌다 보니까 하게 돼서 유튜브까지 하고 있네요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 45.51,
+   "e": 47.67,
+   "text": " 어쩌다 보니까가 어떻게 된 거예요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 49.35,
+   "e": 87.75,
+   "text": " 아, 어... 옛날에 20대 중반쯤 넘어갈 때 한창 뭐 해먹고 살지 고민을 많이 했었어요. 딱히 뭐 꿈도 없고 뭐 열정도 없고 뭐 많이 좋아하던 것 중에 하나가 여러 나라 다녀보고 새로운 곳 가보고 뭐 나랑 다른 사람들이랑 이야기해보고 그런 걸 좋아해서 그 외국에서 살면서 일을 할 수 있으면 참 좋겠다 싶어서 어떤 일이 있지 생각을 했는데 그 한국어 선생님은 한국인이 하기에 좀 쉬울 거라고 생각을 했어요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 89.37,
+   "e": 109.65,
+   "text": " 그리고 마침 이모가, 제 어머니의 여동생인 이모가 폴란드에서 한국어 선생님을 하고 계셨어요. 그때 여행을 가서 폴란드에서 이모가 어떻게 사는지 봤는데 어, 이거 내가 원하는 생활인데? 싶은 거예요. 그래서 그때부터",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 111.15,
+   "e": 116.01,
+   "text": " 공부를 열심히 해서 자격을 따고 수업을 하고 지금까지 왔네요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 116.61,
+   "e": 119.97,
+   "text": " 그 태웅? 태웅님이라고 불러도 될까요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 120.21,
+   "e": 122.79,
+   "text": " 네네, 어떻게 부르셔도 좋습니다.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 123.81,
+   "e": 132.39,
+   "text": " 태웅님은 외국에서 일하고 싶으신 건가요? 아니면 약간 세계를 돌아다니면서? 원하시는 나라가 있으세요? 가고 싶은 나라?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 132.69,
+   "e": 135.27,
+   "text": " 가고 싶은 나라는 없는데 한국어 선생님을",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 137.07,
+   "e": 162.87,
+   "text": " 해야겠다고 생각할 당시에는 뭐 2년은 2년, 1년 2년 정도는 어떤 나라에 있다가 또 뭐 1년 2년 정도는 또 다른 나라에 있다가 그렇게 인생이 길잖아요. 기니까 좀 호흡을 길게 가지고 뭐 이 나라 저 나라 좀 오랫동안 살아보면서 여러 나라를 돌아다녀 보고 싶었어요. 근데 그게 방글라데시에서 좀 힘든 경험을 많이 해서 그런가.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 163.05,
+   "e": 163.65,
+   "text": " 아, 진짜요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 163.95,
+   "e": 166.35,
+   "text": " 네, 좀 생각이 바뀌기도 하더라고요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 166.71,
+   "e": 170.67,
+   "text": " 타지 생활이 힘드셨나요? 아니면 일이 힘드셨나요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 171.09,
+   "e": 182.25,
+   "text": " 타지 생활이 좀 힘들었어요. 다른 문화나 그런 게 재밌는 부분도 많지만 안 맞는 부분이 좀 힘들 때도 있으니까.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 182.37,
+   "e": 185.49,
+   "text": " 어떤 게 안 좋았어요? 좋은 거나 안 좋은 거?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 186.15,
+   "e": 195.51,
+   "text": " 방글라데시가 이슬람 신자분들이 압도적으로 많은 나라라서 이슬람 율법상 돼지고기를 못 먹어요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 197.73,
+   "e": 208.41,
+   "text": " 그래서 제가 돼지고기를 막 평소에 좋아하던 사람은 아니었는데, 그러니까 막 엄청 좋아하던 사람은 아니었는데 못 먹는 게 있으니까 좀 힘들더라고요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 209.61,
+   "e": 211.23,
+   "text": " 아, 먹을 게.",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 211.53,
+   "e": 215.37,
+   "text": " 네, 먹을 게 좀 많이 달랐고 그리고",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 216.99,
+   "e": 222.39,
+   "text": " 그 나라는 12개월 중에 한 11개월이 여름인데.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 222.69,
+   "e": 223.17,
+   "text": " 아, 그래요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 223.47,
+   "e": 227.31,
+   "text": " 네. 근데 여름에 반바지를 밖에서 못 입더라고요.",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "1",
+   "s": 227.79,
+   "e": 228.45,
+   "text": " 아, 진짜요?",
+   "who": "Didi"
+  },
+  {
+   "spk": "2",
+   "s": 228.69,
+   "e": 233.91,
+   "text": " 네. 저는 몰랐는데 그렇더라고요. 다리를 그렇게 드러내면 안 된다라고 해서",
+   "who": "Taewoong"
+  },
+  {
+   "spk": "2",
+   "s": 235.41,
+   "e": 239.55,
+   "text": " 외국인도 좀 못 입게 해서 그 더위를 좀.",
+   "who": "Taewoong"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 73,
+    "voicedLines": 73,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.69,
+    "headToVoiceP50Sec": 3.823,
+    "headToVoiceP95Sec": 7.793,
+    "endToVoiceP50Sec": 1.594,
+    "endToVoiceP95Sec": 2.577,
+    "driftSec": 0.01,
+    "tailOverrunSec": 4.08,
+    "nMatched": 73
+   },
+   "quality": {
+    "activeSec": 178.15,
+    "dbfsMedian": -14.6,
+    "dbfsStdev": 0.6,
+    "clipPpm": 0.0,
+    "microGaps": 74
+   },
+   "voiceAll": {
+    "segments": 70,
+    "ownCos": 0.5599,
+    "wrongShare": 0.014,
+    "dubBetweenCos": 0.3065,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 70,
+     "sameSideShare": 0.971
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 16,
+      "ownCos": 0.5363,
+      "f0MedianHz": 235.3
+     },
+     "Taewoong": {
+      "n": 54,
+      "ownCos": 0.5669,
+      "f0MedianHz": 124.0
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 58,
+    "ownCos": 0.6003,
+    "wrongShare": 0.017,
+    "dubBetweenCos": 0.2795,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 58,
+     "sameSideShare": 0.983
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 12,
+      "ownCos": 0.6276,
+      "f0MedianHz": 235.3
+     },
+     "Taewoong": {
+      "n": 46,
+      "ownCos": 0.5932,
+      "f0MedianHz": 116.8
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1201
+    },
+    "confidence_mean": 0.989,
+    "chars": 1395
+   },
+   "rows": [
+    {
+     "a": 5.54,
+     "b": 7.06,
+     "who": "Didi",
+     "srcT": 1.65,
+     "f0": 285.7,
+     "own": 0.26,
+     "other": {
+      "Taewoong": 0.1689
+     }
+    },
+    {
+     "a": 7.06,
+     "b": 9.19,
+     "who": "Taewoong",
+     "srcT": 3.57,
+     "f0": 156.9,
+     "own": 0.3522,
+     "other": {
+      "Didi": 0.0119
+     }
+    },
+    {
+     "a": 9.19,
+     "b": 10.67,
+     "who": "Didi",
+     "srcT": 5.94,
+     "f0": 266.7,
+     "own": 0.1696,
+     "other": {
+      "Taewoong": 0.044
+     }
+    },
+    {
+     "a": 10.67,
+     "b": 12.23,
+     "who": "Taewoong",
+     "srcT": 4.59,
+     "f0": 166.7,
+     "own": 0.3665,
+     "other": {
+      "Didi": 0.0324
+     }
+    },
+    {
+     "a": 12.23,
+     "b": 15.09,
+     "who": "Didi",
+     "srcT": 7.35,
+     "f0": 235.3,
+     "own": 0.2957,
+     "other": {
+      "Taewoong": 0.0914
+     }
+    },
+    {
+     "a": 15.09,
+     "b": 17.1,
+     "who": "Taewoong",
+     "srcT": 9.93,
+     "f0": 153.8,
+     "own": 0.1928,
+     "other": {
+      "Didi": 0.0559
+     }
+    },
+    {
+     "a": 17.1,
+     "b": 18.97,
+     "who": "Taewoong",
+     "srcT": 13.23,
+     "f0": 125.0,
+     "own": 0.2686,
+     "other": {
+      "Didi": 0.0596
+     }
+    },
+    {
+     "a": 19.67,
+     "b": 23.03,
+     "who": "Taewoong",
+     "srcT": 15.39,
+     "f0": 153.8,
+     "own": 0.4753,
+     "other": {
+      "Didi": 0.0809
+     }
+    },
+    {
+     "a": 23.03,
+     "b": 24.72,
+     "who": "Taewoong",
+     "srcT": 20.25,
+     "f0": 142.9,
+     "own": 0.5558,
+     "other": {
+      "Didi": 0.1826
+     }
+    },
+    {
+     "a": 26.43,
+     "b": 28.58,
+     "who": "Taewoong",
+     "srcT": 12.03,
+     "f0": 135.6,
+     "own": 0.4789,
+     "other": {
+      "Didi": 0.1788
+     }
+    },
+    {
+     "a": 29.97,
+     "b": 32.84,
+     "who": "Didi",
+     "srcT": 25.89,
+     "f0": 242.6,
+     "own": 0.3234,
+     "other": {
+      "Taewoong": 0.1233
+     }
+    },
+    {
+     "a": 34.51,
+     "b": 36.67,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 148.1,
+     "own": 0.6376,
+     "other": {
+      "Didi": 0.2443
+     }
+    },
+    {
+     "a": 37.14,
+     "b": 38.82,
+     "who": "Taewoong",
+     "srcT": 34.17,
+     "f0": 102.6,
+     "own": 0.6401,
+     "other": {
+      "Didi": 0.1889
+     }
+    },
+    {
+     "a": 38.82,
+     "b": 40.85,
+     "who": "Taewoong",
+     "srcT": 35.97,
+     "f0": 129.0,
+     "own": 0.6435,
+     "other": {
+      "Didi": 0.199
+     }
+    },
+    {
+     "a": 42.06,
+     "b": 45.57,
+     "who": "Taewoong",
+     "srcT": 38.13,
+     "f0": 129.0,
+     "own": 0.6337,
+     "other": {
+      "Didi": 0.178
+     }
+    },
+    {
+     "a": 45.57,
+     "b": 48.12,
+     "who": "Taewoong",
+     "srcT": 41.31,
+     "f0": 109.6,
+     "own": 0.63,
+     "other": {
+      "Didi": 0.2374
+     }
+    },
+    {
+     "a": 48.12,
+     "b": 49.77,
+     "who": "Taewoong",
+     "srcT": 43.83,
+     "f0": 116.0,
+     "own": 0.5451,
+     "other": {
+      "Didi": 0.2193
+     }
+    },
+    {
+     "a": 49.77,
+     "b": 52.02,
+     "who": "Didi",
+     "srcT": 45.69,
+     "f0": 210.5,
+     "own": 0.6316,
+     "other": {
+      "Taewoong": 0.0151
+     }
+    },
+    {
+     "a": 57.61,
+     "b": 60.51,
+     "who": "Taewoong",
+     "srcT": 51.15,
+     "f0": 114.3,
+     "own": 0.6603,
+     "other": {
+      "Didi": 0.2227
+     }
+    },
+    {
+     "a": 61.3,
+     "b": 63.83,
+     "who": "Taewoong",
+     "srcT": 57.09,
+     "f0": 102.6,
+     "own": 0.5668,
+     "other": {
+      "Didi": 0.1958
+     }
+    },
+    {
+     "a": 66.63,
+     "b": 70.69,
+     "who": "Taewoong",
+     "srcT": 61.65,
+     "f0": 105.3,
+     "own": 0.6411,
+     "other": {
+      "Didi": 0.1594
+     }
+    },
+    {
+     "a": 70.69,
+     "b": 73.92,
+     "who": "Taewoong",
+     "srcT": 65.85,
+     "f0": 148.1,
+     "own": 0.572,
+     "other": {
+      "Didi": 0.2322
+     }
+    },
+    {
+     "a": 75.32,
+     "b": 77.87,
+     "who": "Taewoong",
+     "srcT": 70.53,
+     "f0": 123.1,
+     "own": 0.587,
+     "other": {
+      "Didi": 0.2215
+     }
+    },
+    {
+     "a": 79.33,
+     "b": 82.14,
+     "who": "Taewoong",
+     "srcT": 74.97,
+     "f0": 108.1,
+     "own": 0.5837,
+     "other": {
+      "Didi": 0.2497
+     }
+    },
+    {
+     "a": 82.14,
+     "b": 84.25,
+     "who": "Taewoong",
+     "srcT": 78.93,
+     "f0": 111.1,
+     "own": 0.6221,
+     "other": {
+      "Didi": 0.2022
+     }
+    },
+    {
+     "a": 89.0,
+     "b": 92.83,
+     "who": "Taewoong",
+     "srcT": 81.27,
+     "f0": 142.9,
+     "own": 0.63,
+     "other": {
+      "Didi": 0.191
+     }
+    },
+    {
+     "a": 96.74,
+     "b": 99.62,
+     "who": "Taewoong",
+     "srcT": 89.37,
+     "f0": 125.0,
+     "own": 0.6709,
+     "other": {
+      "Didi": 0.2682
+     }
+    },
+    {
+     "a": 99.7,
+     "b": 102.31,
+     "who": "Taewoong",
+     "srcT": 96.09,
+     "f0": 133.3,
+     "own": 0.5805,
+     "other": {
+      "Didi": 0.196
+     }
+    },
+    {
+     "a": 104.53,
+     "b": 108.81,
+     "who": "Taewoong",
+     "srcT": 95.97,
+     "f0": 121.2,
+     "own": 0.6065,
+     "other": {
+      "Didi": 0.2186
+     }
+    },
+    {
+     "a": 108.95,
+     "b": 111.39,
+     "who": "Taewoong",
+     "srcT": 104.01,
+     "f0": 142.9,
+     "own": 0.6372,
+     "other": {
+      "Didi": 0.2247
+     }
+    },
+    {
+     "a": 111.39,
+     "b": 112.27,
+     "who": "Taewoong",
+     "srcT": 106.17,
+     "f0": 103.9,
+     "own": 0.446,
+     "other": {
+      "Didi": 0.105
+     }
+    },
+    {
+     "a": 113.32,
+     "b": 115.61,
+     "who": "Taewoong",
+     "srcT": 108.09,
+     "f0": 129.0,
+     "own": 0.6132,
+     "other": {
+      "Didi": 0.2301
+     }
+    },
+    {
+     "a": 118.06,
+     "b": 120.92,
+     "who": "Taewoong",
+     "srcT": 112.41,
+     "f0": 101.3,
+     "own": 0.4643,
+     "other": {
+      "Didi": 0.1729
+     }
+    },
+    {
+     "a": 120.99,
+     "b": 124.24,
+     "who": "Didi",
+     "srcT": 118.11,
+     "f0": 210.5,
+     "own": 0.6445,
+     "other": {
+      "Taewoong": 0.1092
+     }
+    },
+    {
+     "a": 124.24,
+     "b": 125.85,
+     "who": "Taewoong",
+     "srcT": 120.39,
+     "f0": 105.3,
+     "own": 0.4798,
+     "other": {
+      "Didi": 0.1617
+     }
+    },
+    {
+     "a": 125.85,
+     "b": 127.05,
+     "who": "Taewoong",
+     "srcT": 122.23,
+     "f0": 250.0,
+     "own": 0.2192,
+     "other": {
+      "Didi": 0.5232
+     }
+    },
+    {
+     "a": 128.59,
+     "b": 131.38,
+     "who": "Didi",
+     "srcT": 123.81,
+     "f0": 266.7,
+     "own": 0.7099,
+     "other": {
+      "Taewoong": 0.2169
+     }
+    },
+    {
+     "a": 131.38,
+     "b": 134.36,
+     "who": "Didi",
+     "srcT": 127.35,
+     "f0": 210.5,
+     "own": 0.6717,
+     "other": {
+      "Taewoong": 0.1644
+     }
+    },
+    {
+     "a": 134.36,
+     "b": 137.47,
+     "who": "Didi",
+     "srcT": 129.87,
+     "f0": 235.3,
+     "own": 0.5789,
+     "other": {
+      "Taewoong": 0.2368
+     }
+    },
+    {
+     "a": 137.47,
+     "b": 139.15,
+     "who": "Taewoong",
+     "srcT": 132.69,
+     "f0": 114.3,
+     "own": 0.5187,
+     "other": {
+      "Didi": 0.22
+     }
+    },
+    {
+     "a": 140.52,
+     "b": 142.92,
+     "who": "Taewoong",
+     "srcT": 134.43,
+     "f0": 129.0,
+     "own": 0.5625,
+     "other": {
+      "Didi": 0.1735
+     }
+    },
+    {
+     "a": 144.5,
+     "b": 147.72,
+     "who": "Taewoong",
+     "srcT": 140.85,
+     "f0": 102.6,
+     "own": 0.6497,
+     "other": {
+      "Didi": 0.2831
+     }
+    },
+    {
+     "a": 147.72,
+     "b": 150.53,
+     "who": "Taewoong",
+     "srcT": 142.65,
+     "f0": 97.6,
+     "own": 0.686,
+     "other": {
+      "Didi": 0.2058
+     }
+    },
+    {
+     "a": 150.64,
+     "b": 154.31,
+     "who": "Taewoong",
+     "srcT": 144.15,
+     "f0": 114.3,
+     "own": 0.6316,
+     "other": {
+      "Didi": 0.2123
+     }
+    },
+    {
+     "a": 154.31,
+     "b": 156.48,
+     "who": "Taewoong",
+     "srcT": 149.85,
+     "f0": 111.1,
+     "own": 0.537,
+     "other": {
+      "Didi": 0.2068
+     }
+    },
+    {
+     "a": 157.57,
+     "b": 160.85,
+     "who": "Taewoong",
+     "srcT": 153.75,
+     "f0": 137.9,
+     "own": 0.6289,
+     "other": {
+      "Didi": 0.2054
+     }
+    },
+    {
+     "a": 160.85,
+     "b": 162.82,
+     "who": "Taewoong",
+     "srcT": 156.51,
+     "f0": 148.1,
+     "own": 0.5432,
+     "other": {
+      "Didi": 0.1434
+     }
+    },
+    {
+     "a": 164.16,
+     "b": 168.38,
+     "who": "Taewoong",
+     "srcT": 159.69,
+     "f0": 133.3,
+     "own": 0.6518,
+     "other": {
+      "Didi": 0.1812
+     }
+    },
+    {
+     "a": 168.38,
+     "b": 169.8,
+     "who": "Didi",
+     "srcT": 163.14,
+     "f0": 266.7,
+     "own": 0.5464,
+     "other": {
+      "Taewoong": 0.0548
+     }
+    },
+    {
+     "a": 169.8,
+     "b": 172.54,
+     "who": "Taewoong",
+     "srcT": 164.31,
+     "f0": 133.3,
+     "own": 0.6155,
+     "other": {
+      "Didi": 0.2046
+     }
+    },
+    {
+     "a": 172.54,
+     "b": 175.44,
+     "who": "Didi",
+     "srcT": 166.83,
+     "f0": 222.2,
+     "own": 0.7415,
+     "other": {
+      "Taewoong": 0.1141
+     }
+    },
+    {
+     "a": 175.44,
+     "b": 177.98,
+     "who": "Didi",
+     "srcT": 167.37,
+     "f0": 266.7,
+     "own": 0.7009,
+     "other": {
+      "Taewoong": 0.1728
+     }
+    },
+    {
+     "a": 177.98,
+     "b": 180.71,
+     "who": "Taewoong",
+     "srcT": 171.09,
+     "f0": 102.6,
+     "own": 0.5544,
+     "other": {
+      "Didi": 0.214
+     }
+    },
+    {
+     "a": 180.71,
+     "b": 184.38,
+     "who": "Taewoong",
+     "srcT": 173.55,
+     "f0": 111.1,
+     "own": 0.6677,
+     "other": {
+      "Didi": 0.2276
+     }
+    },
+    {
+     "a": 184.38,
+     "b": 187.17,
+     "who": "Taewoong",
+     "srcT": 171.75,
+     "f0": 108.1,
+     "own": 0.6091,
+     "other": {
+      "Didi": 0.2857
+     }
+    },
+    {
+     "a": 187.17,
+     "b": 188.91,
+     "who": "Didi",
+     "srcT": 182.37,
+     "f0": 235.3,
+     "own": 0.6468,
+     "other": {
+      "Taewoong": 0.0787
+     }
+    },
+    {
+     "a": 188.91,
+     "b": 191.17,
+     "who": "Didi",
+     "srcT": 184.05,
+     "f0": 190.5,
+     "own": 0.4866,
+     "other": {
+      "Taewoong": 0.1342
+     }
+    },
+    {
+     "a": 192.38,
+     "b": 196.01,
+     "who": "Taewoong",
+     "srcT": 186.39,
+     "f0": 133.3,
+     "own": 0.6018,
+     "other": {
+      "Didi": 0.1529
+     }
+    },
+    {
+     "a": 196.68,
+     "b": 199.5,
+     "who": "Taewoong",
+     "srcT": 191.67,
+     "f0": 125.0,
+     "own": 0.6218,
+     "other": {
+      "Didi": 0.2334
+     }
+    },
+    {
+     "a": 203.79,
+     "b": 208.55,
+     "who": "Taewoong",
+     "srcT": 197.73,
+     "f0": 125.0,
+     "own": 0.615,
+     "other": {
+      "Didi": 0.1923
+     }
+    },
+    {
+     "a": 208.55,
+     "b": 210.95,
+     "who": "Taewoong",
+     "srcT": 201.51,
+     "f0": 103.9,
+     "own": 0.5911,
+     "other": {
+      "Didi": 0.1952
+     }
+    },
+    {
+     "a": 210.95,
+     "b": 213.95,
+     "who": "Taewoong",
+     "srcT": 206.07,
+     "f0": 105.3,
+     "own": 0.6698,
+     "other": {
+      "Didi": 0.2235
+     }
+    },
+    {
+     "a": 213.95,
+     "b": 215.4,
+     "who": "Didi",
+     "srcT": 209.61,
+     "f0": 266.7,
+     "own": 0.6015,
+     "other": {
+      "Taewoong": 0.1875
+     }
+    },
+    {
+     "a": 215.4,
+     "b": 217.98,
+     "who": "Taewoong",
+     "srcT": 211.53,
+     "f0": 121.2,
+     "own": 0.574,
+     "other": {
+      "Didi": 0.231
+     }
+    },
+    {
+     "a": 223.19,
+     "b": 227.66,
+     "who": "Taewoong",
+     "srcT": 215.31,
+     "f0": 131.2,
+     "own": 0.6027,
+     "other": {
+      "Didi": 0.2757
+     }
+    },
+    {
+     "a": 228.94,
+     "b": 232.01,
+     "who": "Taewoong",
+     "srcT": 224.37,
+     "f0": 117.6,
+     "own": 0.6417,
+     "other": {
+      "Didi": 0.2258
+     }
+    },
+    {
+     "a": 232.01,
+     "b": 233.54,
+     "who": "Didi",
+     "srcT": 227.93,
+     "f0": 235.3,
+     "own": 0.5711,
+     "other": {
+      "Taewoong": 0.0588
+     }
+    },
+    {
+     "a": 233.54,
+     "b": 236.63,
+     "who": "Taewoong",
+     "srcT": 226.95,
+     "f0": 133.3,
+     "own": 0.6233,
+     "other": {
+      "Didi": 0.2179
+     }
+    },
+    {
+     "a": 236.63,
+     "b": 239.12,
+     "who": "Taewoong",
+     "srcT": 231.75,
+     "f0": 114.3,
+     "own": 0.5498,
+     "other": {
+      "Didi": 0.2344
+     }
+    },
+    {
+     "a": 241.04,
+     "b": 244.08,
+     "who": "Taewoong",
+     "srcT": 235.47,
+     "f0": 108.1,
+     "own": 0.6672,
+     "other": {
+      "Didi": 0.1706
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 248,
+     "promptTokens": 6200,
+     "responseTokens": 6200,
+     "estUsdPaid": 0.1519,
+     "estUsdPerMinPaid": 0.0366,
+     "estUsdPerHourPaid": 2.1961
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 2.53,
+    "bestLagSec": 2.9,
+    "headToVoiceP50Sec": 2.162,
+    "headToVoiceP95Sec": 3.937,
+    "endToVoiceP50Sec": -2.28,
+    "endToVoiceP95Sec": 0.088,
+    "driftSec": -1.04,
+    "tailOverrunSec": 3.53,
+    "nMatched": 27
+   },
+   "quality": {
+    "activeSec": 190.95,
+    "dbfsMedian": -16.8,
+    "dbfsStdev": 1.35,
+    "clipPpm": 0.0,
+    "microGaps": 115
+   },
+   "voiceAll": {
+    "segments": 28,
+    "ownCos": 0.2703,
+    "wrongShare": 0.536,
+    "dubBetweenCos": 0.9497,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 28,
+     "sameSideShare": 0.393
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 9,
+      "ownCos": 0.3627,
+      "f0MedianHz": 181.8
+     },
+     "Taewoong": {
+      "n": 19,
+      "ownCos": 0.2265,
+      "f0MedianHz": 200.0
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 21,
+    "ownCos": 0.2685,
+    "wrongShare": 0.524,
+    "dubBetweenCos": 0.9482,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 21,
+     "sameSideShare": 0.381
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 6,
+      "ownCos": 0.3192,
+      "f0MedianHz": 181.8
+     },
+     "Taewoong": {
+      "n": 15,
+      "ownCos": 0.2482,
+      "f0MedianHz": 173.9
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1210
+    },
+    "confidence_mean": 0.976,
+    "chars": 1540
+   },
+   "rows": [
+    {
+     "a": 3.35,
+     "b": 6.17,
+     "who": "Didi",
+     "srcT": 0.45,
+     "f0": 235.3,
+     "own": 0.3466,
+     "other": {
+      "Taewoong": 0.18
+     }
+    },
+    {
+     "a": 6.47,
+     "b": 8.75,
+     "who": "Taewoong",
+     "srcT": 3.57,
+     "f0": 200.0,
+     "own": 0.0974,
+     "other": {
+      "Didi": 0.4652
+     }
+    },
+    {
+     "a": 10.19,
+     "b": 12.41,
+     "who": "Didi",
+     "srcT": 7.29,
+     "f0": 222.2,
+     "own": 0.4764,
+     "other": {
+      "Taewoong": 0.1353
+     }
+    },
+    {
+     "a": 12.77,
+     "b": 21.59,
+     "who": "Taewoong",
+     "srcT": 9.87,
+     "f0": 222.2,
+     "own": 0.1165,
+     "other": {
+      "Didi": 0.5338
+     }
+    },
+    {
+     "a": 22.91,
+     "b": 28.31,
+     "who": "Taewoong",
+     "srcT": 20.01,
+     "f0": 200.0,
+     "own": 0.1983,
+     "other": {
+      "Didi": 0.5054
+     }
+    },
+    {
+     "a": 28.79,
+     "b": 31.91,
+     "who": "Didi",
+     "srcT": 25.89,
+     "f0": 235.3,
+     "own": 0.5259,
+     "other": {
+      "Taewoong": 0.0901
+     }
+    },
+    {
+     "a": 32.51,
+     "b": 47.87,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 200.0,
+     "own": 0.1686,
+     "other": {
+      "Didi": 0.5191
+     }
+    },
+    {
+     "a": 48.41,
+     "b": 50.57,
+     "who": "Didi",
+     "srcT": 45.51,
+     "f0": 190.5,
+     "own": 0.3813,
+     "other": {
+      "Taewoong": 0.1284
+     }
+    },
+    {
+     "a": 52.25,
+     "b": 90.65,
+     "who": "Taewoong",
+     "srcT": 49.35,
+     "f0": 210.5,
+     "own": 0.2279,
+     "other": {
+      "Didi": 0.5219
+     }
+    },
+    {
+     "a": 92.27,
+     "b": 112.55,
+     "who": "Taewoong",
+     "srcT": 89.37,
+     "f0": 210.5,
+     "own": 0.2437,
+     "other": {
+      "Didi": 0.4686
+     }
+    },
+    {
+     "a": 114.05,
+     "b": 118.91,
+     "who": "Taewoong",
+     "srcT": 111.15,
+     "f0": 173.9,
+     "own": 0.1872,
+     "other": {
+      "Didi": 0.3173
+     }
+    },
+    {
+     "a": 119.51,
+     "b": 122.87,
+     "who": "Didi",
+     "srcT": 116.61,
+     "f0": 181.8,
+     "own": 0.3351,
+     "other": {
+      "Taewoong": 0.2932
+     }
+    },
+    {
+     "a": 123.11,
+     "b": 125.69,
+     "who": "Taewoong",
+     "srcT": 120.21,
+     "f0": 235.3,
+     "own": 0.3269,
+     "other": {
+      "Didi": 0.3546
+     }
+    },
+    {
+     "a": 126.71,
+     "b": 135.29,
+     "who": "Didi",
+     "srcT": 123.81,
+     "f0": 181.8,
+     "own": 0.3978,
+     "other": {
+      "Taewoong": 0.2767
+     }
+    },
+    {
+     "a": 135.59,
+     "b": 138.17,
+     "who": "Taewoong",
+     "srcT": 132.69,
+     "f0": 170.3,
+     "own": 0.2546,
+     "other": {
+      "Didi": 0.3421
+     }
+    },
+    {
+     "a": 139.97,
+     "b": 165.77,
+     "who": "Taewoong",
+     "srcT": 137.07,
+     "f0": 166.7,
+     "own": 0.2926,
+     "other": {
+      "Didi": 0.3895
+     }
+    },
+    {
+     "a": 166.85,
+     "b": 169.25,
+     "who": "Taewoong",
+     "srcT": 163.95,
+     "f0": 210.5,
+     "own": 0.2423,
+     "other": {
+      "Didi": 0.3
+     }
+    },
+    {
+     "a": 169.61,
+     "b": 173.57,
+     "who": "Didi",
+     "srcT": 166.71,
+     "f0": 173.9,
+     "own": 0.3806,
+     "other": {
+      "Taewoong": 0.2501
+     }
+    },
+    {
+     "a": 173.99,
+     "b": 185.15,
+     "who": "Taewoong",
+     "srcT": 171.09,
+     "f0": 173.9,
+     "own": 0.2442,
+     "other": {
+      "Didi": 0.3078
+     }
+    },
+    {
+     "a": 185.27,
+     "b": 188.39,
+     "who": "Didi",
+     "srcT": 182.37,
+     "f0": 166.7,
+     "own": 0.261,
+     "other": {
+      "Taewoong": 0.1667
+     }
+    },
+    {
+     "a": 189.05,
+     "b": 198.41,
+     "who": "Taewoong",
+     "srcT": 186.15,
+     "f0": 200.0,
+     "own": 0.2243,
+     "other": {
+      "Didi": 0.2955
+     }
+    },
+    {
+     "a": 200.63,
+     "b": 211.31,
+     "who": "Taewoong",
+     "srcT": 197.73,
+     "f0": 153.8,
+     "own": 0.1886,
+     "other": {
+      "Didi": 0.2573
+     }
+    },
+    {
+     "a": 212.51,
+     "b": 214.13,
+     "who": "Didi",
+     "srcT": 209.61,
+     "f0": 181.8,
+     "own": 0.1592,
+     "other": {
+      "Taewoong": 0.1913
+     }
+    },
+    {
+     "a": 214.43,
+     "b": 218.27,
+     "who": "Taewoong",
+     "srcT": 211.53,
+     "f0": 173.9,
+     "own": 0.2201,
+     "other": {
+      "Didi": 0.1913
+     }
+    },
+    {
+     "a": 219.89,
+     "b": 225.29,
+     "who": "Taewoong",
+     "srcT": 216.99,
+     "f0": 211.1,
+     "own": 0.2268,
+     "other": {
+      "Didi": 0.0888
+     }
+    },
+    {
+     "a": 226.37,
+     "b": 230.21,
+     "who": "Taewoong",
+     "srcT": 223.47,
+     "f0": 210.5,
+     "own": 0.2634,
+     "other": {
+      "Didi": 0.1533
+     }
+    },
+    {
+     "a": 231.59,
+     "b": 236.81,
+     "who": "Taewoong",
+     "srcT": 228.69,
+     "f0": 166.7,
+     "own": 0.2774,
+     "other": {
+      "Didi": 0.1803
+     }
+    },
+    {
+     "a": 238.31,
+     "b": 242.45,
+     "who": "Taewoong",
+     "srcT": 235.41,
+     "f0": 160.0,
+     "own": 0.3026,
+     "other": {
+      "Didi": 0.1247
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 5.44,
+    "bestLagSec": 4.1,
+    "headToVoiceP50Sec": 4.049,
+    "headToVoiceP95Sec": 5.733,
+    "endToVoiceP50Sec": 0.185,
+    "endToVoiceP95Sec": 2.538,
+    "driftSec": -0.69,
+    "tailOverrunSec": 2.5,
+    "nMatched": 28
+   },
+   "quality": {
+    "activeSec": 155.05,
+    "dbfsMedian": -26.1,
+    "dbfsStdev": 3.86,
+    "clipPpm": 0.0,
+    "microGaps": 77
+   },
+   "voiceAll": {
+    "segments": 28,
+    "ownCos": 0.1898,
+    "wrongShare": 0.25,
+    "dubBetweenCos": 0.7266,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 28,
+     "sameSideShare": 0.75
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 9,
+      "ownCos": 0.1167,
+      "f0MedianHz": 200.0
+     },
+     "Taewoong": {
+      "n": 19,
+      "ownCos": 0.2244,
+      "f0MedianHz": 153.8
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 21,
+    "ownCos": 0.1917,
+    "wrongShare": 0.333,
+    "dubBetweenCos": 0.6471,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 21,
+     "sameSideShare": 0.762
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 6,
+      "ownCos": 0.1,
+      "f0MedianHz": 205.2
+     },
+     "Taewoong": {
+      "n": 15,
+      "ownCos": 0.2284,
+      "f0MedianHz": 153.8
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1149
+    },
+    "confidence_mean": 0.978,
+    "chars": 1396
+   },
+   "rows": [
+    {
+     "a": 4.55,
+     "b": 7.37,
+     "who": "Didi",
+     "srcT": 0.45,
+     "f0": 181.8,
+     "own": 0.1599,
+     "other": {
+      "Taewoong": 0.0516
+     }
+    },
+    {
+     "a": 7.67,
+     "b": 9.95,
+     "who": "Taewoong",
+     "srcT": 3.57,
+     "f0": 285.7,
+     "own": 0.0225,
+     "other": {
+      "Didi": -0.1051
+     }
+    },
+    {
+     "a": 11.39,
+     "b": 13.61,
+     "who": "Didi",
+     "srcT": 7.29,
+     "f0": 190.5,
+     "own": 0.0667,
+     "other": {
+      "Taewoong": 0.0147
+     }
+    },
+    {
+     "a": 13.97,
+     "b": 22.79,
+     "who": "Taewoong",
+     "srcT": 9.87,
+     "f0": 142.9,
+     "own": 0.2467,
+     "other": {
+      "Didi": 0.1141
+     }
+    },
+    {
+     "a": 24.11,
+     "b": 29.51,
+     "who": "Taewoong",
+     "srcT": 20.01,
+     "f0": 133.3,
+     "own": 0.2348,
+     "other": {
+      "Didi": 0.1934
+     }
+    },
+    {
+     "a": 29.99,
+     "b": 33.11,
+     "who": "Didi",
+     "srcT": 25.89,
+     "f0": 258.3,
+     "own": 0.2242,
+     "other": {
+      "Taewoong": 0.0692
+     }
+    },
+    {
+     "a": 33.71,
+     "b": 49.07,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 166.7,
+     "own": 0.3338,
+     "other": {
+      "Didi": 0.1543
+     }
+    },
+    {
+     "a": 49.61,
+     "b": 51.77,
+     "who": "Didi",
+     "srcT": 45.51,
+     "f0": 250.0,
+     "own": 0.0958,
+     "other": {
+      "Taewoong": 0.0063
+     }
+    },
+    {
+     "a": 53.45,
+     "b": 91.85,
+     "who": "Taewoong",
+     "srcT": 49.35,
+     "f0": 137.9,
+     "own": 0.195,
+     "other": {
+      "Didi": 0.1155
+     }
+    },
+    {
+     "a": 93.47,
+     "b": 113.75,
+     "who": "Taewoong",
+     "srcT": 89.37,
+     "f0": 133.3,
+     "own": 0.3651,
+     "other": {
+      "Didi": 0.1197
+     }
+    },
+    {
+     "a": 115.25,
+     "b": 120.11,
+     "who": "Taewoong",
+     "srcT": 111.15,
+     "f0": 129.0,
+     "own": 0.204,
+     "other": {
+      "Didi": -0.0091
+     }
+    },
+    {
+     "a": 120.71,
+     "b": 124.07,
+     "who": "Didi",
+     "srcT": 116.61,
+     "f0": 200.0,
+     "own": 0.1689,
+     "other": {
+      "Taewoong": 0.1752
+     }
+    },
+    {
+     "a": 124.31,
+     "b": 126.89,
+     "who": "Taewoong",
+     "srcT": 120.21,
+     "f0": 125.0,
+     "own": 0.1451,
+     "other": {
+      "Didi": 0.1022
+     }
+    },
+    {
+     "a": 127.91,
+     "b": 136.49,
+     "who": "Didi",
+     "srcT": 123.81,
+     "f0": 210.5,
+     "own": 0.0625,
+     "other": {
+      "Taewoong": 0.1521
+     }
+    },
+    {
+     "a": 136.79,
+     "b": 139.37,
+     "who": "Taewoong",
+     "srcT": 132.69,
+     "f0": 160.0,
+     "own": 0.1244,
+     "other": {
+      "Didi": 0.1439
+     }
+    },
+    {
+     "a": 141.17,
+     "b": 166.97,
+     "who": "Taewoong",
+     "srcT": 137.07,
+     "f0": 153.8,
+     "own": 0.2038,
+     "other": {
+      "Didi": 0.0791
+     }
+    },
+    {
+     "a": 168.05,
+     "b": 170.45,
+     "who": "Taewoong",
+     "srcT": 163.95,
+     "f0": 160.0,
+     "own": 0.1893,
+     "other": {
+      "Didi": 0.0671
+     }
+    },
+    {
+     "a": 170.81,
+     "b": 174.77,
+     "who": "Didi",
+     "srcT": 166.71,
+     "f0": 200.0,
+     "own": 0.0938,
+     "other": {
+      "Taewoong": 0.1518
+     }
+    },
+    {
+     "a": 175.19,
+     "b": 186.35,
+     "who": "Taewoong",
+     "srcT": 171.09,
+     "f0": 210.5,
+     "own": 0.1697,
+     "other": {
+      "Didi": 0.2525
+     }
+    },
+    {
+     "a": 186.47,
+     "b": 189.59,
+     "who": "Didi",
+     "srcT": 182.37,
+     "f0": 133.3,
+     "own": 0.0952,
+     "other": {
+      "Taewoong": 0.3662
+     }
+    },
+    {
+     "a": 190.25,
+     "b": 199.61,
+     "who": "Taewoong",
+     "srcT": 186.15,
+     "f0": 153.8,
+     "own": 0.2578,
+     "other": {
+      "Didi": 0.0911
+     }
+    },
+    {
+     "a": 201.83,
+     "b": 212.51,
+     "who": "Taewoong",
+     "srcT": 197.73,
+     "f0": 129.0,
+     "own": 0.2813,
+     "other": {
+      "Didi": 0.0618
+     }
+    },
+    {
+     "a": 213.71,
+     "b": 215.33,
+     "who": "Didi",
+     "srcT": 209.61,
+     "f0": 222.2,
+     "own": 0.0837,
+     "other": {
+      "Taewoong": 0.1565
+     }
+    },
+    {
+     "a": 215.63,
+     "b": 219.47,
+     "who": "Taewoong",
+     "srcT": 211.53,
+     "f0": 181.8,
+     "own": 0.3584,
+     "other": {
+      "Didi": 0.1762
+     }
+    },
+    {
+     "a": 221.09,
+     "b": 226.49,
+     "who": "Taewoong",
+     "srcT": 216.99,
+     "f0": 173.9,
+     "own": 0.246,
+     "other": {
+      "Didi": 0.1426
+     }
+    },
+    {
+     "a": 227.57,
+     "b": 231.41,
+     "who": "Taewoong",
+     "srcT": 223.47,
+     "f0": 190.5,
+     "own": 0.3518,
+     "other": {
+      "Didi": 0.1399
+     }
+    },
+    {
+     "a": 232.79,
+     "b": 238.01,
+     "who": "Taewoong",
+     "srcT": 228.69,
+     "f0": 160.0,
+     "own": 0.19,
+     "other": {
+      "Didi": 0.1131
+     }
+    },
+    {
+     "a": 239.51,
+     "b": 243.65,
+     "who": "Taewoong",
+     "srcT": 235.41,
+     "f0": 133.3,
+     "own": 0.1438,
+     "other": {
+      "Didi": 0.0577
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 243926,
+     "total_tokens": 6331,
+     "input_tokens": 2015,
+     "output_tokens": 4316,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 1967
+     },
+     "output_tokens_details": {
+      "text_tokens": 1047,
+      "audio_tokens": 3269
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 2.82,
+    "bestLagSec": 2.9,
+    "headToVoiceP50Sec": 4.875,
+    "headToVoiceP95Sec": 87.993,
+    "endToVoiceP50Sec": 0.496,
+    "endToVoiceP95Sec": 2.867,
+    "driftSec": 1.84,
+    "tailOverrunSec": 28.26,
+    "nMatched": 29
+   },
+   "quality": {
+    "activeSec": 161.9,
+    "dbfsMedian": -25.8,
+    "dbfsStdev": 2.74,
+    "clipPpm": 0.0,
+    "microGaps": 50
+   },
+   "voiceAll": {
+    "segments": 82,
+    "ownCos": 0.5753,
+    "wrongShare": 0.11,
+    "dubBetweenCos": 0.4496,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 82,
+     "sameSideShare": 0.878
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 20,
+      "ownCos": 0.4753,
+      "f0MedianHz": 200.0
+     },
+     "Taewoong": {
+      "n": 62,
+      "ownCos": 0.6076,
+      "f0MedianHz": 110.3
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 64,
+    "ownCos": 0.5862,
+    "wrongShare": 0.109,
+    "dubBetweenCos": 0.4419,
+    "pitch": {
+     "midHz": 160.8,
+     "judged": 64,
+     "sameSideShare": 0.875
+    },
+    "perPerson": {
+     "Didi": {
+      "n": 15,
+      "ownCos": 0.4953,
+      "f0MedianHz": 190.5
+     },
+     "Taewoong": {
+      "n": 49,
+      "ownCos": 0.614,
+      "f0MedianHz": 111.1
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "ja",
+    "languages": {
+     "ja": 1263
+    },
+    "confidence_mean": 0.988,
+    "chars": 1554
+   },
+   "rows": [
+    {
+     "a": 3.35,
+     "b": 4.2,
+     "who": "Didi",
+     "srcT": 0.45,
+     "f0": 222.2,
+     "own": 0.1317,
+     "other": {
+      "Taewoong": 0.0516
+     }
+    },
+    {
+     "a": 4.9,
+     "b": 6.25,
+     "who": "Didi",
+     "srcT": 0.45,
+     "f0": 222.2,
+     "own": 0.22,
+     "other": {
+      "Taewoong": 0.0727
+     }
+    },
+    {
+     "a": 8.0,
+     "b": 9.6,
+     "who": "Taewoong",
+     "srcT": 3.57,
+     "f0": 235.3,
+     "own": 0.2802,
+     "other": {
+      "Didi": 0.4694
+     }
+    },
+    {
+     "a": 12.0,
+     "b": 14.25,
+     "who": "Didi",
+     "srcT": 6.09,
+     "f0": 258.3,
+     "own": 0.5535,
+     "other": {
+      "Taewoong": 0.0843
+     }
+    },
+    {
+     "a": 14.75,
+     "b": 16.8,
+     "who": "Taewoong",
+     "srcT": 11.19,
+     "f0": 97.6,
+     "own": 0.7798,
+     "other": {
+      "Didi": 0.1461
+     }
+    },
+    {
+     "a": 21.0,
+     "b": 21.8,
+     "who": "Taewoong",
+     "srcT": 11.19,
+     "f0": 81.6,
+     "own": 0.6822,
+     "other": {
+      "Didi": 0.1672
+     }
+    },
+    {
+     "a": 22.75,
+     "b": 26.0,
+     "who": "Taewoong",
+     "srcT": 11.19,
+     "f0": 117.6,
+     "own": 0.7202,
+     "other": {
+      "Didi": 0.2008
+     }
+    },
+    {
+     "a": 27.6,
+     "b": 28.75,
+     "who": "Taewoong",
+     "srcT": 11.19,
+     "f0": 97.6,
+     "own": 0.691,
+     "other": {
+      "Didi": 0.188
+     }
+    },
+    {
+     "a": 31.6,
+     "b": 33.5,
+     "who": "Taewoong",
+     "srcT": 12.15,
+     "f0": 100.0,
+     "own": 0.6429,
+     "other": {
+      "Didi": 0.1405
+     }
+    },
+    {
+     "a": 34.1,
+     "b": 35.5,
+     "who": "Didi",
+     "srcT": 7.47,
+     "f0": 266.7,
+     "own": 0.5093,
+     "other": {
+      "Taewoong": 0.0903
+     }
+    },
+    {
+     "a": 35.85,
+     "b": 37.5,
+     "who": "Didi",
+     "srcT": 7.47,
+     "f0": 222.2,
+     "own": 0.6615,
+     "other": {
+      "Taewoong": 0.1831
+     }
+    },
+    {
+     "a": 37.85,
+     "b": 38.95,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 116.2,
+     "own": 0.5661,
+     "other": {
+      "Didi": 0.072
+     }
+    },
+    {
+     "a": 39.7,
+     "b": 41.0,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 153.8,
+     "own": 0.7363,
+     "other": {
+      "Didi": 0.1972
+     }
+    },
+    {
+     "a": 41.65,
+     "b": 42.45,
+     "who": "Taewoong",
+     "srcT": 29.61,
+     "f0": 195.2,
+     "own": -0.0983,
+     "other": {
+      "Didi": 0.5056
+     }
+    },
+    {
+     "a": 50.0,
+     "b": 54.05,
+     "who": "Taewoong",
+     "srcT": 38.13,
+     "f0": 108.1,
+     "own": 0.712,
+     "other": {
+      "Didi": 0.1762
+     }
+    },
+    {
+     "a": 54.5,
+     "b": 55.95,
+     "who": "Taewoong",
+     "srcT": 38.13,
+     "f0": 105.3,
+     "own": 0.6273,
+     "other": {
+      "Didi": 0.2111
+     }
+    },
+    {
+     "a": 56.6,
+     "b": 58.0,
+     "who": "Taewoong",
+     "srcT": 38.13,
+     "f0": 95.2,
+     "own": 0.6132,
+     "other": {
+      "Didi": 0.198
+     }
+    },
+    {
+     "a": 58.35,
+     "b": 59.45,
+     "who": "Didi",
+     "srcT": 45.69,
+     "f0": 250.0,
+     "own": 0.4157,
+     "other": {
+      "Taewoong": -0.012
+     }
+    },
+    {
+     "a": 60.5,
+     "b": 62.5,
+     "who": "Didi",
+     "srcT": 45.69,
+     "f0": 190.5,
+     "own": 0.5875,
+     "other": {
+      "Taewoong": -0.0118
+     }
+    },
+    {
+     "a": 64.85,
+     "b": 67.4,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 125.0,
+     "own": 0.7425,
+     "other": {
+      "Didi": 0.188
+     }
+    },
+    {
+     "a": 69.6,
+     "b": 71.45,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 117.6,
+     "own": 0.5235,
+     "other": {
+      "Didi": 0.1398
+     }
+    },
+    {
+     "a": 71.8,
+     "b": 73.15,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 93.0,
+     "own": 0.5801,
+     "other": {
+      "Didi": 0.1122
+     }
+    },
+    {
+     "a": 74.2,
+     "b": 75.25,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 151.0,
+     "own": 0.5738,
+     "other": {
+      "Didi": 0.1809
+     }
+    },
+    {
+     "a": 76.0,
+     "b": 77.3,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 121.2,
+     "own": 0.635,
+     "other": {
+      "Didi": 0.1703
+     }
+    },
+    {
+     "a": 78.0,
+     "b": 79.1,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 142.9,
+     "own": 0.5624,
+     "other": {
+      "Didi": 0.1297
+     }
+    },
+    {
+     "a": 81.1,
+     "b": 84.5,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 105.3,
+     "own": 0.7254,
+     "other": {
+      "Didi": 0.1602
+     }
+    },
+    {
+     "a": 85.25,
+     "b": 86.65,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 114.3,
+     "own": 0.617,
+     "other": {
+      "Didi": 0.16
+     }
+    },
+    {
+     "a": 87.8,
+     "b": 90.85,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 117.6,
+     "own": 0.6329,
+     "other": {
+      "Didi": 0.1987
+     }
+    },
+    {
+     "a": 91.55,
+     "b": 94.3,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 129.0,
+     "own": 0.6291,
+     "other": {
+      "Didi": 0.1964
+     }
+    },
+    {
+     "a": 96.05,
+     "b": 98.0,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 108.1,
+     "own": 0.6073,
+     "other": {
+      "Didi": 0.1984
+     }
+    },
+    {
+     "a": 99.8,
+     "b": 101.25,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 173.9,
+     "own": 0.6187,
+     "other": {
+      "Didi": 0.1702
+     }
+    },
+    {
+     "a": 101.85,
+     "b": 104.8,
+     "who": "Taewoong",
+     "srcT": 55.83,
+     "f0": 112.7,
+     "own": 0.674,
+     "other": {
+      "Didi": 0.2157
+     }
+    },
+    {
+     "a": 108.3,
+     "b": 113.5,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 105.3,
+     "own": 0.7719,
+     "other": {
+      "Didi": 0.2089
+     }
+    },
+    {
+     "a": 115.05,
+     "b": 116.2,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 114.3,
+     "own": 0.5702,
+     "other": {
+      "Didi": 0.1864
+     }
+    },
+    {
+     "a": 116.65,
+     "b": 119.3,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 95.2,
+     "own": 0.5619,
+     "other": {
+      "Didi": 0.1379
+     }
+    },
+    {
+     "a": 120.9,
+     "b": 123.6,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 111.1,
+     "own": 0.6949,
+     "other": {
+      "Didi": 0.1319
+     }
+    },
+    {
+     "a": 125.7,
+     "b": 127.35,
+     "who": "Taewoong",
+     "srcT": 23.91,
+     "f0": 108.1,
+     "own": 0.7055,
+     "other": {
+      "Didi": 0.1787
+     }
+    },
+    {
+     "a": 128.0,
+     "b": 128.8,
+     "who": "Taewoong",
+     "srcT": 23.91,
+     "f0": 137.9,
+     "own": 0.513,
+     "other": {
+      "Didi": 0.1534
+     }
+    },
+    {
+     "a": 129.25,
+     "b": 130.5,
+     "who": "Taewoong",
+     "srcT": 23.91,
+     "f0": 88.9,
+     "own": 0.7021,
+     "other": {
+      "Didi": 0.1359
+     }
+    },
+    {
+     "a": 131.1,
+     "b": 132.0,
+     "who": "Taewoong",
+     "srcT": 23.91,
+     "f0": 94.4,
+     "own": 0.6631,
+     "other": {
+      "Didi": 0.1166
+     }
+    },
+    {
+     "a": 134.85,
+     "b": 136.8,
+     "who": "Didi",
+     "srcT": 117.45,
+     "f0": 173.9,
+     "own": 0.6687,
+     "other": {
+      "Taewoong": 0.0018
+     }
+    },
+    {
+     "a": 138.95,
+     "b": 140.5,
+     "who": "Didi",
+     "srcT": 117.45,
+     "f0": 111.1,
+     "own": 0.1995,
+     "other": {
+      "Taewoong": 0.7336
+     }
+    },
+    {
+     "a": 140.95,
+     "b": 141.9,
+     "who": "Didi",
+     "srcT": 124.05,
+     "f0": 190.5,
+     "own": 0.5376,
+     "other": {
+      "Taewoong": -0.0064
+     }
+    },
+    {
+     "a": 142.35,
+     "b": 144.5,
+     "who": "Didi",
+     "srcT": 124.05,
+     "f0": 200.0,
+     "own": 0.6336,
+     "other": {
+      "Taewoong": 0.0635
+     }
+    },
+    {
+     "a": 147.8,
+     "b": 150.8,
+     "who": "Didi",
+     "srcT": 124.05,
+     "f0": 190.5,
+     "own": 0.6767,
+     "other": {
+      "Taewoong": 0.0979
+     }
+    },
+    {
+     "a": 152.25,
+     "b": 153.65,
+     "who": "Didi",
+     "srcT": 124.05,
+     "f0": 200.0,
+     "own": 0.4883,
+     "other": {
+      "Taewoong": 0.1533
+     }
+    },
+    {
+     "a": 154.2,
+     "b": 155.8,
+     "who": "Didi",
+     "srcT": 124.05,
+     "f0": 103.9,
+     "own": 0.1175,
+     "other": {
+      "Taewoong": 0.6288
+     }
+    },
+    {
+     "a": 156.3,
+     "b": 158.55,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 108.1,
+     "own": 0.6947,
+     "other": {
+      "Didi": 0.1327
+     }
+    },
+    {
+     "a": 159.0,
+     "b": 161.5,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 100.0,
+     "own": 0.6734,
+     "other": {
+      "Didi": 0.1594
+     }
+    },
+    {
+     "a": 161.95,
+     "b": 164.9,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 93.0,
+     "own": 0.6593,
+     "other": {
+      "Didi": 0.2005
+     }
+    },
+    {
+     "a": 166.25,
+     "b": 167.55,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 95.2,
+     "own": 0.6341,
+     "other": {
+      "Didi": 0.1978
+     }
+    },
+    {
+     "a": 169.25,
+     "b": 170.8,
+     "who": "Taewoong",
+     "srcT": 81.81,
+     "f0": 117.6,
+     "own": 0.6657,
+     "other": {
+      "Didi": 0.1771
+     }
+    },
+    {
+     "a": 171.35,
+     "b": 173.45,
+     "who": "Taewoong",
+     "srcT": 73.71,
+     "f0": 114.3,
+     "own": 0.7116,
+     "other": {
+      "Didi": 0.1205
+     }
+    },
+    {
+     "a": 174.1,
+     "b": 175.9,
+     "who": "Taewoong",
+     "srcT": 73.71,
+     "f0": 114.3,
+     "own": 0.7622,
+     "other": {
+      "Didi": 0.1562
+     }
+    },
+    {
+     "a": 178.3,
+     "b": 181.35,
+     "who": "Taewoong",
+     "srcT": 73.71,
+     "f0": 108.1,
+     "own": 0.7178,
+     "other": {
+      "Didi": 0.1464
+     }
+    },
+    {
+     "a": 183.95,
+     "b": 184.8,
+     "who": "Taewoong",
+     "srcT": 73.71,
+     "f0": 235.3,
+     "own": 0.0983,
+     "other": {
+      "Didi": 0.4377
+     }
+    },
+    {
+     "a": 186.9,
+     "b": 188.8,
+     "who": "Taewoong",
+     "srcT": 163.95,
+     "f0": 210.5,
+     "own": 0.2113,
+     "other": {
+      "Didi": 0.6629
+     }
+    },
+    {
+     "a": 190.65,
+     "b": 192.75,
+     "who": "Didi",
+     "srcT": 166.83,
+     "f0": 222.2,
+     "own": 0.6669,
+     "other": {
+      "Taewoong": 0.045
+     }
+    },
+    {
+     "a": 193.25,
+     "b": 194.05,
+     "who": "Didi",
+     "srcT": 166.83,
+     "f0": 190.5,
+     "own": 0.3092,
+     "other": {
+      "Taewoong": -0.0461
+     }
+    },
+    {
+     "a": 194.95,
+     "b": 196.3,
+     "who": "Didi",
+     "srcT": 167.19,
+     "f0": 235.3,
+     "own": 0.6096,
+     "other": {
+      "Taewoong": 0.0946
+     }
+    },
+    {
+     "a": 197.0,
+     "b": 199.0,
+     "who": "Didi",
+     "srcT": 167.19,
+     "f0": 114.3,
+     "own": 0.2422,
+     "other": {
+      "Taewoong": 0.6691
+     }
+    },
+    {
+     "a": 199.65,
+     "b": 200.7,
+     "who": "Taewoong",
+     "srcT": 171.33,
+     "f0": 97.6,
+     "own": 0.5928,
+     "other": {
+      "Didi": 0.2062
+     }
+    },
+    {
+     "a": 202.35,
+     "b": 203.95,
+     "who": "Taewoong",
+     "srcT": 171.33,
+     "f0": 111.1,
+     "own": 0.669,
+     "other": {
+      "Didi": 0.1998
+     }
+    },
+    {
+     "a": 204.45,
+     "b": 205.55,
+     "who": "Taewoong",
+     "srcT": 171.33,
+     "f0": 96.4,
+     "own": 0.6326,
+     "other": {
+      "Didi": 0.2026
+     }
+    },
+    {
+     "a": 207.2,
+     "b": 208.3,
+     "who": "Taewoong",
+     "srcT": 171.33,
+     "f0": 87.0,
+     "own": 0.5672,
+     "other": {
+      "Didi": 0.0991
+     }
+    },
+    {
+     "a": 208.65,
+     "b": 210.3,
+     "who": "Taewoong",
+     "srcT": 171.33,
+     "f0": 200.0,
+     "own": 0.1161,
+     "other": {
+      "Didi": 0.6908
+     }
+    },
+    {
+     "a": 211.25,
+     "b": 212.7,
+     "who": "Didi",
+     "srcT": 182.55,
+     "f0": 181.8,
+     "own": 0.6046,
+     "other": {
+      "Taewoong": 0.013
+     }
+    },
+    {
+     "a": 213.65,
+     "b": 215.2,
+     "who": "Didi",
+     "srcT": 182.55,
+     "f0": 266.7,
+     "own": 0.6721,
+     "other": {
+      "Taewoong": 0.1569
+     }
+    },
+    {
+     "a": 217.35,
+     "b": 219.85,
+     "who": "Taewoong",
+     "srcT": 186.15,
+     "f0": 111.1,
+     "own": 0.7558,
+     "other": {
+      "Didi": 0.1602
+     }
+    },
+    {
+     "a": 220.2,
+     "b": 222.8,
+     "who": "Taewoong",
+     "srcT": 186.15,
+     "f0": 105.3,
+     "own": 0.6632,
+     "other": {
+      "Didi": 0.128
+     }
+    },
+    {
+     "a": 225.75,
+     "b": 229.2,
+     "who": "Taewoong",
+     "srcT": 64.23,
+     "f0": 97.6,
+     "own": 0.7296,
+     "other": {
+      "Didi": 0.196
+     }
+    },
+    {
+     "a": 229.7,
+     "b": 231.75,
+     "who": "Taewoong",
+     "srcT": 64.23,
+     "f0": 90.9,
+     "own": 0.7256,
+     "other": {
+      "Didi": 0.1987
+     }
+    },
+    {
+     "a": 232.3,
+     "b": 233.75,
+     "who": "Taewoong",
+     "srcT": 64.23,
+     "f0": 97.6,
+     "own": 0.6946,
+     "other": {
+      "Didi": 0.1912
+     }
+    },
+    {
+     "a": 234.4,
+     "b": 235.5,
+     "who": "Taewoong",
+     "srcT": 64.23,
+     "f0": 105.3,
+     "own": 0.6088,
+     "other": {
+      "Didi": 0.1575
+     }
+    },
+    {
+     "a": 237.2,
+     "b": 238.0,
+     "who": "Taewoong",
+     "srcT": 64.23,
+     "f0": 222.2,
+     "own": 0.0226,
+     "other": {
+      "Didi": 0.4867
+     }
+    },
+    {
+     "a": 239.85,
+     "b": 241.8,
+     "who": "Taewoong",
+     "srcT": 212.07,
+     "f0": 95.2,
+     "own": 0.7042,
+     "other": {
+      "Didi": 0.2043
+     }
+    },
+    {
+     "a": 243.5,
+     "b": 246.0,
+     "who": "Taewoong",
+     "srcT": 212.07,
+     "f0": 108.1,
+     "own": 0.7032,
+     "other": {
+      "Didi": 0.1865
+     }
+    },
+    {
+     "a": 250.1,
+     "b": 252.9,
+     "who": "Taewoong",
+     "srcT": 207.93,
+     "f0": 114.3,
+     "own": 0.8028,
+     "other": {
+      "Didi": 0.1573
+     }
+    },
+    {
+     "a": 256.1,
+     "b": 257.3,
+     "who": "Taewoong",
+     "srcT": 207.93,
+     "f0": 109.6,
+     "own": 0.5756,
+     "other": {
+      "Didi": 0.1361
+     }
+    },
+    {
+     "a": 260.95,
+     "b": 263.75,
+     "who": "Taewoong",
+     "srcT": 165.99,
+     "f0": 117.6,
+     "own": 0.6974,
+     "other": {
+      "Didi": 0.1956
+     }
+    },
+    {
+     "a": 264.25,
+     "b": 266.4,
+     "who": "Taewoong",
+     "srcT": 162.27,
+     "f0": 112.7,
+     "own": 0.6906,
+     "other": {
+      "Didi": 0.2085
+     }
+    },
+    {
+     "a": 267.0,
+     "b": 268.25,
+     "who": "Taewoong",
+     "srcT": 162.27,
+     "f0": 112.7,
+     "own": 0.6309,
+     "other": {
+      "Didi": 0.091
+     }
+    }
+   ]
+  }
+ }
+}

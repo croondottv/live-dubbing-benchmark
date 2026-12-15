@@ -1,0 +1,422 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 3,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up window (Bruni until 25.39s, Ghebali from 25.3s). Dub starts ~3-4s behind original French at 0.4s with a generic neutral female voice; two speakers are distinguishable by 25.3s, though lagging slightly behind the -18 dB source."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Mixed window (Bruni steady-state, Ghebali warm-up until 69.25s). Distinct female voices, but 28.7-40.4s has noticeable mid-sentence pauses ('No, not... really...'), 'ils me prennent la temperature' is rendered 'at close range' (~45s), and Ghebali's 48.8s interjection is dropped."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 4,
+   "persona": 4,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Transitions to full steady-state after Ghebali passes 69.25s. Good voice separation between Bruni's warmer, calmer tone and Ghebali's brighter voice; fluent phrasing and smooth turn-taking."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 4,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Very smooth pacing and natural English ('pedocriminality', 'vulnerable people') with clear, consistent speaker identity and no noticeable lag or distortion."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 4,
+   "persona": 5,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Idiomatic translation ('digital natives' at ~123s), clear speaker differentiation during rapid back-and-forth around 136-141s, and natural emotional delivery."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 4,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Smooth flow, though 'TikTok France' is omitted at ~155.7s ('That's not nice') and 'les filleux sont detestes' (~168s) is mistranslated as 'girls usually hate each other for'."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Excellent conversational flow and distinct voices, even cleanly inserting Ghebali's brief 'It's incredible' interjection at ~192.5s without disrupting Bruni's sentence."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 4,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Smooth ending with accurate meaning ('I never talk about relationships on TV' at ~237s); slight French pronunciation on 'Incredible' (~219.6s) and 'Zinedine' preserved."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.4,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, I'm not in love with women. I have always been in love only with"
+  },
+  {
+   "origSec": 25.3,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Have you never been drawn to a role that society has imposed on you?"
+  },
+  {
+   "origSec": 28.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No, not really. On the contrary, I'm not particularly attracted to"
+  },
+  {
+   "origSec": 40.6,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "You never read the comments."
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "But I have never read a single comment. I sometimes feel embarrassed around people"
+  },
+  {
+   "origSec": 48.8,
+   "speaker": "Carla Ghebali",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 50.5,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, really, I've never looked at them, a TV show, a podcast, or anything"
+  },
+  {
+   "origSec": 54.2,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I understand. I don't watch them either, but earlier you said something I'd like"
+  },
+  {
+   "origSec": 67.8,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "That makes me happy. But social media really isn't something for our generation."
+  },
+  {
+   "origSec": 74.8,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "The real thing is that people from my generation can get into it in a"
+  },
+  {
+   "origSec": 85.0,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Social media isn't your thing?"
+  },
+  {
+   "origSec": 86.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I mean, we're just not used to it. We need to understand that we're"
+  },
+  {
+   "origSec": 102.5,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And you don't find that dangerous?"
+  },
+  {
+   "origSec": 104.0,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, it's extremely dangerous for children. It absolutely has to be monitored."
+  },
+  {
+   "origSec": 114.6,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And also people with mental illnesses, and also vulnerable people."
+  },
+  {
+   "origSec": 119.3,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So how do you approach this subject with your children on social media?"
+  },
+  {
+   "origSec": 122.3,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "My children are digital natives, so they are both quite involved in it,"
+  },
+  {
+   "origSec": 131.4,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Did you know that your daughter Julia has become an icon on TikTok?"
+  },
+  {
+   "origSec": 136.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, my dear, and they even banned her. It's TikTok."
+  },
+  {
+   "origSec": 139.8,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "TikTok banned her. But why?"
+  },
+  {
+   "origSec": 141.2,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "But they banned her, even though there are fake accounts of her that have"
+  },
+  {
+   "origSec": 149.1,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "We've written to them, we've written to them, but it feels like it's just machines."
+  },
+  {
+   "origSec": 152.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, maybe TikTok France will see this interview, they'll reactivate her account."
+  },
+  {
+   "origSec": 155.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "That's not nice. There are lots of fake accounts, you see."
+  },
+  {
+   "origSec": 159.0,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I saw that, and I thought they were all her accounts."
+  },
+  {
+   "origSec": 160.7,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No, it's not her. Poor thing. No, it's not her."
+  },
+  {
+   "origSec": 162.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "And did you know that from what little we've seen, because it was only two"
+  },
+  {
+   "origSec": 177.5,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "She's very, very cute. But when I told her, you're not going to go and"
+  },
+  {
+   "origSec": 193.0,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "of the new, totally new generation. And she's not at all..."
+  },
+  {
+   "origSec": 204.7,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Of course. And she also has the right to act like all young girls her age."
+  },
+  {
+   "origSec": 207.9,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "To make funny videos. There's nothing wrong with that."
+  },
+  {
+   "origSec": 211.1,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Really, there's nothing wrong with it. I get the impression she has a personality"
+  },
+  {
+   "origSec": 213.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "She has a good temperament. She has a very cheerful character. She's also very determined."
+  },
+  {
+   "origSec": 219.6,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Incredible. So Carla, we've seen a lot of fake relationships attributed to you."
+  },
+  {
+   "origSec": 225.8,
+   "speaker": "Carla Ghebali",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Or is it true? For example, with Mick Jagger, who was just a friend,"
+  },
+  {
+   "origSec": 234.9,
+   "speaker": "Carla Bruni",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, that was false. Donald Trump, that was false. Of course, I never talk"
+  }
+ ],
+ "strengths": [
+  "Consistent, zero-swap speaker separation throughout the 240s clip, with Bruni rendered in a warmer, calmer female voice and Ghebali in a brighter, younger female voice.",
+  "Fluent, idiomatic English translations (e.g., 'digital natives' at ~123s) and natural conversational flow in steady-state windows (90-240s).",
+  "Clean handling of rapid back-and-forth exchanges and brief interjections in steady state, such as Ghebali's 'It's incredible' at ~192.5s."
+ ],
+ "failures": [
+  "Ghebali's brief turn at 48.8-50.5s ('Eh bien, vraiment, je pense...') is dropped/swallowed into Bruni's following turn ('Well, really...').",
+  "Initial warm-up lag of ~3-4s at 0.4s and choppy mid-sentence pauses between 28.7-40.4s.",
+  "Minor translation/omission slips: 'ils me prennent la temperature' rendered as 'at close range' (~45s), 'TikTok France' omitted at ~155.7s, and 'les filleux sont detestes' (~168s) mistranslated as 'girls usually hate each other for'."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

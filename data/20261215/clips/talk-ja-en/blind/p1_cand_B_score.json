@@ -1,0 +1,314 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 4,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up for both speakers. Distinct female voices, but a critical pronoun error at ~10s ('When she was in kindergarten, she became a photographer' instead of 'I') and awkward 'with this one' at ~24s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 4,
+   "persona": 3,
+   "natural": 3,
+   "flow": 2,
+   "overall": 2,
+   "note": "Hoshiyumi warmup until 48.37s, Nozomi steady-state from 25.45s. Major failure at ~30-42s: Hoshiyumi's 27.0-38.6s turn is duplicated verbatim in 3rd person ('She's such a hotshot'), pushing the dub ~10s behind the original; 58.5s backchannel merges into Nozomi's voice."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 3,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. Fluent translation of Nozomi's backstory, but the ~10s lag from the earlier duplication persists and Nozomi's trailing clause ('That's how it was' from 59.7s) is split into Hoshiyumi's voice."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 4,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. Clean voice separation, but Hoshiyumi's 100.7s paraphrase flips to 1st person ('I just wanted a hobby to take the place of my daughter' instead of 'you'), and ~8-10s lag continues."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 3,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Speaker attribution error around ~137s: Hoshiyumi's 136.7s line ('I want to take even cuter pictures of them') is spoken in Nozomi's voice, and 139.4s is omitted."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 3,
+   "persona": 4,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Very natural, idiomatic English for the photography class story, though Nozomi's closing clause from 149.9s ('That's when I realized that') is spoken in Hoshiyumi's voice."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Smooth pacing, clear speaker separation, and natural, accurate English throughout 180-210s."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 4,
+   "persona": 3,
+   "natural": 3,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state. Smooth delivery synced to the end, but Hoshiyumi's final turn (236.4s) flips perspective to 1st person ('I didn't have any connections' instead of 'you')."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "My name is I am a photographer. I live in Nagoya. I have a child"
+  },
+  {
+   "origSec": 22.9,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Yes, thank you. So, it's already been four years with this one, right?"
+  },
+  {
+   "origSec": 27.0,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "It feels like it's already been four years, but at the same time it"
+  },
+  {
+   "origSec": 40.3,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, I see. Was there a specific reason that got you started?"
+  },
+  {
+   "origSec": 42.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "The reason is, well, I've always lacked confidence in myself, and I wanted to"
+  },
+  {
+   "origSec": 59.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "I just said, whatever, Yumi-chan, what do you want to do?"
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I've lived my whole life without any hobbies, but when my daughter was born,"
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I had been living for my daughter 24 hours a day until then."
+  },
+  {
+   "origSec": 93.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So, I wanted a hobby, and I've always liked cameras, so I decided to"
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "So it really wasn't for work or anything. I just wanted a hobby to"
+  },
+  {
+   "origSec": 106.6,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "As my daughter grows up, I want to be able to let go of her"
+  },
+  {
+   "origSec": 121.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So, I first went to a DSLR photography class for moms who want to take"
+  },
+  {
+   "origSec": 127.5,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, really. So, at first was taking pictures of your child your main focus?"
+  },
+  {
+   "origSec": 136.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 3,
+   "heard": "I want to take even cuter pictures of them."
+  },
+  {
+   "origSec": 143.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Uh, I see. That's interesting. But now you focus on taking photos of entrepreneurs."
+  },
+  {
+   "origSec": 149.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Well, when I first went to that class for moms, I realized that photography is"
+  },
+  {
+   "origSec": 175.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And when I saw the photos taken of myself, even though I used to lack"
+  },
+  {
+   "origSec": 187.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "On the other hand, if my hair was a bit messy, I think, I should"
+  },
+  {
+   "origSec": 198.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So, why not turn it into a job? That's how it started."
+  },
+  {
+   "origSec": 202.6,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see. So the subject changed to adults, and you kind of practiced by"
+  },
+  {
+   "origSec": 213.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And then, from there, it shifted again to focus on entrepreneurs. That's how it"
+  },
+  {
+   "origSec": 218.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, that's correct. At that time, I really felt the power of photography, and"
+  },
+  {
+   "origSec": 228.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "But I was a stay-at-home mom, so how could I, as a stay-at-home mom, suddenly"
+  },
+  {
+   "origSec": 236.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "Yeah. I didn't have any connections."
+  }
+ ],
+ "strengths": [
+  "Clear, natural-sounding English TTS voices with good timbre differentiation between Nozomi (brighter) and Hoshiyumi (warmer/lower).",
+  "High translation fluency and fidelity on long monologue turns in steady state (e.g., 42.8-58.5s, 64.0-92.4s, 149.9-202.3s).",
+  "Clean audio quality with no severe clipping or distortion, and recovers timing sync by the final 180-240s windows."
+ ],
+ "failures": [
+  "Verbatim ~10s duplication of Hoshiyumi's 27.0-38.6s turn around 30-42s, causing a ~10s lag through the middle of the clip.",
+  "Frequent pronoun/perspective errors: Nozomi's intro says 'she became a photographer' (0.5s), Hoshiyumi says 'She's such a hotshot' in 3rd person (27.0s), and Hoshiyumi twice paraphrases Nozomi in 1st person ('I just wanted a hobby...' at 100.7s, 'I didn't have any connections' at 236.4s).",
+  "Occasional speaker-attribution swaps at turn boundaries: Hoshiyumi's 136.7s line is spoken in Nozomi's voice, and trailing clauses of Nozomi's 59.7s and 149.9s turns are spoken in Hoshiyumi's voice."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

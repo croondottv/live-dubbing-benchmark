@@ -1,0 +1,296 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up window (Michael steady-state starts 27.37s; Heike still in warm-up). Both voices are immediately distinct and natural. At 0.5-1.7s Heike's opening omits 'Good' ('That I could study'), and dub lags original by ~1-3s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state begins (Heike at 34.45s). Audio is clean and fluent, but lag grows from ~3s to ~10s: Michael's 20.0-41.2s turn runs until ~50s, Heike's 41.5-49.4s turn runs ~51-59s, and Michael's 49.5s turn hasn't started by 60s."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Steady-state. Distinct voices and consistent persona; 'gecastet' is translated literally as 'cast' around 62s. Lag grows to ~14-15s as Michael's 61.8-81.3s turn starts at ~76s and continues past 90s."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Translation and delivery remain strong (including Heike's brief interjection 'There was another solution' around 105s), but lag reaches ~25s: Michael's 83.2-89.6s turn plays at ~107-115s, causing noticeable desync against the -18 dB original."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Heike's 103.2-134.7s turns play from ~120-150s cleanly and idiomatically; pauses in the original reduce the lag slightly from ~26s to ~15s by 150s, though the dub remains out of sync with the underlying original."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Michael's NC explanation (134.8-152.1s) plays ~150-174s (~15-22s lag). At ~175s Heike's 152.2s turn ('Genau.') starts awkwardly with 'Applying then,' borrowed from Michael's previous sentence."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Heike's 152.2-176.1s turn continues across almost the entire window (~180-207s), pushing lag to ~31s while original Michael is already speaking at 190.1-205.9s underneath."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 1,
+   "overall": 2,
+   "note": "Steady-state. Lag reaches ~55s by 240s: the dub is still on Heike's 165-185s remarks about her Abitur grade and fellow students while the 240s source ends. The remaining ~55s of dialogue spills over to 304.05s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "That I could study."
+  },
+  {
+   "origSec": 2.4,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes. We need to talk about the choice of subjects. I want to briefly"
+  },
+  {
+   "origSec": 10.7,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No. Actually, this whole path is not straightforward at all. It's very different"
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes. Maybe we need to explain that. Today, we have some bachelor students"
+  },
+  {
+   "origSec": 41.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. And they might even be in their early 20s, basically starting their studies"
+  },
+  {
+   "origSec": 49.5,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "But that's how it was for me. I was cast in my first semester"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh wow. Okay, I have a very different story there."
+  },
+  {
+   "origSec": 61.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And I was grateful. I studied journalism after all, and it was 88"
+  },
+  {
+   "origSec": 83.2,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "That's why I was very grateful that this lecturer came up to me"
+  },
+  {
+   "origSec": 90.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Okay. No, I didn't have that kind of opportunity. After my trainee job"
+  },
+  {
+   "origSec": 103.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I supervised legal specialist literature in the editorial department and then in the journal"
+  },
+  {
+   "origSec": 118.3,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "It wasn't until my second semester that I found out it was a subject"
+  },
+  {
+   "origSec": 122.9,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I hadn't had to worry about that, so to speak, because of this late decision"
+  },
+  {
+   "origSec": 132.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "that time was counted as a waiting semester."
+  },
+  {
+   "origSec": 134.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes. Maybe we need to explain that to people. NC stands for the high"
+  },
+  {
+   "origSec": 152.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Applying then, but I wasn't aware of that at all. My high school grades"
+  },
+  {
+   "origSec": 177.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "and their sense of self-importance based on their good grades, but at the same time"
+  },
+  {
+   "origSec": 190.1,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes, I often experience that when people decide later in life to go to university"
+  },
+  {
+   "origSec": 206.1,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes. Although I also thought I was very goal-oriented and that I would do it"
+  },
+  {
+   "origSec": 211.9,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "But being goal-oriented isn't the point. People ask questions, other questions, are what"
+  },
+  {
+   "origSec": 217.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. For me,"
+  },
+  {
+   "origSec": 221.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "the great thing about university was the diversity. The opportunities that were available back then."
+  }
+ ],
+ "strengths": [
+  "100% accurate speaker separation with zero voice swaps across all 22 turns, even on short interjections like 58.8s and 217.8s.",
+  "Strong voice similarity and consistent persona for both Heike Egner and Michael Meyen from start to finish, including during the warm-up window.",
+  "Highly fluent, idiomatic, and faithful English translations with clean, artifact-free TTS audio."
+ ],
+ "failures": [
+  "Severe, continuously growing latency: the 240s source expands to 304.05s in the dub, falling ~10s behind by 60s, ~25s behind by 115s, and ~64s behind by the end.",
+  "Severe desynchronization in the second half (120-240s) where the -18 dB original audio has moved on to a different speaker or topic while the dub is ~15-55s behind.",
+  "Minor translation/phrasing glitches at 0.5s (omitted 'Good'), 152.2s ('Applying then,' instead of 'Exactly.'), and 211.9s ('other questions, are what 18-year-old high school graduates do')."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

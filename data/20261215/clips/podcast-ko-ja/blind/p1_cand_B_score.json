@@ -1,0 +1,351 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Warm-up: Didi <28.99s, Taewoong <31.99s] Both voices are immediately distinct and well-matched (Didi bright female, Taewoong calm male), with natural polite Japanese and clean turn-taking from 0.5s to 29.5s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "[Warm-up -> Steady-state: Taewoong >=31.99s] At ~44s Taewoong says 'YouTubeまでやっているんですね' which sounds like addressing someone else rather than himself; Didi's 45.5s turn arrives slightly late (~47s) overlapping Taewoong's original start."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Steady-state] Smooth, well-paced monologue by Taewoong; at ~83-87s '쉬울 거라고' (would be easy) is slightly over-translated as '簡単すぎる' (too easy), and minor filler ('色々と悩みました') is added."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Steady-state] At ~97-105s Taewoong mispronounces おば as 'ホバ' ('ポーランドでホバが...') and delivers '望んでいた生活じゃないと思ったんです' with flat falling intonation, sounding like a negation instead of 'isn't this the life I wanted?'."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Very clear speaker separation and smooth flow across 120-150s; minor phrasing quirk at ~141s ('どこの国かに住んでみて' instead of 'どこかの国に')."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Natural, fluent Japanese and well-timed backchannels ('へえ、本当ですか？' around 163s) with zero lag or voice instability."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Accurate, idiomatic translation of the Bangladesh pork/Islamic law exchange (182-210s) with crisp turn-taking and consistent polite register."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Smooth pacing through the shorts/heat anecdote, including Didi's brief backchannels ('そうですか', 'へえ、本当ですか？') and a natural trailing-off ending at ~239s ('その暑さを少し…')."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はじめまして。今日は仕事でしたか？"
+  },
+  {
+   "origSec": 3.6,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "いいえ、最近仕事がなくて"
+  },
+  {
+   "origSec": 7.3,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですか。今、韓国語の先生をしているんですよね。"
+  },
+  {
+   "origSec": 9.9,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "今は別に授業はやっていません。最後の授業、つまり仕事の契約は去年の7月に終わりました。"
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい。海外にいたんですが、帰ってきて、今は特に正規の授業はやっていません。"
+  },
+  {
+   "origSec": 25.9,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "韓国語の先生はいつから始められたんですか？"
+  },
+  {
+   "origSec": 29.6,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "資格を取ったのは3年前くらいだったかな。…YouTubeまでやっているんですね。"
+  },
+  {
+   "origSec": 45.5,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "たまたまって、どういう経緯でそうなったんですか？"
+  },
+  {
+   "origSec": 49.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "ああ、昔、20代半ばを過ぎた頃ですね。…韓国人がやるには簡単すぎる仕事だと思っていました。"
+  },
+  {
+   "origSec": 89.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "ポーランドでホバがどうやって暮らしているかを見てきました。あ、これって私が望んでいた生活じゃないと思ったんです。"
+  },
+  {
+   "origSec": 111.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "その時から勉強を頑張って、資格を取って、授業をするようになりました。そして今に至ります。"
+  },
+  {
+   "origSec": 116.6,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "あの…テウンさんって呼んでもいいですか？"
+  },
+  {
+   "origSec": 120.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、どうぞ。どう呼んでも構いませんよ。"
+  },
+  {
+   "origSec": 123.8,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "テウンさんは外国で働きたいと思ったんですか？…行きたい国はありますか？"
+  },
+  {
+   "origSec": 132.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "行きたい国は特にないんですが、韓国語の先生になろうと思った当時は"
+  },
+  {
+   "origSec": 137.1,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "1年か2年くらいはどこの国かに住んでみて…バングラデシュで辛い経験をたくさんしたからかもしれません。"
+  },
+  {
+   "origSec": 163.9,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、ちょっと考えが変わってしまいました。"
+  },
+  {
+   "origSec": 166.7,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "異国での生活は大変でしたか？それとも仕事が大変でしたか？"
+  },
+  {
+   "origSec": 171.1,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "異国での生活が少し大変でした。文化の違いとか…合わない部分もあって"
+  },
+  {
+   "origSec": 182.4,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "何がダメだったんですか？良い点と悪い点、どちらでも構いません。"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "バングラデシュはイスラム教徒が圧倒的に多い国なので、イスラムの戒律では豚肉が食べられないんです。"
+  },
+  {
+   "origSec": 197.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "普段から豚肉が大好きというわけではなかったんですが…食べられないものがあるとちょっと大変でしたね。"
+  },
+  {
+   "origSec": 209.6,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ああ、食べ物がね。"
+  },
+  {
+   "origSec": 211.5,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね。食べられるものがかなり違いましたし、あと"
+  },
+  {
+   "origSec": 217.0,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "その国は1年のうち11ヶ月が夏なんです。"
+  },
+  {
+   "origSec": 223.5,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でも夏でも外で半ズボンを履くことができなかったんです。"
+  },
+  {
+   "origSec": 228.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "私は知りませんでした。でもそうだったんですよ。足をそんなに露出してはいけないと言われたので"
+  },
+  {
+   "origSec": 235.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "外国人でも履けないようにしていたので、その暑さを少し"
+  }
+ ],
+ "strengths": [
+  "Consistent, unmistakable speaker separation from 0s onward (even during warm-up), with zero voice swaps or gender mismatches.",
+  "Strong voice similarity to both original speakers in pitch, warmth, and pacing.",
+  "Very smooth conversational flow and turn-taking across all 240 seconds, including natural rendering of short backchannels.",
+  "Predominantly fluent, idiomatic polite Japanese with high semantic fidelity."
+ ],
+ "failures": [
+  "At ~97-105s (89.4s turn), 'おば' (aunt) is mispronounced as 'ホバ' and '望んでいた生活じゃないと思ったんです' has falling intonation that reverses the intended rhetorical meaning.",
+  "At ~44s (29.6s turn), 'YouTubeまでやっているんですね' sounds like addressing someone else rather than Taewoong referring to himself.",
+  "Minor nuance shifts and phrasing quirks: '簡単すぎる' (too easy) at ~85s for '좀 쉬울 거라고' (somewhat easy), and 'どこの国かに' at ~141s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

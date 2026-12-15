@@ -1,0 +1,165 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up (0-26.53s) and steady-state (26.53-30s). Consistent female voice with ~3s lag and clean audio, but drops main verbs ('think' at 4.5-8.5s, 'understand' at 19.5-24s), starts casual ('NASAって、多くの人がね') before shifting to polite register, and uses literal '地球観測衛星の群れ' around 14-15s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Cleanly stays silent during the 32-45s source pause with no hallucinations and keeps consistent polite register, but phrasing at 51-56s ('何十年も前から増加の結果として、温室効果ガスの濃度が上がることで') is fragmented/repetitive and '異常な天気' at 45s is slightly literal."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Slight trailing fragment at 60-67.5s ('〜ことだという。日々の暮らしの中で。'), followed by clean silence during 68-84s, and very natural, accurate delivery for the wildfire segment from 84-90s (spilling slightly past 90s due to ~3s lag)."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 1.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "NASAって、多くの人がね、宇宙を眺めてる私たちのことを"
+  },
+  {
+   "origSec": 4.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でも、一番大事な任務の一つは、NASAにあるのは、振り返って自分たちの地球を観測することなんです"
+  },
+  {
+   "origSec": 9.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "地球観測衛星の群れが 何十年もの観測ができるようになりました"
+  },
+  {
+   "origSec": 15.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "それが、どうやって、地球が複雑に絡み合った一つの仕組みとして"
+  },
+  {
+   "origSec": 21.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "大気の質や雲、海の生産性といったものが繋がっていると"
+  },
+  {
+   "origSec": 24.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それが私が考えることの一つです。毎年この時期になると"
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "残念ながら、異常な天気、こうした極端な変化 気候科学者が予測していたことの一つです"
+  },
+  {
+   "origSec": 48.0,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "何十年も前から増加の結果として、温室効果ガスの濃度が上がることで"
+  },
+  {
+   "origSec": 52.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そうした極端な変化を目の当たりにすると、毎年毎年、残念ながらこれもまた"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "気候変動はこれから起きることではなく、もう今、私たちが向き合っていることだという。日々の暮らしの中で"
+  },
+  {
+   "origSec": 80.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "山火事は本当に複雑な話です"
+  },
+  {
+   "origSec": 83.1,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "一般的に、おそらく視聴者の多くもご存じの通り、アメリカ西部の山火事の頻度は"
+  },
+  {
+   "origSec": 88.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "増えています。そして"
+  }
+ ],
+ "strengths": [
+  "Consistent, clear female voice throughout all 90s with no speaker/gender errors or audio distortion.",
+  "Handles long source silences (32-45s and 68-84s) cleanly without hallucinations or false triggers.",
+  "Maintains steady ~3-3.5s latency without growing lag or dropouts, and delivers the 84-90s segment naturally and accurately."
+ ],
+ "failures": [
+  "Drops main verbs in early warm-up turns ('think' at 4.5-8.5s and 'understand' at 19.5-24s), leaving incomplete Japanese clauses.",
+  "Occasional literal or awkward phrasing such as '地球観測衛星の群れ' (14-15s) and fragmented clause ordering at 51-56s ('何十年も前から増加の結果として、温室効果ガスの濃度が上がることで').",
+  "Brief register shift from casual ('NASAって、多くの人がね') in the opening phrase to polite desu-masu style for the rest of the clip."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

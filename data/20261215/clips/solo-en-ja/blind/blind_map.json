@@ -1,0 +1,13 @@
+{
+  "clip": "r1",
+  "targetLang": "Japanese",
+  "seed": 20261215,
+  "passes": {
+    "pass1": {
+      "p1_cand_A": "croon",
+      "p1_cand_B": "qwen",
+      "p1_cand_C": "openai",
+      "p1_cand_D": "gemini4"
+    }
+  }
+}

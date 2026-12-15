@@ -1,0 +1,163 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 4,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up (0-26.53s) and steady-state transition (26.53-30s). Consistent female voice, but starts with a spurious '皆さん' at 2.6s, translates 'our own planet' as '自分たちと惑星' (~11s), uses literal '衛星の群' (~16s), mispronounces air quality as 'おうききつ' (~25.5s), and lags ~6.5s behind the source by 30s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state (30-60s). Prior turn finishes at 34.4s (~6.5s lag). The 41.9s turn has a noticeable ~4s mid-sentence pause between '極端化は' (49.5s) and '気候科学者が' (53.5s), and '変化と極端化' (~47.5s) is slightly awkward, though the greenhouse gas explanation is accurate."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state (60-90s). Lag stays 7-8s throughout; 'another sign' is mistranslated as '鉄の印' (~69.5s), and the final turns spill past 90s to 95.2s with a garbled fragment 'うそうから見られました' at 94.2s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 1.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "皆さん NASAというと、宇宙を見つめる私たちを思い浮かべる人が多いですが"
+  },
+  {
+   "origSec": 4.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "NASAの最も重要な任務の一つは、自分たちと惑星を振り返って観測することです"
+  },
+  {
+   "origSec": 9.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そしてNASAが持つ地球観測衛星の群は、何十年もの観測を積み重ねさせてくれました"
+  },
+  {
+   "origSec": 15.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そのおかげで、地球が複雑で相互につながったシステムとしてどう働くのか"
+  },
+  {
+   "origSec": 21.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "大気質や雲、海の生産力がすべてどう結びついているのかを理解できるのです"
+  },
+  {
+   "origSec": 24.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だから私はこの時期になると毎年そのことを思い返します"
+  },
+  {
+   "origSec": 41.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "ええ、残念ながら、こうした奇妙な天気や変化と極端化は"
+  },
+  {
+   "origSec": 48.0,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "気候科学者が温室効果ガス濃度の増加の結果として何十年も前から起きると予測してきたものの1つです"
+  },
+  {
+   "origSec": 52.6,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "そしてその極端な変化が年々見られると、残念ながら気候変動は"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "未来に起こることではなく、今まさに私たちが日々対処しているという鉄の印なのです"
+  },
+  {
+   "origSec": 80.9,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ええ、山火事は本当に複雑な問題です"
+  },
+  {
+   "origSec": 83.1,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "一般に視聴者の多くもご存知でしょうが、アメリカ西部では山火事の頻度が増えています"
+  },
+  {
+   "origSec": 88.5,
+   "speaker": "LesleyOtt",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 2,
+   "heard": "うそうから見られました"
+  }
+ ],
+ "strengths": [
+  "Consistent female voice identity and polite です/ます register across the entire 90s clip with no dropped turns.",
+  "Accurate handling of complex scientific clauses such as greenhouse gas concentrations (53.5-60.2s) and Western U.S. wildfire frequency (88.5-93.7s)."
+ ],
+ "failures": [
+  "Growing latency of 6-8 seconds in steady-state, causing speech to spill 5.2s past the 90s source clip, plus a ~4s mid-sentence pause at 49.5-53.5s.",
+  "Lexical and pronunciation errors: spurious '皆さん' (2.6s), '自分たちと惑星' (~11s), mispronounced air quality 'おうききつ' (~25.5s), '鉄の印' for 'another sign' (~69.5s), and garbled 'うそうから見られました' at 94.2s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

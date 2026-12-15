@@ -1,0 +1,554 @@
+{
+ "clips": {
+  "interview-de-en": {
+   "croon": {
+    "overall": 4.12,
+    "who": 4.88,
+    "natural": 3.88,
+    "flow": 4.12,
+    "voice": 4.68,
+    "translation": 4.5,
+    "wrongPerson": 0,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 3.25,
+    "who": 5,
+    "natural": 4.62,
+    "flow": 2.38,
+    "voice": 4,
+    "translation": 4.82,
+    "wrongPerson": 0,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 4.12,
+    "who": 5,
+    "natural": 4.12,
+    "flow": 4.5,
+    "voice": 4,
+    "translation": 4.64,
+    "wrongPerson": 0,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 2.25,
+    "who": 1,
+    "natural": 4.38,
+    "flow": 4,
+    "voice": 1.64,
+    "translation": 4.86,
+    "wrongPerson": 8,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  },
+  "interview-es-en": {
+   "croon": {
+    "overall": 3.75,
+    "who": 4.62,
+    "natural": 4,
+    "flow": 3.5,
+    "voice": 3.75,
+    "translation": 4.62,
+    "wrongPerson": 0,
+    "utterances": 8,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 4.12,
+    "who": 4.38,
+    "natural": 4.12,
+    "flow": 3.88,
+    "voice": 3.88,
+    "translation": 4.62,
+    "wrongPerson": 0,
+    "utterances": 8,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 2.25,
+    "who": 2.12,
+    "natural": 4,
+    "flow": 2.88,
+    "voice": 1.75,
+    "translation": 5,
+    "wrongPerson": 3,
+    "utterances": 8,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 3.5,
+    "who": 1.12,
+    "natural": 3.75,
+    "flow": 4,
+    "voice": 2,
+    "translation": 4.88,
+    "wrongPerson": 0,
+    "utterances": 8,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  },
+  "interview-fr-en": {
+   "croon": {
+    "overall": 4.12,
+    "who": 4.88,
+    "natural": 3.88,
+    "flow": 4.12,
+    "voice": 3,
+    "translation": 4.81,
+    "wrongPerson": 0,
+    "utterances": 36,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 4.25,
+    "who": 4,
+    "natural": 4.62,
+    "flow": 4.12,
+    "voice": 3.81,
+    "translation": 4.81,
+    "wrongPerson": 0,
+    "utterances": 36,
+    "foundShare": 0.972,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 2.62,
+    "who": 1,
+    "natural": 3.38,
+    "flow": 3.5,
+    "voice": 2,
+    "translation": 4.48,
+    "wrongPerson": 0,
+    "utterances": 29,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 3,
+    "who": 1,
+    "natural": 3.5,
+    "flow": 3.75,
+    "voice": 2,
+    "translation": 4.45,
+    "wrongPerson": 0,
+    "utterances": 29,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  },
+  "podcast-en-es": {
+   "croon": {
+    "overall": 4.12,
+    "who": 4.75,
+    "natural": 3.88,
+    "flow": 4.38,
+    "voice": 3.7,
+    "translation": 4.17,
+    "wrongPerson": 0,
+    "utterances": 30,
+    "foundShare": 0.967,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 2.62,
+    "who": 5,
+    "natural": 3.88,
+    "flow": 2.12,
+    "voice": 3.9,
+    "translation": 4.5,
+    "wrongPerson": 0,
+    "utterances": 30,
+    "foundShare": 0.967,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 4.25,
+    "who": 4.62,
+    "natural": 4.12,
+    "flow": 4.5,
+    "voice": 3.63,
+    "translation": 4.5,
+    "wrongPerson": 2,
+    "utterances": 30,
+    "foundShare": 0.967,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 2,
+    "who": 1,
+    "natural": 4,
+    "flow": 3.75,
+    "voice": 2.5,
+    "translation": 4.53,
+    "wrongPerson": 14,
+    "utterances": 30,
+    "foundShare": 0.967,
+    "windows": 8
+   }
+  },
+  "podcast-ko-ja": {
+   "croon": {
+    "overall": 4.62,
+    "who": 5,
+    "natural": 4.5,
+    "flow": 4.75,
+    "voice": 4,
+    "translation": 4.93,
+    "wrongPerson": 0,
+    "utterances": 28,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 4.62,
+    "who": 5,
+    "natural": 4.38,
+    "flow": 4.88,
+    "voice": 4,
+    "translation": 4.86,
+    "wrongPerson": 0,
+    "utterances": 28,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 4.25,
+    "who": 4.88,
+    "natural": 3.88,
+    "flow": 4.12,
+    "voice": 3.89,
+    "translation": 4.5,
+    "wrongPerson": 0,
+    "utterances": 28,
+    "foundShare": 0.964,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 2.25,
+    "who": 1,
+    "natural": 4.75,
+    "flow": 3.38,
+    "voice": 1.96,
+    "translation": 4.93,
+    "wrongPerson": 19,
+    "utterances": 28,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  },
+  "podcast-zh-ja": {
+   "croon": {
+    "overall": 4.25,
+    "who": 5,
+    "natural": 4.25,
+    "flow": 5,
+    "voice": 4,
+    "translation": 4.78,
+    "wrongPerson": 0,
+    "utterances": 23,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 3,
+    "who": 5,
+    "natural": 3.88,
+    "flow": 2.25,
+    "voice": 4,
+    "translation": 4.83,
+    "wrongPerson": 0,
+    "utterances": 23,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 4.12,
+    "who": 4.5,
+    "natural": 4.12,
+    "flow": 4.5,
+    "voice": 3.91,
+    "translation": 4.43,
+    "wrongPerson": 0,
+    "utterances": 23,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 3,
+    "who": 1,
+    "natural": 3.38,
+    "flow": 3.62,
+    "voice": 2,
+    "translation": 4.34,
+    "wrongPerson": 0,
+    "utterances": 29,
+    "foundShare": 0.966,
+    "windows": 8
+   }
+  },
+  "solo-en-ja": {
+   "croon": {
+    "overall": 3.67,
+    "who": 5,
+    "natural": 3.33,
+    "flow": 4,
+    "voice": 3,
+    "translation": 4.46,
+    "wrongPerson": 0,
+    "utterances": 13,
+    "foundShare": 1.0,
+    "windows": 3
+   },
+   "qwen": {
+    "overall": 4.33,
+    "who": 5,
+    "natural": 4.33,
+    "flow": 5,
+    "voice": 4,
+    "translation": 4.92,
+    "wrongPerson": 0,
+    "utterances": 13,
+    "foundShare": 1.0,
+    "windows": 3
+   },
+   "openai": {
+    "overall": 3,
+    "who": 5,
+    "natural": 3.33,
+    "flow": 3,
+    "voice": 3,
+    "translation": 4.15,
+    "wrongPerson": 0,
+    "utterances": 13,
+    "foundShare": 1.0,
+    "windows": 3
+   },
+   "gemini4": {
+    "overall": 4,
+    "who": 5,
+    "natural": 4.67,
+    "flow": 4,
+    "voice": 4,
+    "translation": 4.85,
+    "wrongPerson": 0,
+    "utterances": 13,
+    "foundShare": 1.0,
+    "windows": 3
+   }
+  },
+  "talk-ja-en": {
+   "croon": {
+    "overall": 4.38,
+    "who": 4.88,
+    "natural": 4.38,
+    "flow": 4.75,
+    "voice": 3.91,
+    "translation": 4.76,
+    "wrongPerson": 0,
+    "utterances": 33,
+    "foundShare": 0.97,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 3.38,
+    "who": 3.75,
+    "natural": 3.75,
+    "flow": 3.75,
+    "voice": 3.88,
+    "translation": 4.42,
+    "wrongPerson": 1,
+    "utterances": 24,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 3.12,
+    "who": 2,
+    "natural": 3.88,
+    "flow": 3.25,
+    "voice": 2,
+    "translation": 4.62,
+    "wrongPerson": 1,
+    "utterances": 24,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 3.62,
+    "who": 4.75,
+    "natural": 3.62,
+    "flow": 4,
+    "voice": 4,
+    "translation": 4.5,
+    "wrongPerson": 0,
+    "utterances": 24,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  },
+  "tech-en-ja": {
+   "croon": {
+    "overall": 4.25,
+    "who": 5,
+    "natural": 3.88,
+    "flow": 4.25,
+    "voice": 4,
+    "translation": 4.82,
+    "wrongPerson": 0,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "qwen": {
+    "overall": 3,
+    "who": 4.38,
+    "natural": 3.75,
+    "flow": 2.25,
+    "voice": 3.95,
+    "translation": 4.68,
+    "wrongPerson": 1,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   },
+   "openai": {
+    "overall": 3.62,
+    "who": 4.5,
+    "natural": 4.25,
+    "flow": 3.5,
+    "voice": 3.5,
+    "translation": 4.32,
+    "wrongPerson": 1,
+    "utterances": 22,
+    "foundShare": 0.909,
+    "windows": 8
+   },
+   "gemini4": {
+    "overall": 3,
+    "who": 2.75,
+    "natural": 3.5,
+    "flow": 3.12,
+    "voice": 3.05,
+    "translation": 4.5,
+    "wrongPerson": 5,
+    "utterances": 22,
+    "foundShare": 1.0,
+    "windows": 8
+   }
+  }
+ },
+ "duo": {
+  "croon": {
+   "overall": 4.2,
+   "who": 4.88,
+   "natural": 4.08,
+   "flow": 4.36,
+   "voice": 3.83,
+   "translation": 4.68,
+   "wrongPerson": 0,
+   "utterances": 202,
+   "foundShare": 0.99,
+   "windows": 64
+  },
+  "gemini4": {
+   "overall": 2.83,
+   "who": 1.7,
+   "natural": 3.86,
+   "flow": 3.7,
+   "voice": 2.4,
+   "translation": 4.59,
+   "wrongPerson": 46,
+   "utterances": 192,
+   "foundShare": 0.99,
+   "windows": 64
+  },
+  "openai": {
+   "overall": 3.55,
+   "who": 3.58,
+   "natural": 3.97,
+   "flow": 3.84,
+   "voice": 3.19,
+   "translation": 4.52,
+   "wrongPerson": 7,
+   "utterances": 186,
+   "foundShare": 0.978,
+   "windows": 64
+  },
+  "qwen": {
+   "overall": 3.53,
+   "who": 4.56,
+   "natural": 4.12,
+   "flow": 3.2,
+   "voice": 3.92,
+   "translation": 4.7,
+   "wrongPerson": 2,
+   "utterances": 193,
+   "foundShare": 0.99,
+   "windows": 64
+  }
+ },
+ "solo": {
+  "croon": {
+   "overall": 3.67,
+   "who": 5,
+   "natural": 3.33,
+   "flow": 4,
+   "voice": 3,
+   "translation": 4.46,
+   "wrongPerson": 0,
+   "utterances": 13,
+   "foundShare": 1.0,
+   "windows": 3
+  },
+  "qwen": {
+   "overall": 4.33,
+   "who": 5,
+   "natural": 4.33,
+   "flow": 5,
+   "voice": 4,
+   "translation": 4.92,
+   "wrongPerson": 0,
+   "utterances": 13,
+   "foundShare": 1.0,
+   "windows": 3
+  },
+  "openai": {
+   "overall": 3,
+   "who": 5,
+   "natural": 3.33,
+   "flow": 3,
+   "voice": 3,
+   "translation": 4.15,
+   "wrongPerson": 0,
+   "utterances": 13,
+   "foundShare": 1.0,
+   "windows": 3
+  },
+  "gemini4": {
+   "overall": 4,
+   "who": 5,
+   "natural": 4.67,
+   "flow": 4,
+   "voice": 4,
+   "translation": 4.85,
+   "wrongPerson": 0,
+   "utterances": 13,
+   "foundShare": 1.0,
+   "windows": 3
+  }
+ }
+}

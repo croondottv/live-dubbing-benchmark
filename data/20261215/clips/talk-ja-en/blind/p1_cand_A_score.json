@@ -1,0 +1,395 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 4,
+   "persona": 4,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "[Warm-up: Nozomi <25.45s, Hoshiyumi <48.37s] Voices are already distinct, but 0.5s has dangling 'My name is', ~8s has incomplete 'This years', and ~12s has a pronoun error ('she became a photographer' instead of 'I')."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Warm-up/Steady-state transition: Hoshiyumi steady-state starts 48.37s] Clear speaker separation and smooth turn-taking; minor grammar slip at ~56s ('I never done them')."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Natural, idiomatic delivery and consistent voices; 1.0s backchannel at 84.5s is omitted without hurting comprehension."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Smooth pacing and accurate, natural phrasing throughout (e.g., ~100.7s Hoshiyumi's empathetic follow-up and ~106.6s Nozomi's reflection)."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "[Steady-state] Rapid back-and-forth turns (132.8-143.7s) are handled cleanly with zero voice swaps; ~147s slightly simplifies '起業家さんの写真が中心' to 'mainly photos now'."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "[Steady-state] Good audio clarity; slightly awkward phrasing at ~163s ('the subjects became like the students each other') and ~1-2s lag during Nozomi's long turn (149.9-174.3s) that catches up by 180s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Very natural, expressive delivery (e.g., ~187.7s 'my hair's a mess, so I should tidy myself up') with crisp speaker handoff at 202.6s."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "[Steady-state] Smooth, well-synced, and accurate through the end of the clip (218.9-238.8s)."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "My name is... I work as a photographer. I live in Nagoya. This years..."
+  },
+  {
+   "origSec": 22.9,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Okay, thank you. I see now. So it's been four years already."
+  },
+  {
+   "origSec": 27.0,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, or rather, already, I mean. It's only been four years."
+  },
+  {
+   "origSec": 38.6,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, six. Yeah, that's right, that's right."
+  },
+  {
+   "origSec": 40.3,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, I see. So what was the trigger? Was there something?"
+  },
+  {
+   "origSec": 42.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "The trigger was, um, for a long time, um, I never had confidence"
+  },
+  {
+   "origSec": 58.5,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, really."
+  },
+  {
+   "origSec": 59.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Whatever's fine. Yumi, what do you want to do? That's the kind of person"
+  },
+  {
+   "origSec": 64.0,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I lived with no hobbies at all, and then when my daughter was born"
+  },
+  {
+   "origSec": 84.5,
+   "speaker": "Hoshiyumi",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Until then, 24 hours a day, I'd lived with my daughter as my whole hobby"
+  },
+  {
+   "origSec": 93.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "So, I wanted a hobby. I'd always liked cameras, so I thought I'd take lessons."
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, so it really wasn't for work or anything. You were just looking for"
+  },
+  {
+   "origSec": 106.6,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Right. Um, as my daughter grows up from here, um, so I can let go"
+  },
+  {
+   "origSec": 121.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "A hobby, um, taking cute photos of kids, I went to a DSLR class"
+  },
+  {
+   "origSec": 127.5,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, really? So at first, was it mainly shooting your kid, that kind of thing?"
+  },
+  {
+   "origSec": 132.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Uh, yeah, yeah, yeah."
+  },
+  {
+   "origSec": 135.0,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Right, a hobby, since it's my own kid."
+  },
+  {
+   "origSec": 136.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "A hobby, my own kid. My own kid. Cuter and cuter."
+  },
+  {
+   "origSec": 139.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, I see. And the subject is your kid too, basically."
+  },
+  {
+   "origSec": 140.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "But then I moved away from that."
+  },
+  {
+   "origSec": 141.8,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah, I see, I see, I see."
+  },
+  {
+   "origSec": 143.7,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Oh, really? But now you shoot entrepreneurs, um, so it's mainly photos now."
+  },
+  {
+   "origSec": 149.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Um, so, the camera, um, at first, when I went to that class for moms"
+  },
+  {
+   "origSec": 175.5,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "And when I saw photos of myself that others had taken, I, um, had no"
+  },
+  {
+   "origSec": 187.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "On the other hand, like, my hair's a mess, so I should tidy myself up"
+  },
+  {
+   "origSec": 198.8,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I want to shoot adult women. Then why not make it my job? That's how"
+  },
+  {
+   "origSec": 202.6,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, I see. So then, um, your subjects changed to adults, well, like practice"
+  },
+  {
+   "origSec": 212.2,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, yeah, that's right."
+  },
+  {
+   "origSec": 213.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I see, I see. But then from there, it changed again. This time toward entrepreneurs."
+  },
+  {
+   "origSec": 218.9,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yeah, right? That's right. And right around then, the power of photos is amazing."
+  },
+  {
+   "origSec": 228.7,
+   "speaker": "Nozomi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Since I was a full-time housewife, me, a full-time housewife, suddenly saying"
+  },
+  {
+   "origSec": 236.4,
+   "speaker": "Hoshiyumi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah, right. And you had no connections either."
+  }
+ ],
+ "strengths": [
+  "Consistent, unmistakable voice separation between Nozomi and Hoshiyumi from 0s to 240s with zero speaker swaps, even during rapid back-and-forth exchanges (132.8-143.7s).",
+  "Natural, conversational English phrasing and pacing that preserves speaker persona, emotional tone, and hesitations without sounding robotic.",
+  "Tight real-time synchronization with minimal lag that recovers cleanly during natural pauses."
+ ],
+ "failures": [
+  "Pronoun/subject error during warm-up at ~12s: 'When my daughter was in kindergarten, she became a photographer' instead of 'I became a photographer'.",
+  "Fragmented/incomplete phrasing in the opening warm-up (0.5-10s): dangling 'My name is' and 'This years'.",
+  "Minor grammar/wording slips: 'I never done them' (~56s) and 'the subjects became like the students each other' (~163s)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

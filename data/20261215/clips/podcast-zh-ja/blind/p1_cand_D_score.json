@@ -1,0 +1,359 @@
+{
+ "candidate": "p1_cand_D",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up window (健利 steady-state starts 25.27s; Eddie warm-up). Both speakers use the exact same flat male TTS voice with no speaker distinction; around 10-25s '禾木' is read 'ほもく' and '牛肉面' becomes '肉麺は肉麺はですから'."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 4,
+   "overall": 3,
+   "note": "Eddie enters steady-state at 34.45s. Rapid turns at 34.8-46s are indistinguishable by voice; at ~55s '学生嘛' is garbled as '主生街ですから' and 44.7s laughter is omitted."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 1,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Translation of 健利's story (60-89s) about pricing, scallops (ホタテ), and his grandmother is fluent and accurate, but single voice persists across the 89.9s speaker switch."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Eddie's question on costs (94-119s) is well-translated including rent, utilities, and labor, though '熬的' sounds like '自込んでいる' and single voice continues."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 1,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Idiomatic translation of MSG/bouillon temptation (122-135s), but rapid 135-140s turns between 健利 and Eddie sound like one speaker talking to themselves."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. TTS speeds up noticeably in 158-180s to keep up; ~170s '我觉得我可以' is mistranslated as 'これらのことのおかげで' and '操作' is used unnaturally for cooking."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. At ~203s 'どんな業界でそう思います' is ungrammatical, and at ~208s Eddie's '为什么请那个老板来' is severely mistranslated as 'なぜこの訴訟を踏んだのか'."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 1,
+   "persona": 3,
+   "natural": 3,
+   "flow": 3,
+   "overall": 3,
+   "note": "Steady-state. Fast, hurried TTS pacing throughout 210-239s; around 228s '酒吧' is misread as 'きゅうはち' before recovering with 'バー' at the end."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はいはいはいはい、そうです。もちろんその過程も実際にはとても難しいです"
+  },
+  {
+   "origSec": 10.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "ほもくには、つまり御社には私が初めて行った時、肉麺は肉麺はですから"
+  },
+  {
+   "origSec": 34.8,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それは私が考えたはずです"
+  },
+  {
+   "origSec": 37.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "なぜ前に良心とつけたのですか"
+  },
+  {
+   "origSec": 39.4,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それは私たちが本当に良心を込めて"
+  },
+  {
+   "origSec": 43.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そのスープを作っているからです"
+  },
+  {
+   "origSec": 44.7,
+   "speaker": "Eddie",
+   "found": false,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 45.8,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "他の人が良心がないというわけではありませんがこのスープを作るのは大変"
+  },
+  {
+   "origSec": 51.9,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "当時景美の地域で客層に合わせる必要がありました。主生街ですから"
+  },
+  {
+   "origSec": 60.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "最初はこの料理を美味しく作ろう、生き残らなければ次のステップに進めない"
+  },
+  {
+   "origSec": 75.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "うんうんうん、そうです。でも私自身は祖母が牛肉を食べないので"
+  },
+  {
+   "origSec": 79.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "昔祖母が会いに来た時はいつもこのスープを作って飲ませていました"
+  },
+  {
+   "origSec": 85.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですからこの部分は本当にうまく維持できていると思います。今でもそうです"
+  },
+  {
+   "origSec": 89.9,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "そして良心的な鶏スープ麺に鶏もも肉を合わせるなんて"
+  },
+  {
+   "origSec": 94.7,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "超クールです。1つ専門的な質問をしたいのですが、全て自込んでいるのであれば"
+  },
+  {
+   "origSec": 122.0,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ご自身の良心と葛藤している時、少し味の素を足しちゃおうかなとか"
+  },
+  {
+   "origSec": 135.6,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね、もちろんそうです"
+  },
+  {
+   "origSec": 136.8,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ですから、この点について葛藤したことはありますか"
+  },
+  {
+   "origSec": 140.1,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "正直に言いますが、絶対にあります。この商売は絶対に長く続けなければ"
+  },
+  {
+   "origSec": 147.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "従業員が最終的に辞めてしまった後、どこかに行ってしまうのではないか"
+  },
+  {
+   "origSec": 156.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "そうですね、本当に怖いです"
+  },
+  {
+   "origSec": 158.5,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "だからいっそのこと彼らにはっきり言いました。将来どこかで店を開くかも"
+  },
+  {
+   "origSec": 169.7,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "これらのことのおかげでインターネットが発達しているので、実際に自分で操作してみて"
+  },
+  {
+   "origSec": 180.2,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "本当にうまくいくとは限りません"
+  },
+  {
+   "origSec": 182.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、でも私は喜んで彼らと共有し"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "これらのことを分解して、なぜ今これを追加するのか説明したいと思っています"
+  },
+  {
+   "origSec": 195.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "つまり着実に進めて、問題点も見つかるかもしれないのでその時は微調整します"
+  },
+  {
+   "origSec": 200.3,
+   "speaker": "健利",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "この継続が最後には絶対に必要だと思います。どんな業界でそう思います"
+  },
+  {
+   "origSec": 207.5,
+   "speaker": "Eddie",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "なぜこの訴訟を踏んだのか実はもう1つ理由があります。このきゅうはちは"
+  }
+ ],
+ "strengths": [
+  "High turn coverage across the full 240s clip with no major dropouts or permanent latency drift.",
+  "Accurate and natural Japanese translation on most conversational and culinary segments (e.g., 60-146s on pricing, scallops, grandmother, and MSG/bouillon temptation).",
+  "Clean audio quality without clipping, static, or background bleed in the dubbed voice."
+ ],
+ "failures": [
+  "Zero speaker differentiation: both Eddie and 健利 are voiced by the exact same flat male TTS voice throughout all 240s, making rapid exchanges (34-46s, 135-140s, 180-208s) impossible to follow by voice.",
+  "Severe mistranslations at key points: '学生嘛' -> '主生街ですから' (~55s), '我觉得我可以' -> 'これらのことのおかげで' (~170s), '为什么请那个老板来' -> 'なぜこの訴訟を踏んだのか' (~208s), and '酒吧' misread as 'きゅうはち' (~228s).",
+  "Noticeably hurried, breathless TTS pacing in dense segments (158-239s) and uniform formal desu/masu register that flattens host/guest personality."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

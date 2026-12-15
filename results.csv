@@ -1,21 +1,41 @@
-clip,pair,speakers_type,is_duo,provider,blind_overall_all,blind_overall_sd,blind_overall_steady,blind_who_all,blind_voice_all,blind_voice_steady,blind_translation_all,blind_flow_all,blind_wrong_speaker_all,blind_wrong_speaker_steady,utterances_total,ttfa_sec,head_to_voice_p50_sec,tail_overrun_sec,ecapa_own_all,ecapa_own_steady,ecapa_between_all,ecapa_between_steady,ecapa_wrong_share_all,asr_recheck_conf
-tech-en-ja,en->ja,Female + Male,True,croon,4.12,0.12,4.24,4.79,3.77,3.96,4.59,4.5,0.0,0.0,22,1.89,3.519,4.38,0.3282,0.3486,0.3685,0.3298,0.081,0.973
-tech-en-ja,en->ja,Female + Male,True,gemini4,2.33,0.07,2.38,1.0,1.5,1.5,4.09,3.46,11.0,9.0,22,2.06,1.226,4.47,0.1693,0.163,0.886,0.9024,0.545,0.973
-tech-en-ja,en->ja,Female + Male,True,openai,3.17,0.31,3.19,4.71,2.56,2.56,4.2,3.5,0.0,0.0,22,2.35,4.916,6.3,0.1495,0.1515,0.8328,0.7471,0.409,0.958
-tech-en-ja,en->ja,Female + Male,True,qwen,2.08,0.14,1.95,4.42,2.09,2.07,4.44,1.42,1.0,1.0,22,4.62,45.944,117.07,0.2904,0.2972,0.4451,0.4441,0.076,0.983
-talk-ja-en,ja->en,Female + Female,True,croon,3.83,0.14,4.1,4.29,3.62,3.9,4.69,4.29,3.0,1.0,24,2.0,3.086,19.52,0.2251,0.2374,0.2719,0.2601,0.05,0.981
-talk-ja-en,ja->en,Female + Female,True,gemini4,2.29,0.07,2.29,1.0,2.0,2.0,4.46,3.62,10.0,7.0,24,2.33,1.671,3.42,0.0474,0.0375,0.9531,0.9417,0.63,0.988
-talk-ja-en,ja->en,Female + Female,True,openai,1.67,0.07,1.62,1.0,1.89,1.87,3.88,3.25,11.33,8.33,24,2.3,4.396,2.24,0.0533,0.0396,0.8868,0.8708,0.593,0.98
-talk-ja-en,ja->en,Female + Female,True,qwen,2.67,0.07,2.62,3.54,3.25,3.2,4.39,2.29,1.0,1.0,24,3.91,32.391,41.37,0.1926,0.1978,0.7155,0.6827,0.167,0.99
-podcast-ko-ja,ko->ja,Female + Male,True,croon,4.0,0.12,4.0,4.5,3.44,3.86,4.86,4.38,0.0,0.0,28,3.07,3.522,3.85,0.5236,0.5751,0.2153,0.2011,0.041,0.986
-podcast-ko-ja,ko->ja,Female + Male,True,gemini4,2.08,0.07,2.1,1.0,1.43,1.38,4.52,3.58,19.0,15.0,28,2.59,2.291,3.35,0.2448,0.2259,0.9313,0.9236,0.643,0.981
-podcast-ko-ja,ko->ja,Female + Male,True,openai,3.25,0.12,3.29,4.04,2.57,2.67,4.1,4.0,1.0,1.0,28,5.41,5.16,5.71,0.1659,0.1587,0.7224,0.6852,0.214,0.978
-podcast-ko-ja,ko->ja,Female + Male,True,qwen,3.71,0.31,3.81,4.29,3.05,3.11,4.86,3.83,2.0,1.0,28,2.77,5.403,15.28,0.5635,0.5748,0.5024,0.4912,0.138,0.988
-interview-es-en,es->en,Male + Male,True,croon,3.92,0.07,4.05,4.29,3.38,4.17,4.75,4.75,2.0,0.0,8,4.41,6.765,5.44,0.4503,0.4909,0.061,0.0141,0.0,0.983
-interview-es-en,es->en,Male + Male,True,gemini4,2.46,0.07,2.52,1.0,2.0,2.0,4.5,3.71,5.0,2.0,8,1.18,1.04,4.37,0.1265,0.1681,0.7188,0.827,0.625,0.99
-interview-es-en,es->en,Male + Male,True,openai,2.83,0.19,2.81,1.08,2.0,2.0,4.88,3.58,3.33,1.33,8,1.62,3.527,5.83,-0.0048,0.0009,0.2997,0.3283,0.75,0.982
-interview-es-en,es->en,Male + Male,True,qwen,3.96,0.07,4.1,4.83,3.5,3.92,4.5,4.0,0.0,0.0,8,3.91,218.594,18.5,0.3211,,0.3242,,0.062,0.988
-solo-en-ja,en->ja,"Single speaker (Female, control baseline)",False,croon,3.33,0.33,3.67,4.11,3.54,4.0,4.72,3.78,1.0,0.0,13,2.44,7.454,5.31,0.2207,0.2581,,,0.0,0.974
-solo-en-ja,en->ja,"Single speaker (Female, control baseline)",False,gemini4,3.56,0.19,3.33,4.67,3.0,3.0,4.56,3.56,0.0,0.0,13,1.98,1.645,4.42,0.1494,0.1682,,,0.0,0.985
-solo-en-ja,en->ja,"Single speaker (Female, control baseline)",False,openai,2.22,0.51,2.17,3.0,1.05,1.1,4.18,3.0,12.33,6.33,13,1.13,8.352,5.93,0.1205,0.1168,,,0.0,0.976
-solo-en-ja,en->ja,"Single speaker (Female, control baseline)",False,qwen,2.89,0.19,2.83,4.89,2.18,2.33,4.72,2.44,0.0,0.0,13,3.03,73.373,7.0,0.2725,,,,0.0,0.993
+scope,clip,pair,speakers,system,heard_lag_p50_sec,blind_overall_1_5,ecapa_wrong_voice_pct,dropped_utterances_pct,translation_accuracy_1_5,heard_lag_p90_sec,first_voice_sec,tail_overrun_sec,lag_growth_sec,speaker_separation_cos,blind_who_1_5,blind_natural_1_5,blind_flow_1_5,blind_voice_1_5,blind_wrong_person_count,target_lang_pct
+duo_8_summary,ALL_8_DUO_CLIPS,8_PAIRS,2_SPEAKERS,CROON,3.54,4.2,5.5,0.2,4.68,5.52,3.064,3.362,0.03,0.358,4.88,4.08,4.36,3.83,0,100.0
+duo_8_summary,ALL_8_DUO_CLIPS,8_PAIRS,2_SPEAKERS,Gemini 4 Live Translate,3.42,2.83,49.1,0.8,4.59,4.74,2.151,3.6,-0.42,0.949,1.7,3.86,3.7,2.4,46,100.0
+duo_8_summary,ALL_8_DUO_CLIPS,8_PAIRS,2_SPEAKERS,GPT Realtime Translate,3.84,3.55,39.7,1.2,4.52,6.39,3.758,3.631,0.3,0.763,3.58,3.97,3.84,3.19,7,100.0
+duo_8_summary,ALL_8_DUO_CLIPS,8_PAIRS,2_SPEAKERS,Qwen 3.8 LiveTranslate,34.11,3.53,12.4,1.2,4.7,81.69,3.92,66.412,49.02,0.476,4.56,4.12,3.2,3.92,2,100.0
+duo_clip,tech-en-ja,EN->JA,F+M,CROON,3.66,4.25,3.1,0.0,4.82,5.4,5.46,3.5,0.21,0.3113,5,3.88,4.25,4,0,100.0
+duo_clip,tech-en-ja,EN->JA,F+M,Gemini 4 Live Translate,3.72,3,50.0,0.0,4.5,5.46,3.41,5.55,-0.42,0.9584,2.75,3.5,3.12,3.05,5,100.0
+duo_clip,tech-en-ja,EN->JA,F+M,GPT Realtime Translate,3.72,3.62,27.3,1.6,4.32,7.22,4.66,3.55,-0.21,0.5881,4.5,4.25,3.5,3.5,1,99.7
+duo_clip,tech-en-ja,EN->JA,F+M,Qwen 3.8 LiveTranslate,56.1,3,5.6,0.0,4.68,85.98,4.76,94.1,54.75,0.2948,4.38,3.75,2.25,3.95,1,100.0
+duo_clip,talk-ja-en,JA->EN,F+F,CROON,3.54,4.38,8.2,0.0,4.76,4.85,2.25,3.3,0.96,0.2967,4.88,4.38,4.75,3.91,0,100.0
+duo_clip,talk-ja-en,JA->EN,F+F,Gemini 4 Live Translate,3.9,3.62,51.9,0.0,4.5,5.1,2.8,2.35,-0.45,0.9384,4.75,3.62,4,4,0,100.0
+duo_clip,talk-ja-en,JA->EN,F+F,GPT Realtime Translate,3.9,3.12,59.3,4.3,4.62,6.47,1.6,2.75,2.46,0.7893,2,3.88,3.25,2,1,100.0
+duo_clip,talk-ja-en,JA->EN,F+F,Qwen 3.8 LiveTranslate,32.43,3.38,10.6,6.4,4.42,44.65,4.0,46.3,20.82,0.5889,3.75,3.75,3.75,3.88,1,100.0
+duo_clip,podcast-ko-ja,KO->JA,F+M,CROON,3.72,4.62,1.4,0.0,4.93,5.71,1.75,3.5,0.78,0.2795,5,4.5,4.75,4,0,100.0
+duo_clip,podcast-ko-ja,KO->JA,F+M,Gemini 4 Live Translate,3.18,2.25,53.6,0.0,4.93,4.09,2.8,3.45,-0.48,0.9482,1,4.75,3.38,1.96,19,100.0
+duo_clip,podcast-ko-ja,KO->JA,F+M,GPT Realtime Translate,4.08,4.25,25.0,4.3,4.5,8.1,5.6,2.5,1.02,0.6471,4.88,3.88,4.12,3.89,0,100.0
+duo_clip,podcast-ko-ja,KO->JA,F+M,Qwen 3.8 LiveTranslate,17.79,4.62,11.0,1.4,4.86,27.11,2.9,28.25,18.48,0.4419,5,4.38,4.88,4,0,100.0
+duo_clip,interview-es-en,ES->EN,M+M,CROON,4.5,3.75,6.2,0.0,4.62,6.07,4.48,4.35,-1.17,0.0549,4.62,4,3.5,3.75,0,100.0
+duo_clip,interview-es-en,ES->EN,M+M,Gemini 4 Live Translate,3.24,3.5,62.5,0.0,4.88,4.1,0.98,4.9,0.0,0.9206,1.12,3.75,4,2,0,100.0
+duo_clip,interview-es-en,ES->EN,M+M,GPT Realtime Translate,5.28,2.25,50.0,0.0,5,7.94,5.83,2.65,1.11,0.6463,2.12,4,2.88,1.75,3,100.0
+duo_clip,interview-es-en,ES->EN,M+M,Qwen 3.8 LiveTranslate,7.44,4.12,6.3,0.0,4.62,13.12,4.13,7.7,-2.22,,4.38,4.12,3.88,3.88,0,100.0
+solo_control,solo-en-ja,EN->JA,Solo(F),CROON,3.39,3.67,0.0,0.0,4.46,4.44,3.97,2.4,-2.34,,5,3.33,4,3,0,100.0
+solo_control,solo-en-ja,EN->JA,Solo(F),Gemini 4 Live Translate,4.23,4,0.0,0.0,4.85,5.3,2.37,3.4,-1.71,,5,4.67,4,4,0,100.0
+solo_control,solo-en-ja,EN->JA,Solo(F),GPT Realtime Translate,3.63,3,0.0,0.0,4.15,6.13,1.07,5.2,-1.8,,5,3.33,3,3,0,100.0
+solo_control,solo-en-ja,EN->JA,Solo(F),Qwen 3.8 LiveTranslate,7.62,4.33,0.0,0.0,4.92,17.54,3.27,7.45,-1.53,,5,4.33,5,4,0,100.0
+duo_clip,podcast-zh-ja,ZH->JA,M+?,CROON,4.26,4.25,7.7,0.0,4.78,6.72,1.73,5.0,-0.51,0.5151,5,4.25,5,4,0,100.0
+duo_clip,podcast-zh-ja,ZH->JA,M+?,Gemini 4 Live Translate,3.72,3,28.6,0.0,4.34,5.02,1.33,3.3,-0.72,0.9595,1,3.38,3.62,2,0,100.0
+duo_clip,podcast-zh-ja,ZH->JA,M+?,GPT Realtime Translate,4.92,4.12,28.6,0.0,4.43,7.2,5.03,4.8,-1.26,0.9122,4.5,4.12,4.5,3.91,0,100.0
+duo_clip,podcast-zh-ja,ZH->JA,M+?,Qwen 3.8 LiveTranslate,51.06,3,7.5,0.0,4.83,95.42,4.13,108.4,73.86,0.5771,5,3.88,2.25,4,0,100.0
+duo_clip,interview-fr-en,FR->EN,F+F,CROON,2.88,4.12,8.9,0.0,4.81,5.66,1.76,2.45,0.03,0.775,4.88,3.88,4.12,3,0,100.0
+duo_clip,interview-fr-en,FR->EN,F+F,Gemini 4 Live Translate,3.57,3,48.6,2.3,4.45,4.32,1.16,3.65,-0.24,0.9655,1,3.5,3.75,2,0,100.0
+duo_clip,interview-fr-en,FR->EN,F+F,GPT Realtime Translate,3.42,2.62,42.9,0.0,4.48,5.08,2.06,3.3,0.27,0.9427,1,3.38,3.5,2,0,100.0
+duo_clip,interview-fr-en,FR->EN,F+F,Qwen 3.8 LiveTranslate,55.02,4.25,28.7,0.0,4.81,106.55,4.01,114.05,75.6,,4,4.62,4.12,3.81,0,100.0
+duo_clip,interview-de-en,DE->EN,F+M,CROON,3.12,4.12,0.7,0.0,4.5,4.67,3.04,2.7,-0.81,0.2986,4.88,3.88,4.12,4.68,0,100.0
+duo_clip,interview-de-en,DE->EN,F+M,Gemini 4 Live Translate,3.24,2.25,45.5,0.0,4.86,4.57,1.04,2.1,-0.57,0.9604,1,4.38,4,1.64,8,100.0
+duo_clip,interview-de-en,DE->EN,F+M,GPT Realtime Translate,3.36,4.12,36.4,0.0,4.64,4.91,2.14,3.65,-0.57,0.6691,5,4.12,4.5,4,0,100.0
+duo_clip,interview-de-en,DE->EN,F+M,Qwen 3.8 LiveTranslate,43.98,3.25,9.4,0.0,4.82,62.0,3.44,63.25,38.49,,5,4.62,2.38,4,0,100.0
+duo_clip,podcast-en-es,EN->ES,F+M,CROON,3.48,4.12,7.9,1.2,4.17,4.92,4.04,2.1,-0.42,0.3299,4.75,3.88,4.38,3.7,0,100.0
+duo_clip,podcast-en-es,EN->ES,F+M,Gemini 4 Live Translate,3.18,2,51.9,2.4,4.53,4.79,3.69,3.5,-1.44,0.9418,1,4,3.75,2.5,14,100.0
+duo_clip,podcast-en-es,EN->ES,F+M,GPT Realtime Translate,3.78,4.25,48.1,0.0,4.5,5.39,3.14,5.85,1.05,0.9125,4.62,4.12,4.5,3.63,2,100.0
+duo_clip,podcast-en-es,EN->ES,F+M,Qwen 3.8 LiveTranslate,36.18,2.62,20.3,2.4,4.5,64.37,3.99,69.25,49.14,,5,3.88,2.12,3.9,0,100.0

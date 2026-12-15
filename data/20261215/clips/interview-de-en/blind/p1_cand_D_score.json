@@ -1,0 +1,296 @@
+{
+ "candidate": "p1_cand_D",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 1,
+   "persona": 2,
+   "natural": 4,
+   "flow": 4,
+   "overall": 2,
+   "note": "Warm-up window (Michael steady-state at 27.37s, Heike at 34.45s). Both Heike (0.5s) and Michael (2.4s, 20.0s) are dubbed in the exact same female voice; 0.5s omits 'Good' ('that I was able to study') and 10.7s drops 'Naheliegend'."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 1,
+   "persona": 2,
+   "natural": 4,
+   "flow": 4,
+   "overall": 2,
+   "note": "Transition to steady-state (Heike at 34.45s). Single female voice persists for both speakers, causing Michael's 49.5s turn ('Michael, you must get your doctorate') to be spoken in a female voice; flow is smooth with ~1s lag."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 1,
+   "persona": 2,
+   "natural": 4,
+   "flow": 4,
+   "overall": 2,
+   "note": "Steady-state. Michael speaks throughout (61.8s, 83.2s) in the same female voice; accurate translation of GDR context though 'Erich Honecker' is pronounced like 'Eric Connecker' around 78s."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 1,
+   "persona": 4,
+   "natural": 5,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Only Heike speaks (90.2s, 103.2s, 118.3s); natural idiomatic rendering ('paralegal', 'restricted subject') and clean pacing, though voice still sounds like a generic female TTS rather than Heike's deeper timbre."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 1,
+   "persona": 2,
+   "natural": 5,
+   "flow": 4,
+   "overall": 2,
+   "note": "Steady-state. Heike's self-correction at 122.9-134.7s is handled cleanly, then Michael enters at 134.8s in the exact same female voice with no audible speaker boundary."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 1,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Steady-state. Only Heike speaks (152.2s, 177.6s); steady flow and accurate grades/numbers, with minor redundancy at ~170s ('fellow students and fellow students' for Kommilitoninnen und Kommilitonen)."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 1,
+   "persona": 2,
+   "natural": 5,
+   "flow": 4,
+   "overall": 2,
+   "note": "Steady-state. Heike finishes at 189.6s, Michael speaks at 190.1s, and Heike replies at 206.1s, all in the identical female voice; translation and pacing remain smooth."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 1,
+   "persona": 2,
+   "natural": 4,
+   "flow": 4,
+   "overall": 2,
+   "note": "Steady-state. Rapid turn-taking between Michael (211.9s) and Heike (217.8s, 221.6s) is indistinguishable by voice; slight phrasing stiffness at ~230s ('Today it's with Bachelor, Master much more restricted'), finishes cleanly."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "that I was able to study."
+  },
+  {
+   "origSec": 2.4,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Yes, we need to talk briefly about the choice of subjects, because a degree"
+  },
+  {
+   "origSec": 10.7,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "No, so basically this whole path is not straight at all, so very different"
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Yes, but maybe we need to explain that. Today, we partly have bachelor's students"
+  },
+  {
+   "origSec": 41.5,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly, and who perhaps also in their early 20s, basically on the first day"
+  },
+  {
+   "origSec": 49.5,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "But that's how it happened to me. I was cast in the first semester"
+  },
+  {
+   "origSec": 58.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, wow. Okay, I have a completely different story."
+  },
+  {
+   "origSec": 61.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "And I was grateful. I studied journalism and always had, it was 88"
+  },
+  {
+   "origSec": 83.2,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "But that's why I was very grateful that this lecturer came up to me"
+  },
+  {
+   "origSec": 90.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Okay, okay. No, I didn't have that kind of access. After being a paralegal"
+  },
+  {
+   "origSec": 103.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "only then did I manage legal literature in the editorial department, and then in"
+  },
+  {
+   "origSec": 118.3,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "only in the second semester did I find out that it's a restricted subject."
+  },
+  {
+   "origSec": 122.9,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I hadn't had to worry about that, so to speak, because through this later"
+  },
+  {
+   "origSec": 132.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "I had this time counted as waiting semesters."
+  },
+  {
+   "origSec": 134.8,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Yes, maybe I should explain to people, an NC refers to the Abitur grade."
+  },
+  {
+   "origSec": 152.2,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Exactly, I wasn't aware of that at all. My Abitur grade wasn't good at"
+  },
+  {
+   "origSec": 177.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "their self-confidence about their good grades, but at the same time, I was quite"
+  },
+  {
+   "origSec": 190.1,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Yes, I often experience that when people decide later to go to university, they"
+  },
+  {
+   "origSec": 206.1,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Yes. Yes, although I also thought I was very determined and I would do"
+  },
+  {
+   "origSec": 211.9,
+   "speaker": "Michael Meyen",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "That's not the point at all. So the people ask questions, different questions than"
+  },
+  {
+   "origSec": 217.8,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Exactly. Yes, and for me it was"
+  },
+  {
+   "origSec": 221.6,
+   "speaker": "Heike Egner",
+   "found": true,
+   "voice": 2,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "for me it was great at the university, this diversity of possibilities that you"
+  }
+ ],
+ "strengths": [
+  "High translation accuracy and idiomatic English phrasing across all 22 turns, including domain-specific German academic terms (e.g., 'NC-Fach' as 'restricted subject', 'Anwaltsgehilfen' as 'paralegal').",
+  "Zero dropped utterances across the full 240s clip and consistent ~1-2s latency without growing lag or audio cut-offs.",
+  "Clean, distortion-free TTS audio quality."
+ ],
+ "failures": [
+  "Complete lack of speaker diarization or voice cloning: a single female voice is used for both Heike Egner (female) and Michael Meyen (male) across the entire 240s, including steady-state.",
+  "All 8 of Michael Meyen's turns are spoken in a female voice, erasing speaker identity and gender cues (e.g., at 49.5s when quoting 'Michael, you must get your doctorate').",
+  "Minor literalisms and omissions: 'that I was able to study' drops 'Good' at 0.5s, 'fellow students and fellow students' repeats at ~170s, and 'Erich Honecker' is mispronounced as 'Eric Connecker' at ~78s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

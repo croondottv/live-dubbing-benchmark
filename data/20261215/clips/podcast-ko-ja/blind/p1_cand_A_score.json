@@ -1,0 +1,349 @@
+{
+ "candidate": "p1_cand_A",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Warm-up (Didi <28.99s, Taewoong <31.99s): clear male/female voice distinction; minor literal phrasing ('外国にいて戻ってきて' around 21s) and brief mid-sentence pause at 13s."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state (Taewoong >=31.99s): consistent voices and smooth turn-taking; '準備してた人じゃなくて…YouTubeまでやってるんですね' (38-45s) sounds slightly detached for self-reference."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: very fluent and idiomatic Japanese throughout Taewoong's long turn (60-88s) with natural pacing and no noticeable lag."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: accurate, natural translation of Taewoong's Poland story (90-116s) and clean handoff to Didi at 117s."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: keeps up smoothly with rapid turn-taking (120-135s); minor abruptness on Didi's 'はい、テウン。' at 123s."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: idiomatic phrasing ('長い目で見て' at 151s, '慣れない土地での生活' at 167s) and clean handling of Didi's backchannel at 163s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state: clear and accurate overall, but verbatim repetition of 'すごく好きな人ではなかったんですが' around 201s sounds slightly awkward."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state: smooth pacing and natural phrasing through the end of the clip, including the trailing-off ending at 238s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "こんにちは。今日は仕事でしたか？"
+  },
+  {
+   "origSec": 3.6,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "いいえ、最近仕事がなくて。"
+  },
+  {
+   "origSec": 7.3,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "今韓国語の先生をされてるんですよね？"
+  },
+  {
+   "origSec": 9.9,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "今は特に授業はしてないです。最後の授業の契約が、つまり、仕事の契約が去年の7月に終わって"
+  },
+  {
+   "origSec": 20.0,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "外国にいて戻ってきて、今は決まった授業はしてないですね。"
+  },
+  {
+   "origSec": 25.9,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "韓国語の先生はいつから始めたんですか？"
+  },
+  {
+   "origSec": 29.6,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "資格を取ったのは3年前かな。3年くらいになると思います。YouTubeまでやってるんですね。"
+  },
+  {
+   "origSec": 45.5,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "どういう流れでそうなったんですか？"
+  },
+  {
+   "origSec": 49.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ああ、昔20代半ばを過ぎた頃、何で食っていこうかすごく悩んでました。"
+  },
+  {
+   "origSec": 89.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それにちょうど母の妹の叔母がポーランドで韓国語の先生をしてたんです。"
+  },
+  {
+   "origSec": 111.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "資格を取って授業をして、今に至りますね。"
+  },
+  {
+   "origSec": 116.6,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "あの、テウンさんと呼ばせてもらってもいいですか？"
+  },
+  {
+   "origSec": 120.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、どう呼んでもらっても。"
+  },
+  {
+   "origSec": 123.8,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、テウン。テウンさんは外国で働きたいんですか？それとも少し世界を回りながら"
+  },
+  {
+   "origSec": 132.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "行きたい国はないんですが"
+  },
+  {
+   "origSec": 137.1,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "韓国語の先生をやろうと思った当時は、まあ2年は2年、1年2年くらいは"
+  },
+  {
+   "origSec": 163.9,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、少し考えが変わったりもしました。"
+  },
+  {
+   "origSec": 166.7,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "慣れない土地での生活は大変でしたか？それとも仕事が大変でしたか？"
+  },
+  {
+   "origSec": 171.1,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "慣れない土地での生活が少し大変でした。違う文化とかそういうのが"
+  },
+  {
+   "origSec": 182.4,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "何が嫌だったんですか？いいところとか悪いところとか。"
+  },
+  {
+   "origSec": 186.2,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "バングラデシュはイスラム教徒の人が圧倒的に多い国なので、イスラムの戒律で豚肉が食べられないんです。"
+  },
+  {
+   "origSec": 197.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "それで自分は普段から豚肉がすごく好きな人ではなかったんですが"
+  },
+  {
+   "origSec": 209.6,
+   "speaker": "Didi",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ああ、食べ物が。"
+  },
+  {
+   "origSec": 211.5,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、食べ物がかなり違いましたし"
+  },
+  {
+   "origSec": 217.0,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "それにその国は12ヶ月のうち11ヶ月くらいが夏なんです。"
+  },
+  {
+   "origSec": 223.5,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "でも夏に外で半ズボンが履けないんですよ。"
+  },
+  {
+   "origSec": 228.7,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "はい、自分は知らなかったんですがそうなんですよ。足をそんなに出してはいけないと言われていて"
+  },
+  {
+   "origSec": 235.4,
+   "speaker": "Taewoong",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "外国人もあまり着られなくて、その暑さが"
+  }
+ ],
+ "strengths": [
+  "Consistent, clearly distinct male and female voices across the entire 240s clip with zero speaker swaps.",
+  "Highly idiomatic and accurate Japanese translations, including natural handling of cultural concepts and conversational expressions (e.g., '長い目で見て', '慣れない土地での生活').",
+  "Smooth pacing and low-latency turn-taking with clean handling of short backchannels."
+ ],
+ "failures": [
+  "Minor literal or awkward self-repair phrasing in a few spots (e.g., '準備してた人じゃなくて…やってるんですね' at 38-45s and verbatim repetition of 'すごく好きな人ではなかったんですが' at 200-204s).",
+  "Slight abruptness on Didi's 'はい、テウン。' at 123s and minor literal phrasing '外国にいて戻ってきて' at 21s."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

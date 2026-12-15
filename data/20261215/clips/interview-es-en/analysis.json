@@ -1,0 +1,2368 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Fernando",
+  "JuanJose"
+ ],
+ "origBetweenCos": 0.0202,
+ "origF0": {
+  "Fernando": 133.3,
+  "JuanJose": 125.0
+ },
+ "cloneCut": {
+  "Fernando": {
+   "fromSrcSec": 54.55
+  },
+  "JuanJose": {
+   "fromSrcSec": 25.57
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.57,
+   "e": 29.37,
+   "text": "Que pudiéramos entonces hablar: estas personas que caen en profundas depresiones, o personas que en un momento, en ese estado de afecto, lo manejan con mucha irritabilidad, ¿verdad? Lo manejan a veces con mucha agresividad, y entonces van por la vida sin tener control sobre su... sobre la rabia, que en un momento puede ser válida, y más bien caen en irritabilidad dura, frecuente, con muchos problemas interpersonales.",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "2",
+   "s": 29.55,
+   "e": 36.27,
+   "text": " Sí. Eh... has diferenciado bien dos partes: una parte es las situaciones normales de la vida en las cuales tienen emociones.",
+   "who": "Fernando"
+  },
+  {
+   "spk": "1",
+   "s": 36.45,
+   "e": 36.69,
+   "text": " Claro.",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "2",
+   "s": 37.11,
+   "e": 45.45,
+   "text": " Y no es malo tener emociones, ¿no? No es malo llorar, no es malo estar triste, del mismo modo que no es malo reírse o estar feliz, o tener ese tipo de emociones, ¿no?",
+   "who": "Fernando"
+  },
+  {
+   "spk": "1",
+   "s": 45.51,
+   "e": 45.75,
+   "text": " Claro.",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "2",
+   "s": 46.17,
+   "e": 62.13,
+   "text": " No sé si tienes también una percepción similar a la mía, en que hay mucha gente que se hipermedica por tener emociones. Es decir, que se sienten mal por tener emociones internas, o un estado elevado, y se tienden a medicar. Por ejemplo, personas... aquí en España hay mucha gente que",
+   "who": "Fernando"
+  },
+  {
+   "spk": "2",
+   "s": 63.99,
+   "e": 84.57,
+   "text": " está pasando por épocas de exámenes, y para controlar esa ansiedad, pues toman pastillas, ansiolíticos. O personas que las deja su pareja y, como se deprimen, toman antidepresivos. Cuando los exámenes, las situaciones de ansiedad o situación de tristeza por una ruptura, son situaciones de la vida cotidiana.",
+   "who": "Fernando"
+  },
+  {
+   "spk": "1",
+   "s": 86.31,
+   "e": 90.33,
+   "text": " Bueno, mi percepción coincide totalmente con la tuya. Vamos a ver:",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "1",
+   "s": 91.89,
+   "e": 224.31,
+   "text": " la psiquiatría es una rama de la medicina muy importante, indispensable, fundamental, que va a tratar aquellas enfermedades donde hay una base emocional. Hablo de enfermedades donde hay una base emocional y donde puede haber una... y donde hay también una base cognitiva. Por ejemplo, una esquizofrenia es un trastorno calificado como psicótico, donde el paciente tiene alteraciones cognitivas, vale decir, alteraciones de pensamiento, alteraciones en la percepción, y tiene una base emocional. No logra tener un control sobre sus emociones; sus emociones lo controlan, ya sea desde un estado de impasividad, un estado de ausencia, un estado de irritabilidad. Esas personas con esas enfermedades psiquiátricas tienen que ser medicadas. ¿Por qué? Porque están enfermos. Ahora bien, el ser humano no siempre está en ese estado de salud que traspasa la enfermedad. Y a veces estamos en bienestar y a veces estamos en malestar, ¿ok? Puede ocurrir, y favorablemente, la medicina hoy en día ha avanzado muchísimo. Por ejemplo, las medicaciones antidepresivas calificadas como los inhibidores selectivos de recaptación de serotonina, en la actualidad tienen muchos menos efectos secundarios de los que habían en los antiguos antidepresivos de hace 30, 40 años. Pero eso no quiere decir que necesariamente, si usted no tiene una enfermedad, o sea, una alteración química manifiesta, en este caso dada por la alteración de neurotransmisores cerebrales que te están originando ese comportamiento inadecuado, sino que tu comportamiento inadecuado tiene que ver por la manera como estás manejando tu vida, y donde en un momento determinado tus patrones de manejo de vida, pues no lo estamos manejando bien, y eso nos altera nuestras emociones. O sea, no manejamos nuestras emociones, sino que nuestras emociones nos manejan a nosotros.",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "2",
+   "s": 224.55,
+   "e": 238.71,
+   "text": " Y eso es importante en las relaciones interpersonales. Pero, ¿hasta qué punto, desde tu punto de vista, es importante en la pareja? Si tuviéramos que quedarnos con algunos factores concretos que garanticen que la relación de pareja dura más tiempo, sobre todo porque esto es de las cosas que.",
+   "who": "Fernando"
+  },
+  {
+   "spk": "1",
+   "s": 238.71,
+   "e": 238.89,
+   "text": " Claro que sí.",
+   "who": "JuanJose"
+  },
+  {
+   "spk": "2",
+   "s": 238.95,
+   "e": 239.55,
+   "text": " La gente que nos escucha en.",
+   "who": "Fernando"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 90,
+    "voicedLines": 90,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 4.38,
+    "headToVoiceP50Sec": 6.667,
+    "headToVoiceP95Sec": 13.737,
+    "endToVoiceP50Sec": 1.407,
+    "endToVoiceP95Sec": 3.046,
+    "driftSec": -0.12,
+    "tailOverrunSec": 8.05,
+    "nMatched": 90
+   },
+   "quality": {
+    "activeSec": 206.3,
+    "dbfsMedian": -15.3,
+    "dbfsStdev": 0.64,
+    "clipPpm": 0.0,
+    "microGaps": 36
+   },
+   "voiceAll": {
+    "segments": 81,
+    "ownCos": 0.4301,
+    "wrongShare": 0.062,
+    "dubBetweenCos": 0.0968,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 81,
+     "sameSideShare": 0.765
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 27,
+      "ownCos": 0.3986,
+      "f0MedianHz": 129.0
+     },
+     "JuanJose": {
+      "n": 54,
+      "ownCos": 0.4459,
+      "f0MedianHz": 102.6
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 58,
+    "ownCos": 0.4623,
+    "wrongShare": 0.017,
+    "dubBetweenCos": 0.0549,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 58,
+     "sameSideShare": 0.828
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 13,
+      "ownCos": 0.432,
+      "f0MedianHz": 125.0
+     },
+     "JuanJose": {
+      "n": 45,
+      "ownCos": 0.4711,
+      "f0MedianHz": 102.6
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1041
+    },
+    "confidence_mean": 0.986,
+    "chars": 3426
+   },
+   "rows": [
+    {
+     "a": 4.95,
+     "b": 7.27,
+     "who": "JuanJose",
+     "srcT": 0.81,
+     "f0": 125.0,
+     "own": -0.0502,
+     "other": {
+      "Fernando": 0.0543
+     }
+    },
+    {
+     "a": 7.56,
+     "b": 9.93,
+     "who": "JuanJose",
+     "srcT": 3.21,
+     "f0": 140.4,
+     "own": -0.0115,
+     "other": {
+      "Fernando": 0.0383
+     }
+    },
+    {
+     "a": 9.93,
+     "b": 12.92,
+     "who": "JuanJose",
+     "srcT": 2.67,
+     "f0": 117.6,
+     "own": -0.0384,
+     "other": {
+      "Fernando": 0.0596
+     }
+    },
+    {
+     "a": 14.06,
+     "b": 17.14,
+     "who": "JuanJose",
+     "srcT": 9.57,
+     "f0": 97.6,
+     "own": 0.5581,
+     "other": {
+      "Fernando": -0.0441
+     }
+    },
+    {
+     "a": 21.81,
+     "b": 27.17,
+     "who": "JuanJose",
+     "srcT": 10.83,
+     "f0": 97.6,
+     "own": 0.6778,
+     "other": {
+      "Fernando": -0.0294
+     }
+    },
+    {
+     "a": 27.17,
+     "b": 29.33,
+     "who": "JuanJose",
+     "srcT": 19.29,
+     "f0": 100.0,
+     "own": 0.4285,
+     "other": {
+      "Fernando": 0.0161
+     }
+    },
+    {
+     "a": 29.33,
+     "b": 31.11,
+     "who": "JuanJose",
+     "srcT": 16.41,
+     "f0": 106.7,
+     "own": 0.4102,
+     "other": {
+      "Fernando": -0.0705
+     }
+    },
+    {
+     "a": 31.11,
+     "b": 35.12,
+     "who": "JuanJose",
+     "srcT": 17.67,
+     "f0": 114.3,
+     "own": 0.4384,
+     "other": {
+      "Fernando": 0.0138
+     }
+    },
+    {
+     "a": 35.12,
+     "b": 37.41,
+     "who": "JuanJose",
+     "srcT": 17.67,
+     "f0": 97.6,
+     "own": 0.4672,
+     "other": {
+      "Fernando": -0.0329
+     }
+    },
+    {
+     "a": 38.1,
+     "b": 40.74,
+     "who": "Fernando",
+     "srcT": 30.39,
+     "f0": 137.9,
+     "own": 0.1349,
+     "other": {
+      "JuanJose": 0.1429
+     }
+    },
+    {
+     "a": 40.74,
+     "b": 42.79,
+     "who": "Fernando",
+     "srcT": 31.95,
+     "f0": 137.9,
+     "own": 0.1249,
+     "other": {
+      "JuanJose": 0.0254
+     }
+    },
+    {
+     "a": 43.45,
+     "b": 46.23,
+     "who": "Fernando",
+     "srcT": 33.69,
+     "f0": 137.9,
+     "own": 0.2313,
+     "other": {
+      "JuanJose": 0.0408
+     }
+    },
+    {
+     "a": 46.7,
+     "b": 49.29,
+     "who": "Fernando",
+     "srcT": 37.23,
+     "f0": 135.6,
+     "own": 0.2308,
+     "other": {
+      "JuanJose": -0.0582
+     }
+    },
+    {
+     "a": 49.29,
+     "b": 51.11,
+     "who": "Fernando",
+     "srcT": 37.35,
+     "f0": 145.5,
+     "own": 0.4496,
+     "other": {
+      "JuanJose": -0.0403
+     }
+    },
+    {
+     "a": 51.11,
+     "b": 54.26,
+     "who": "Fernando",
+     "srcT": 35.61,
+     "f0": 121.2,
+     "own": 0.5164,
+     "other": {
+      "JuanJose": -0.165
+     }
+    },
+    {
+     "a": 54.88,
+     "b": 55.71,
+     "who": "JuanJose",
+     "srcT": 36.45,
+     "f0": 228.6,
+     "own": -0.1218,
+     "other": {
+      "Fernando": 0.0892
+     }
+    },
+    {
+     "a": 55.71,
+     "b": 57.68,
+     "who": "Fernando",
+     "srcT": 35.43,
+     "f0": 129.0,
+     "own": 0.486,
+     "other": {
+      "JuanJose": -0.0766
+     }
+    },
+    {
+     "a": 57.68,
+     "b": 60.25,
+     "who": "Fernando",
+     "srcT": 48.09,
+     "f0": 117.6,
+     "own": 0.5277,
+     "other": {
+      "JuanJose": -0.0749
+     }
+    },
+    {
+     "a": 60.25,
+     "b": 64.58,
+     "who": "Fernando",
+     "srcT": 38.13,
+     "f0": 121.2,
+     "own": 0.5288,
+     "other": {
+      "JuanJose": -0.1881
+     }
+    },
+    {
+     "a": 64.58,
+     "b": 67.31,
+     "who": "Fernando",
+     "srcT": 44.61,
+     "f0": 121.2,
+     "own": 0.3559,
+     "other": {
+      "JuanJose": -0.2002
+     }
+    },
+    {
+     "a": 67.31,
+     "b": 69.22,
+     "who": "Fernando",
+     "srcT": 46.59,
+     "f0": 400.0,
+     "own": 0.4023,
+     "other": {
+      "JuanJose": -0.2122
+     }
+    },
+    {
+     "a": 69.22,
+     "b": 71.69,
+     "who": "Fernando",
+     "srcT": 50.37,
+     "f0": 129.0,
+     "own": 0.5023,
+     "other": {
+      "JuanJose": -0.152
+     }
+    },
+    {
+     "a": 71.69,
+     "b": 75.16,
+     "who": "Fernando",
+     "srcT": 53.97,
+     "f0": 121.2,
+     "own": 0.4056,
+     "other": {
+      "JuanJose": -0.1538
+     }
+    },
+    {
+     "a": 75.16,
+     "b": 76.46,
+     "who": "Fernando",
+     "srcT": 53.73,
+     "f0": 129.0,
+     "own": 0.2494,
+     "other": {
+      "JuanJose": -0.1072
+     }
+    },
+    {
+     "a": 76.46,
+     "b": 80.19,
+     "who": "Fernando",
+     "srcT": 66.03,
+     "f0": 125.0,
+     "own": 0.4546,
+     "other": {
+      "JuanJose": -0.1888
+     }
+    },
+    {
+     "a": 80.19,
+     "b": 81.95,
+     "who": "Fernando",
+     "srcT": 59.91,
+     "f0": 145.5,
+     "own": 0.4358,
+     "other": {
+      "JuanJose": -0.0857
+     }
+    },
+    {
+     "a": 81.95,
+     "b": 84.59,
+     "who": "Fernando",
+     "srcT": 68.01,
+     "f0": 125.0,
+     "own": 0.4171,
+     "other": {
+      "JuanJose": -0.2694
+     }
+    },
+    {
+     "a": 84.59,
+     "b": 87.23,
+     "who": "Fernando",
+     "srcT": 68.79,
+     "f0": 111.1,
+     "own": 0.3658,
+     "other": {
+      "JuanJose": -0.1446
+     }
+    },
+    {
+     "a": 87.23,
+     "b": 89.78,
+     "who": "Fernando",
+     "srcT": 79.89,
+     "f0": 121.2,
+     "own": 0.4269,
+     "other": {
+      "JuanJose": -0.1372
+     }
+    },
+    {
+     "a": 89.78,
+     "b": 91.58,
+     "who": "Fernando",
+     "srcT": 79.05,
+     "f0": 114.3,
+     "own": 0.3899,
+     "other": {
+      "JuanJose": -0.2064
+     }
+    },
+    {
+     "a": 91.58,
+     "b": 94.22,
+     "who": "JuanJose",
+     "srcT": 86.49,
+     "f0": 95.2,
+     "own": 0.4659,
+     "other": {
+      "Fernando": -0.0479
+     }
+    },
+    {
+     "a": 96.95,
+     "b": 98.94,
+     "who": "JuanJose",
+     "srcT": 92.07,
+     "f0": 100.0,
+     "own": 0.5778,
+     "other": {
+      "Fernando": 0.029
+     }
+    },
+    {
+     "a": 101.56,
+     "b": 105.26,
+     "who": "JuanJose",
+     "srcT": 95.07,
+     "f0": 105.3,
+     "own": 0.508,
+     "other": {
+      "Fernando": -0.0289
+     }
+    },
+    {
+     "a": 105.26,
+     "b": 107.62,
+     "who": "JuanJose",
+     "srcT": 100.77,
+     "f0": 100.0,
+     "own": 0.3658,
+     "other": {
+      "Fernando": 0.043
+     }
+    },
+    {
+     "a": 107.62,
+     "b": 109.62,
+     "who": "JuanJose",
+     "srcT": 103.59,
+     "f0": 93.0,
+     "own": 0.5326,
+     "other": {
+      "Fernando": -0.0089
+     }
+    },
+    {
+     "a": 109.62,
+     "b": 111.4,
+     "who": "JuanJose",
+     "srcT": 102.69,
+     "f0": 129.0,
+     "own": 0.4938,
+     "other": {
+      "Fernando": -0.0668
+     }
+    },
+    {
+     "a": 111.58,
+     "b": 115.0,
+     "who": "JuanJose",
+     "srcT": 103.59,
+     "f0": 93.0,
+     "own": 0.6436,
+     "other": {
+      "Fernando": -0.0179
+     }
+    },
+    {
+     "a": 115.0,
+     "b": 118.19,
+     "who": "JuanJose",
+     "srcT": 103.95,
+     "f0": 95.2,
+     "own": 0.4399,
+     "other": {
+      "Fernando": -0.0118
+     }
+    },
+    {
+     "a": 119.18,
+     "b": 122.19,
+     "who": "JuanJose",
+     "srcT": 114.21,
+     "f0": 97.6,
+     "own": 0.5069,
+     "other": {
+      "Fernando": -0.0526
+     }
+    },
+    {
+     "a": 122.19,
+     "b": 123.95,
+     "who": "JuanJose",
+     "srcT": 117.39,
+     "f0": 117.6,
+     "own": 0.3933,
+     "other": {
+      "Fernando": 0.0005
+     }
+    },
+    {
+     "a": 124.62,
+     "b": 127.34,
+     "who": "JuanJose",
+     "srcT": 112.77,
+     "f0": 101.3,
+     "own": 0.489,
+     "other": {
+      "Fernando": -0.0
+     }
+    },
+    {
+     "a": 128.28,
+     "b": 131.27,
+     "who": "JuanJose",
+     "srcT": 121.53,
+     "f0": 88.9,
+     "own": 0.3619,
+     "other": {
+      "Fernando": 0.0278
+     }
+    },
+    {
+     "a": 131.27,
+     "b": 133.13,
+     "who": "JuanJose",
+     "srcT": 121.59,
+     "f0": 105.3,
+     "own": 0.4355,
+     "other": {
+      "Fernando": -0.0261
+     }
+    },
+    {
+     "a": 133.13,
+     "b": 135.2,
+     "who": "JuanJose",
+     "srcT": 121.83,
+     "f0": 102.6,
+     "own": 0.4539,
+     "other": {
+      "Fernando": 0.0155
+     }
+    },
+    {
+     "a": 135.28,
+     "b": 137.26,
+     "who": "JuanJose",
+     "srcT": 124.59,
+     "f0": 117.6,
+     "own": 0.5352,
+     "other": {
+      "Fernando": 0.012
+     }
+    },
+    {
+     "a": 137.26,
+     "b": 140.82,
+     "who": "JuanJose",
+     "srcT": 124.59,
+     "f0": 111.1,
+     "own": 0.4402,
+     "other": {
+      "Fernando": 0.012
+     }
+    },
+    {
+     "a": 140.82,
+     "b": 143.76,
+     "who": "JuanJose",
+     "srcT": 133.29,
+     "f0": 127.0,
+     "own": 0.5232,
+     "other": {
+      "Fernando": -0.0779
+     }
+    },
+    {
+     "a": 143.76,
+     "b": 145.5,
+     "who": "JuanJose",
+     "srcT": 135.69,
+     "f0": 105.3,
+     "own": 0.3641,
+     "other": {
+      "Fernando": -0.0001
+     }
+    },
+    {
+     "a": 145.82,
+     "b": 148.46,
+     "who": "JuanJose",
+     "srcT": 135.27,
+     "f0": 108.1,
+     "own": 0.5061,
+     "other": {
+      "Fernando": 0.0437
+     }
+    },
+    {
+     "a": 148.46,
+     "b": 149.91,
+     "who": "JuanJose",
+     "srcT": 143.31,
+     "f0": 100.0,
+     "own": 0.4717,
+     "other": {
+      "Fernando": -0.0721
+     }
+    },
+    {
+     "a": 150.58,
+     "b": 151.65,
+     "who": "JuanJose",
+     "srcT": 143.07,
+     "f0": 105.3,
+     "own": 0.3384,
+     "other": {
+      "Fernando": 0.0345
+     }
+    },
+    {
+     "a": 154.31,
+     "b": 156.8,
+     "who": "JuanJose",
+     "srcT": 145.41,
+     "f0": 129.0,
+     "own": 0.5556,
+     "other": {
+      "Fernando": -0.0117
+     }
+    },
+    {
+     "a": 158.26,
+     "b": 161.51,
+     "who": "JuanJose",
+     "srcT": 143.31,
+     "f0": 102.6,
+     "own": 0.5348,
+     "other": {
+      "Fernando": 0.0013
+     }
+    },
+    {
+     "a": 161.51,
+     "b": 163.89,
+     "who": "JuanJose",
+     "srcT": 153.03,
+     "f0": 88.9,
+     "own": 0.5095,
+     "other": {
+      "Fernando": -0.0212
+     }
+    },
+    {
+     "a": 163.89,
+     "b": 166.17,
+     "who": "JuanJose",
+     "srcT": 153.93,
+     "f0": 102.6,
+     "own": 0.5541,
+     "other": {
+      "Fernando": -0.055
+     }
+    },
+    {
+     "a": 167.31,
+     "b": 169.53,
+     "who": "JuanJose",
+     "srcT": 164.31,
+     "f0": 102.6,
+     "own": 0.3809,
+     "other": {
+      "Fernando": -0.033
+     }
+    },
+    {
+     "a": 170.76,
+     "b": 173.4,
+     "who": "JuanJose",
+     "srcT": 166.47,
+     "f0": 90.9,
+     "own": 0.4702,
+     "other": {
+      "Fernando": 0.0045
+     }
+    },
+    {
+     "a": 174.55,
+     "b": 177.88,
+     "who": "JuanJose",
+     "srcT": 169.65,
+     "f0": 100.0,
+     "own": 0.5384,
+     "other": {
+      "Fernando": -0.0128
+     }
+    },
+    {
+     "a": 178.14,
+     "b": 181.07,
+     "who": "JuanJose",
+     "srcT": 173.37,
+     "f0": 106.7,
+     "own": 0.5452,
+     "other": {
+      "Fernando": -0.021
+     }
+    },
+    {
+     "a": 181.9,
+     "b": 184.16,
+     "who": "JuanJose",
+     "srcT": 174.69,
+     "f0": 106.7,
+     "own": 0.2986,
+     "other": {
+      "Fernando": 0.0081
+     }
+    },
+    {
+     "a": 185.5,
+     "b": 187.45,
+     "who": "JuanJose",
+     "srcT": 171.93,
+     "f0": 95.2,
+     "own": 0.4954,
+     "other": {
+      "Fernando": -0.0408
+     }
+    },
+    {
+     "a": 187.73,
+     "b": 189.53,
+     "who": "JuanJose",
+     "srcT": 184.95,
+     "f0": 97.6,
+     "own": 0.4573,
+     "other": {
+      "Fernando": 0.0255
+     }
+    },
+    {
+     "a": 190.98,
+     "b": 193.22,
+     "who": "JuanJose",
+     "srcT": 181.41,
+     "f0": 102.6,
+     "own": 0.5459,
+     "other": {
+      "Fernando": 0.0737
+     }
+    },
+    {
+     "a": 194.94,
+     "b": 196.56,
+     "who": "JuanJose",
+     "srcT": 190.71,
+     "f0": 108.1,
+     "own": 0.3621,
+     "other": {
+      "Fernando": -0.0053
+     }
+    },
+    {
+     "a": 198.73,
+     "b": 201.27,
+     "who": "JuanJose",
+     "srcT": 194.43,
+     "f0": 100.0,
+     "own": 0.5412,
+     "other": {
+      "Fernando": 0.0124
+     }
+    },
+    {
+     "a": 203.18,
+     "b": 206.79,
+     "who": "JuanJose",
+     "srcT": 193.47,
+     "f0": 108.1,
+     "own": 0.5135,
+     "other": {
+      "Fernando": -0.0046
+     }
+    },
+    {
+     "a": 206.79,
+     "b": 209.44,
+     "who": "JuanJose",
+     "srcT": 202.29,
+     "f0": 98.8,
+     "own": 0.6444,
+     "other": {
+      "Fernando": 0.0141
+     }
+    },
+    {
+     "a": 209.55,
+     "b": 212.45,
+     "who": "JuanJose",
+     "srcT": 203.97,
+     "f0": 97.6,
+     "own": 0.585,
+     "other": {
+      "Fernando": 0.038
+     }
+    },
+    {
+     "a": 212.45,
+     "b": 214.4,
+     "who": "JuanJose",
+     "srcT": 198.81,
+     "f0": 97.6,
+     "own": 0.5974,
+     "other": {
+      "Fernando": 0.0025
+     }
+    },
+    {
+     "a": 214.4,
+     "b": 216.59,
+     "who": "JuanJose",
+     "srcT": 204.45,
+     "f0": 133.3,
+     "own": 0.4285,
+     "other": {
+      "Fernando": 0.0224
+     }
+    },
+    {
+     "a": 218.43,
+     "b": 222.96,
+     "who": "JuanJose",
+     "srcT": 208.71,
+     "f0": 105.3,
+     "own": 0.5593,
+     "other": {
+      "Fernando": 0.0142
+     }
+    },
+    {
+     "a": 222.96,
+     "b": 225.0,
+     "who": "JuanJose",
+     "srcT": 215.85,
+     "f0": 95.2,
+     "own": 0.4616,
+     "other": {
+      "Fernando": 0.0199
+     }
+    },
+    {
+     "a": 225.0,
+     "b": 227.85,
+     "who": "JuanJose",
+     "srcT": 213.51,
+     "f0": 102.6,
+     "own": 0.5031,
+     "other": {
+      "Fernando": 0.048
+     }
+    },
+    {
+     "a": 227.85,
+     "b": 230.9,
+     "who": "JuanJose",
+     "srcT": 213.99,
+     "f0": 95.2,
+     "own": 0.3922,
+     "other": {
+      "Fernando": 0.0045
+     }
+    },
+    {
+     "a": 230.9,
+     "b": 233.5,
+     "who": "Fernando",
+     "srcT": 224.79,
+     "f0": 125.0,
+     "own": 0.4767,
+     "other": {
+      "JuanJose": -0.1195
+     }
+    },
+    {
+     "a": 233.5,
+     "b": 235.72,
+     "who": "Fernando",
+     "srcT": 226.89,
+     "f0": 133.3,
+     "own": 0.4108,
+     "other": {
+      "JuanJose": -0.1918
+     }
+    },
+    {
+     "a": 235.72,
+     "b": 237.15,
+     "who": "Fernando",
+     "srcT": 224.97,
+     "f0": 166.7,
+     "own": 0.4759,
+     "other": {
+      "JuanJose": -0.0847
+     }
+    },
+    {
+     "a": 237.15,
+     "b": 238.89,
+     "who": "Fernando",
+     "srcT": 231.09,
+     "f0": 160.0,
+     "own": 0.4205,
+     "other": {
+      "JuanJose": -0.1147
+     }
+    },
+    {
+     "a": 238.89,
+     "b": 242.04,
+     "who": "Fernando",
+     "srcT": 230.37,
+     "f0": 127.0,
+     "own": 0.3534,
+     "other": {
+      "JuanJose": -0.1367
+     }
+    },
+    {
+     "a": 242.04,
+     "b": 244.56,
+     "who": "Fernando",
+     "srcT": 228.81,
+     "f0": 117.6,
+     "own": 0.5331,
+     "other": {
+      "JuanJose": -0.0734
+     }
+    },
+    {
+     "a": 244.56,
+     "b": 246.52,
+     "who": "Fernando",
+     "srcT": 231.39,
+     "f0": 137.9,
+     "own": 0.4556,
+     "other": {
+      "JuanJose": 0.0046
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 250,
+     "promptTokens": 6250,
+     "responseTokens": 6250,
+     "estUsdPaid": 0.153125,
+     "estUsdPerMinPaid": 0.03666,
+     "estUsdPerHourPaid": 2.1997
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.01,
+    "bestLagSec": 4.5,
+    "headToVoiceP50Sec": 1.108,
+    "headToVoiceP95Sec": 2.613,
+    "endToVoiceP50Sec": -14.66,
+    "endToVoiceP95Sec": -3.401,
+    "driftSec": 2.42,
+    "tailOverrunSec": 5.08,
+    "nMatched": 8
+   },
+   "quality": {
+    "activeSec": 208.85,
+    "dbfsMedian": -18.9,
+    "dbfsStdev": 1.36,
+    "clipPpm": 0.0,
+    "microGaps": 79
+   },
+   "voiceAll": {
+    "segments": 8,
+    "ownCos": 0.1205,
+    "wrongShare": 0.625,
+    "dubBetweenCos": 0.9343,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 8,
+     "sameSideShare": 0.375
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 5,
+      "ownCos": 0.0387,
+      "f0MedianHz": 105.3
+     },
+     "JuanJose": {
+      "n": 3,
+      "ownCos": 0.2569,
+      "f0MedianHz": 111.1
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 4,
+    "ownCos": 0.1507,
+    "wrongShare": 0.5,
+    "dubBetweenCos": 0.9206,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 4,
+     "sameSideShare": 0.5
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 2,
+      "ownCos": 0.0694,
+      "f0MedianHz": 106.7
+     },
+     "JuanJose": {
+      "n": 2,
+      "ownCos": 0.232,
+      "f0MedianHz": 118.0
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 998
+    },
+    "confidence_mean": 0.991,
+    "chars": 3323
+   },
+   "rows": [
+    {
+     "a": 5.07,
+     "b": 33.87,
+     "who": "JuanJose",
+     "srcT": 0.57,
+     "f0": 102.6,
+     "own": 0.3067,
+     "other": {
+      "Fernando": 0.0403
+     }
+    },
+    {
+     "a": 34.05,
+     "b": 40.77,
+     "who": "Fernando",
+     "srcT": 29.55,
+     "f0": 117.6,
+     "own": 0.0435,
+     "other": {
+      "JuanJose": 0.2806
+     }
+    },
+    {
+     "a": 41.61,
+     "b": 49.95,
+     "who": "Fernando",
+     "srcT": 37.11,
+     "f0": 102.6,
+     "own": -0.0093,
+     "other": {
+      "JuanJose": 0.2807
+     }
+    },
+    {
+     "a": 50.67,
+     "b": 66.63,
+     "who": "Fernando",
+     "srcT": 46.17,
+     "f0": 105.3,
+     "own": 0.0205,
+     "other": {
+      "JuanJose": 0.2936
+     }
+    },
+    {
+     "a": 68.49,
+     "b": 89.07,
+     "who": "Fernando",
+     "srcT": 63.99,
+     "f0": 108.1,
+     "own": 0.0147,
+     "other": {
+      "JuanJose": 0.2545
+     }
+    },
+    {
+     "a": 90.81,
+     "b": 94.83,
+     "who": "JuanJose",
+     "srcT": 86.31,
+     "f0": 125.0,
+     "own": 0.2211,
+     "other": {
+      "Fernando": 0.0131
+     }
+    },
+    {
+     "a": 96.39,
+     "b": 228.81,
+     "who": "JuanJose",
+     "srcT": 91.89,
+     "f0": 111.1,
+     "own": 0.243,
+     "other": {
+      "Fernando": 0.0805
+     }
+    },
+    {
+     "a": 229.05,
+     "b": 243.21,
+     "who": "Fernando",
+     "srcT": 224.55,
+     "f0": 105.3,
+     "own": 0.1241,
+     "other": {
+      "JuanJose": 0.2531
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 5.7,
+    "bestLagSec": 2.8,
+    "headToVoiceP50Sec": 6.038,
+    "headToVoiceP95Sec": 16.332,
+    "endToVoiceP50Sec": -9.735,
+    "endToVoiceP95Sec": 9.035,
+    "driftSec": 13.07,
+    "tailOverrunSec": 2.87,
+    "nMatched": 8
+   },
+   "quality": {
+    "activeSec": 138.65,
+    "dbfsMedian": -28.5,
+    "dbfsStdev": 4.01,
+    "clipPpm": 0.0,
+    "microGaps": 92
+   },
+   "voiceAll": {
+    "segments": 8,
+    "ownCos": 0.0465,
+    "wrongShare": 0.5,
+    "dubBetweenCos": 0.725,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 8,
+     "sameSideShare": 0.5
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 5,
+      "ownCos": 0.0455,
+      "f0MedianHz": 148.1
+     },
+     "JuanJose": {
+      "n": 3,
+      "ownCos": 0.048,
+      "f0MedianHz": 160.0
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 4,
+    "ownCos": 0.0759,
+    "wrongShare": 0.25,
+    "dubBetweenCos": 0.6463,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 4,
+     "sameSideShare": 0.25
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 2,
+      "ownCos": 0.1046,
+      "f0MedianHz": 138.6
+     },
+     "JuanJose": {
+      "n": 2,
+      "ownCos": 0.0471,
+      "f0MedianHz": 169.3
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 954
+    },
+    "confidence_mean": 0.988,
+    "chars": 3141
+   },
+   "rows": [
+    {
+     "a": 3.37,
+     "b": 32.17,
+     "who": "JuanJose",
+     "srcT": 0.57,
+     "f0": 160.0,
+     "own": 0.0498,
+     "other": {
+      "Fernando": -0.0227
+     }
+    },
+    {
+     "a": 32.35,
+     "b": 39.07,
+     "who": "Fernando",
+     "srcT": 29.55,
+     "f0": 200.0,
+     "own": 0.0289,
+     "other": {
+      "JuanJose": 0.0845
+     }
+    },
+    {
+     "a": 39.91,
+     "b": 48.25,
+     "who": "Fernando",
+     "srcT": 37.11,
+     "f0": 148.1,
+     "own": -0.0608,
+     "other": {
+      "JuanJose": 0.0635
+     }
+    },
+    {
+     "a": 48.97,
+     "b": 64.93,
+     "who": "Fernando",
+     "srcT": 46.17,
+     "f0": 133.3,
+     "own": 0.0504,
+     "other": {
+      "JuanJose": 0.1116
+     }
+    },
+    {
+     "a": 66.79,
+     "b": 87.37,
+     "who": "Fernando",
+     "srcT": 63.99,
+     "f0": 129.0,
+     "own": 0.1644,
+     "other": {
+      "JuanJose": 0.068
+     }
+    },
+    {
+     "a": 89.11,
+     "b": 93.13,
+     "who": "JuanJose",
+     "srcT": 86.31,
+     "f0": 190.5,
+     "own": 0.0703,
+     "other": {
+      "Fernando": 0.06
+     }
+    },
+    {
+     "a": 94.69,
+     "b": 227.11,
+     "who": "JuanJose",
+     "srcT": 91.89,
+     "f0": 148.1,
+     "own": 0.024,
+     "other": {
+      "Fernando": 0.0458
+     }
+    },
+    {
+     "a": 227.35,
+     "b": 241.51,
+     "who": "Fernando",
+     "srcT": 224.55,
+     "f0": 148.1,
+     "own": 0.0448,
+     "other": {
+      "JuanJose": 0.0429
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 244191,
+     "total_tokens": 5858,
+     "input_tokens": 1819,
+     "output_tokens": 4039,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 1771
+     },
+     "output_tokens_details": {
+      "text_tokens": 1118,
+      "audio_tokens": 2921
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.82,
+    "bestLagSec": 2.6,
+    "headToVoiceP50Sec": 218.505,
+    "headToVoiceP95Sec": 218.505,
+    "endToVoiceP50Sec": 16.785,
+    "endToVoiceP95Sec": 16.785,
+    "driftSec": null,
+    "tailOverrunSec": 7.82,
+    "nMatched": 1
+   },
+   "quality": {
+    "activeSec": 168.2,
+    "dbfsMedian": -23.8,
+    "dbfsStdev": 1.9,
+    "clipPpm": 0.0,
+    "microGaps": 59
+   },
+   "voiceAll": {
+    "segments": 79,
+    "ownCos": 0.3283,
+    "wrongShare": 0.063,
+    "dubBetweenCos": 0.3546,
+    "pitch": {
+     "midHz": 129.2,
+     "judged": 79,
+     "sameSideShare": 0.848
+    },
+    "perPerson": {
+     "Fernando": {
+      "n": 18,
+      "ownCos": 0.226,
+      "f0MedianHz": 129.0
+     },
+     "JuanJose": {
+      "n": 61,
+      "ownCos": 0.3585,
+      "f0MedianHz": 95.2
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 0
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1013
+    },
+    "confidence_mean": 0.99,
+    "chars": 3384
+   },
+   "rows": [
+    {
+     "a": 4.7,
+     "b": 6.45,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 87.0,
+     "own": 0.3641,
+     "other": {
+      "Fernando": 0.0519
+     }
+    },
+    {
+     "a": 7.9,
+     "b": 10.1,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 87.0,
+     "own": 0.2924,
+     "other": {
+      "Fernando": 0.1203
+     }
+    },
+    {
+     "a": 11.55,
+     "b": 12.95,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 93.0,
+     "own": 0.3251,
+     "other": {
+      "Fernando": 0.0836
+     }
+    },
+    {
+     "a": 15.4,
+     "b": 17.1,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 87.0,
+     "own": 0.1575,
+     "other": {
+      "Fernando": 0.0289
+     }
+    },
+    {
+     "a": 19.7,
+     "b": 21.55,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 87.0,
+     "own": 0.134,
+     "other": {
+      "Fernando": 0.0231
+     }
+    },
+    {
+     "a": 23.7,
+     "b": 25.85,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 87.0,
+     "own": 0.2139,
+     "other": {
+      "Fernando": 0.032
+     }
+    },
+    {
+     "a": 26.5,
+     "b": 27.55,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 88.9,
+     "own": 0.1357,
+     "other": {
+      "Fernando": 0.0682
+     }
+    },
+    {
+     "a": 28.25,
+     "b": 29.55,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 85.1,
+     "own": 0.1637,
+     "other": {
+      "Fernando": 0.09
+     }
+    },
+    {
+     "a": 30.4,
+     "b": 32.25,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 90.9,
+     "own": 0.1151,
+     "other": {
+      "Fernando": 0.0546
+     }
+    },
+    {
+     "a": 34.75,
+     "b": 36.4,
+     "who": "JuanJose",
+     "srcT": 2.85,
+     "f0": 89.9,
+     "own": 0.1661,
+     "other": {
+      "Fernando": -0.0005
+     }
+    },
+    {
+     "a": 36.8,
+     "b": 40.05,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 137.9,
+     "own": 0.2983,
+     "other": {
+      "JuanJose": 0.0045
+     }
+    },
+    {
+     "a": 40.6,
+     "b": 42.95,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 117.6,
+     "own": 0.1937,
+     "other": {
+      "JuanJose": 0.0619
+     }
+    },
+    {
+     "a": 44.55,
+     "b": 45.95,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 148.1,
+     "own": 0.2181,
+     "other": {
+      "JuanJose": 0.0761
+     }
+    },
+    {
+     "a": 47.65,
+     "b": 48.75,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 142.9,
+     "own": 0.2177,
+     "other": {
+      "JuanJose": 0.071
+     }
+    },
+    {
+     "a": 49.3,
+     "b": 50.2,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 148.1,
+     "own": 0.1448,
+     "other": {
+      "JuanJose": 0.0462
+     }
+    },
+    {
+     "a": 51.8,
+     "b": 53.4,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 129.0,
+     "own": 0.1383,
+     "other": {
+      "JuanJose": 0.0412
+     }
+    },
+    {
+     "a": 56.5,
+     "b": 57.75,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 156.9,
+     "own": 0.2589,
+     "other": {
+      "JuanJose": -0.0162
+     }
+    },
+    {
+     "a": 59.05,
+     "b": 60.95,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 137.9,
+     "own": 0.1436,
+     "other": {
+      "JuanJose": 0.0908
+     }
+    },
+    {
+     "a": 61.55,
+     "b": 62.55,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 125.0,
+     "own": 0.1542,
+     "other": {
+      "JuanJose": -0.0443
+     }
+    },
+    {
+     "a": 63.15,
+     "b": 66.0,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 117.6,
+     "own": 0.2809,
+     "other": {
+      "JuanJose": 0.0577
+     }
+    },
+    {
+     "a": 67.65,
+     "b": 69.2,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 131.2,
+     "own": 0.198,
+     "other": {
+      "JuanJose": -0.0271
+     }
+    },
+    {
+     "a": 69.85,
+     "b": 70.7,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 117.6,
+     "own": 0.2938,
+     "other": {
+      "JuanJose": 0.087
+     }
+    },
+    {
+     "a": 71.25,
+     "b": 72.7,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 121.2,
+     "own": 0.2661,
+     "other": {
+      "JuanJose": 0.0058
+     }
+    },
+    {
+     "a": 75.6,
+     "b": 76.5,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 129.0,
+     "own": 0.2436,
+     "other": {
+      "JuanJose": 0.1026
+     }
+    },
+    {
+     "a": 77.0,
+     "b": 78.2,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 111.1,
+     "own": 0.2528,
+     "other": {
+      "JuanJose": -0.0167
+     }
+    },
+    {
+     "a": 78.75,
+     "b": 80.1,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 117.6,
+     "own": 0.2091,
+     "other": {
+      "JuanJose": 0.0148
+     }
+    },
+    {
+     "a": 81.05,
+     "b": 90.25,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 148.1,
+     "own": 0.3564,
+     "other": {
+      "JuanJose": 0.0072
+     }
+    },
+    {
+     "a": 90.55,
+     "b": 94.1,
+     "who": "Fernando",
+     "srcT": 34.95,
+     "f0": 129.0,
+     "own": 0.1992,
+     "other": {
+      "JuanJose": -0.0013
+     }
+    },
+    {
+     "a": 94.7,
+     "b": 104.1,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 111.1,
+     "own": 0.5554,
+     "other": {
+      "Fernando": 0.092
+     }
+    },
+    {
+     "a": 106.05,
+     "b": 107.7,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 102.6,
+     "own": 0.4872,
+     "other": {
+      "Fernando": 0.0906
+     }
+    },
+    {
+     "a": 108.25,
+     "b": 109.35,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 95.2,
+     "own": 0.4667,
+     "other": {
+      "Fernando": 0.0138
+     }
+    },
+    {
+     "a": 109.9,
+     "b": 111.2,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.3913,
+     "other": {
+      "Fernando": 0.012
+     }
+    },
+    {
+     "a": 111.65,
+     "b": 112.8,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.4873,
+     "other": {
+      "Fernando": 0.0045
+     }
+    },
+    {
+     "a": 113.15,
+     "b": 114.05,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 111.1,
+     "own": 0.437,
+     "other": {
+      "Fernando": -0.1091
+     }
+    },
+    {
+     "a": 114.4,
+     "b": 116.8,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 85.1,
+     "own": 0.4764,
+     "other": {
+      "Fernando": 0.0221
+     }
+    },
+    {
+     "a": 117.3,
+     "b": 118.5,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.4411,
+     "other": {
+      "Fernando": -0.0029
+     }
+    },
+    {
+     "a": 118.95,
+     "b": 120.9,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 94.1,
+     "own": 0.4597,
+     "other": {
+      "Fernando": -0.012
+     }
+    },
+    {
+     "a": 122.5,
+     "b": 123.4,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 89.9,
+     "own": 0.4195,
+     "other": {
+      "Fernando": -0.0604
+     }
+    },
+    {
+     "a": 124.0,
+     "b": 126.1,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 100.0,
+     "own": 0.4184,
+     "other": {
+      "Fernando": -0.0122
+     }
+    },
+    {
+     "a": 127.75,
+     "b": 129.1,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 85.1,
+     "own": 0.3619,
+     "other": {
+      "Fernando": -0.0197
+     }
+    },
+    {
+     "a": 129.55,
+     "b": 131.45,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 85.1,
+     "own": 0.297,
+     "other": {
+      "Fernando": -0.0146
+     }
+    },
+    {
+     "a": 132.0,
+     "b": 133.5,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 94.1,
+     "own": 0.3448,
+     "other": {
+      "Fernando": 0.0024
+     }
+    },
+    {
+     "a": 133.85,
+     "b": 135.25,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 81.6,
+     "own": 0.305,
+     "other": {
+      "Fernando": -0.0161
+     }
+    },
+    {
+     "a": 135.75,
+     "b": 137.65,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 93.0,
+     "own": 0.4067,
+     "other": {
+      "Fernando": 0.0524
+     }
+    },
+    {
+     "a": 138.05,
+     "b": 139.25,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.3939,
+     "other": {
+      "Fernando": -0.0145
+     }
+    },
+    {
+     "a": 139.8,
+     "b": 143.7,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.5043,
+     "other": {
+      "Fernando": 0.0024
+     }
+    },
+    {
+     "a": 144.1,
+     "b": 146.1,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 85.1,
+     "own": 0.4819,
+     "other": {
+      "Fernando": 0.0228
+     }
+    },
+    {
+     "a": 146.9,
+     "b": 149.3,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 93.0,
+     "own": 0.4906,
+     "other": {
+      "Fernando": -0.0219
+     }
+    },
+    {
+     "a": 149.6,
+     "b": 150.8,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 100.0,
+     "own": 0.4597,
+     "other": {
+      "Fernando": -0.1071
+     }
+    },
+    {
+     "a": 152.1,
+     "b": 153.2,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 89.9,
+     "own": 0.3702,
+     "other": {
+      "Fernando": 0.0227
+     }
+    },
+    {
+     "a": 153.5,
+     "b": 155.15,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 95.2,
+     "own": 0.464,
+     "other": {
+      "Fernando": 0.0036
+     }
+    },
+    {
+     "a": 157.6,
+     "b": 159.8,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 97.6,
+     "own": 0.5392,
+     "other": {
+      "Fernando": -0.0132
+     }
+    },
+    {
+     "a": 160.15,
+     "b": 161.35,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 97.6,
+     "own": 0.4207,
+     "other": {
+      "Fernando": 0.0389
+     }
+    },
+    {
+     "a": 162.25,
+     "b": 164.25,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 90.9,
+     "own": 0.4283,
+     "other": {
+      "Fernando": 0.0773
+     }
+    },
+    {
+     "a": 164.7,
+     "b": 166.75,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 88.9,
+     "own": 0.3792,
+     "other": {
+      "Fernando": 0.0585
+     }
+    },
+    {
+     "a": 167.1,
+     "b": 167.9,
+     "who": "JuanJose",
+     "srcT": 15.63,
+     "f0": 400.0,
+     "own": 0.317,
+     "other": {
+      "Fernando": 0.1195
+     }
+    },
+    {
+     "a": 170.95,
+     "b": 172.25,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 400.0,
+     "own": 0.4536,
+     "other": {
+      "Fernando": 0.0829
+     }
+    },
+    {
+     "a": 172.6,
+     "b": 177.2,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 111.1,
+     "own": 0.6035,
+     "other": {
+      "Fernando": 0.038
+     }
+    },
+    {
+     "a": 179.35,
+     "b": 180.9,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 105.3,
+     "own": 0.5751,
+     "other": {
+      "Fernando": 0.0041
+     }
+    },
+    {
+     "a": 183.4,
+     "b": 186.4,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 100.0,
+     "own": 0.5274,
+     "other": {
+      "Fernando": 0.0109
+     }
+    },
+    {
+     "a": 188.75,
+     "b": 190.8,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 90.9,
+     "own": 0.4913,
+     "other": {
+      "Fernando": 0.0006
+     }
+    },
+    {
+     "a": 193.15,
+     "b": 195.6,
+     "who": "JuanJose",
+     "srcT": 16.29,
+     "f0": 100.0,
+     "own": 0.5146,
+     "other": {
+      "Fernando": -0.0239
+     }
+    },
+    {
+     "a": 195.95,
+     "b": 199.35,
+     "who": "JuanJose",
+     "srcT": 19.11,
+     "f0": 125.0,
+     "own": 0.4278,
+     "other": {
+      "Fernando": 0.108
+     }
+    },
+    {
+     "a": 199.9,
+     "b": 201.35,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 111.1,
+     "own": 0.4796,
+     "other": {
+      "Fernando": 0.0545
+     }
+    },
+    {
+     "a": 201.85,
+     "b": 203.95,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 109.6,
+     "own": 0.5091,
+     "other": {
+      "Fernando": 0.0399
+     }
+    },
+    {
+     "a": 204.85,
+     "b": 207.95,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 102.6,
+     "own": 0.498,
+     "other": {
+      "Fernando": 0.0983
+     }
+    },
+    {
+     "a": 208.45,
+     "b": 210.5,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 111.1,
+     "own": 0.4097,
+     "other": {
+      "Fernando": 0.0578
+     }
+    },
+    {
+     "a": 213.3,
+     "b": 216.55,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 105.3,
+     "own": 0.4568,
+     "other": {
+      "Fernando": 0.0024
+     }
+    },
+    {
+     "a": 217.3,
+     "b": 218.35,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 127.0,
+     "own": 0.3057,
+     "other": {
+      "Fernando": 0.0723
+     }
+    },
+    {
+     "a": 218.9,
+     "b": 220.25,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 111.1,
+     "own": 0.3403,
+     "other": {
+      "Fernando": 0.0448
+     }
+    },
+    {
+     "a": 220.8,
+     "b": 222.0,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 100.1,
+     "own": 0.4641,
+     "other": {
+      "Fernando": 0.0772
+     }
+    },
+    {
+     "a": 222.6,
+     "b": 223.95,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 100.0,
+     "own": 0.3658,
+     "other": {
+      "Fernando": 0.0743
+     }
+    },
+    {
+     "a": 224.5,
+     "b": 226.05,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 100.0,
+     "own": 0.4222,
+     "other": {
+      "Fernando": 0.0977
+     }
+    },
+    {
+     "a": 227.6,
+     "b": 228.8,
+     "who": "JuanJose",
+     "srcT": 21.93,
+     "f0": 112.7,
+     "own": 0.4092,
+     "other": {
+      "Fernando": 0.0583
+     }
+    },
+    {
+     "a": 229.15,
+     "b": 235.9,
+     "who": "JuanJose",
+     "srcT": 10.17,
+     "f0": 121.2,
+     "own": -0.1266,
+     "other": {
+      "Fernando": 0.5543
+     }
+    },
+    {
+     "a": 237.8,
+     "b": 240.15,
+     "who": "JuanJose",
+     "srcT": 10.17,
+     "f0": 127.0,
+     "own": -0.0981,
+     "other": {
+      "Fernando": 0.4387
+     }
+    },
+    {
+     "a": 240.75,
+     "b": 242.6,
+     "who": "JuanJose",
+     "srcT": 10.17,
+     "f0": 108.1,
+     "own": -0.0879,
+     "other": {
+      "Fernando": 0.3195
+     }
+    },
+    {
+     "a": 244.4,
+     "b": 246.05,
+     "who": "JuanJose",
+     "srcT": 10.17,
+     "f0": 121.2,
+     "own": -0.1165,
+     "other": {
+      "Fernando": 0.3911
+     }
+    },
+    {
+     "a": 246.5,
+     "b": 247.7,
+     "who": "JuanJose",
+     "srcT": 10.17,
+     "f0": 114.3,
+     "own": -0.0277,
+     "other": {
+      "Fernando": 0.3902
+     }
+    }
+   ]
+  }
+ }
+}

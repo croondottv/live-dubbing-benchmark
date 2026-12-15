@@ -1,0 +1,368 @@
+{
+ "candidate": "p1_cand_B",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 4,
+   "note": "Warm-up (Katey steady-state starts 25.51s, Neal warm-up). Clear female/male speaker separation. Minor translation drift ('not TV type' -> 'no tienes talento para la televisión' at ~5s; 'don't perform' -> 'no te presentes' at ~15s). Lag reaches ~5-6s by 30s as Katey's 14.3-22.4s turn finishes across the 30s boundary."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 3,
+   "overall": 3,
+   "note": "Warm-up for Neal (steady-state starts 60.67s), steady-state for Katey. Distinct voices preserved. Mistranslation at ~37s ('blonde and perfect' -> 'haciendo actuaciones perfectas'). Lag grows to ~10-12s by 60s (original Neal finishes 'the yo-yo thing?' at 55.2s while dub is still mid-turn at 60s)."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 3,
+   "natural": 3,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state (Neal starts 60.67s). Voices remain distinct, but Katey has a gender cue slip at ~76s ('I was a fat kid' -> masculine 'Era un niño gordo'). 'One of our blocks' mistranslated as 'una de sus confesiones' (~80s). Lag grows to ~20-22s behind original."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 2,
+   "overall": 3,
+   "note": "Steady-state. Feminine agreement restored ('oscura, triste y gorda' at ~112s) and fluent phrasing ('ni siquiera la metanfetamina pudo hacer mella' at ~117s). Neal's 82.1s 'You were eating your—' and Katey's 83.9s 'Eating my feelings' are dropped. Lag grows to ~25-28s."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 2,
+   "overall": 2,
+   "note": "Steady-state. Clean speaker separation and consistent register. Natural Spanish ('No fue una gran diferencia', 'no te gustaba cómo te sentías en tu cuerpo'). Lag widens to ~30-35s behind original."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 2,
+   "overall": 2,
+   "note": "Steady-state. Good idiomatic flow ('Lo interesante es que en realidad lo eres', 'cómoda contigo misma'). Minor false start preserved at ~156s ('porque era muy, crecí en el oeste'). Lag reaches ~35-40s."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 2,
+   "overall": 2,
+   "note": "Steady-state. Consistent persona and register ('no me importa un carajo lo que piensen los demás' at ~188s, 'miedo a perderme algo' for FOMO at ~201s). Lag reaches ~40-45s."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 1,
+   "overall": 2,
+   "note": "Steady-state. Inverted meaning at ~234s ('the boys didn't like me' -> 'los chicos no me gustaban a mí'). Severe cumulative lag (~56-70s): at 240s when source ends, dub is only at ~184s of original content and continues until 309.9s."
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Y la gente del casting me dijo, literalmente en mi cara, simplemente no tienes talento"
+  },
+  {
+   "origSec": 11.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Es decir, no actúes, no te presentes."
+  },
+  {
+   "origSec": 14.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ve y sé teatral. Creo que, como dije, era muy emocional"
+  },
+  {
+   "origSec": 23.7,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Y ellos decían, pero además, esto fue en la época de Dallas, Dynasty"
+  },
+  {
+   "origSec": 34.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "todo el mundo estaba haciendo actuaciones perfectas. Y yo simplemente no encajaba en el molde."
+  },
+  {
+   "origSec": 39.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Entonces, ¿podemos hablar más sobre las drogas y el alcohol?"
+  },
+  {
+   "origSec": 40.9,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Claro. Lo que quieras."
+  },
+  {
+   "origSec": 42.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Qué hacías? ¿Te emborrachabas todos los días? Era el tipo de cosa en la que"
+  },
+  {
+   "origSec": 55.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Eso sería como una situación de fin de semana. Yo funcionaba muy bien. Era un niño gordo."
+  },
+  {
+   "origSec": 63.0,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Sí, esa fue una de sus confesiones."
+  },
+  {
+   "origSec": 64.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Mis padres me llevaron al médico, y el médico me dio anfetaminas."
+  },
+  {
+   "origSec": 70.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Fue muy divertido. Y no perdí ni una libra, pero me sentía mucho mejor."
+  },
+  {
+   "origSec": 82.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Está bien."
+  },
+  {
+   "origSec": 83.9,
+   "speaker": "Katey Sagal",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Y ni siquiera la metanfetamina pudo hacer mella."
+  },
+  {
+   "origSec": 89.1,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No fue una gran diferencia. Quiero decir, ya sabes, pero sí empezó una necesidad"
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Entonces, simplemente no te gustaba cómo te sentías en tu cuerpo."
+  },
+  {
+   "origSec": 104.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Me sentía mucho mejor cuando estaba tomando anfetaminas."
+  },
+  {
+   "origSec": 108.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Entonces, no te importaba cómo te despertabas o cómo estabas a las 11 de la mañana"
+  },
+  {
+   "origSec": 115.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Pero había una mejor manera de hacerlo. Era más habladora. Creía que era simplemente"
+  },
+  {
+   "origSec": 127.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Lo interesante es que, en realidad lo eres."
+  },
+  {
+   "origSec": 129.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Sabes a qué me refiero? Lo eres. Así que me pregunto cómo te veías"
+  },
+  {
+   "origSec": 145.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, eso es un factor muy importante. Absolutamente. Realmente no me importa un carajo"
+  },
+  {
+   "origSec": 160.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Sí."
+  },
+  {
+   "origSec": 162.2,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "No estoy tratando de impresionar a nadie. Siempre fui la dama de honor, nunca la novia."
+  },
+  {
+   "origSec": 184.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Porque eras gorda? ¿Qué?"
+  },
+  {
+   "origSec": 187.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Creo que sí. Ya sabes, es una época bastante superficial. La escuela secundaria."
+  },
+  {
+   "origSec": 191.6,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Desde la escuela secundaria hasta la muerte es bastante superficial. Katie, seamos honestos."
+  },
+  {
+   "origSec": 206.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, para cuando tenía veintitantos años. Para cuando empecé a salir de gira"
+  },
+  {
+   "origSec": 216.8,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Sí, antes de que existiera Ozempic, existía la cocaína. No era legal, pero"
+  }
+ ],
+ "strengths": [
+  "Unmistakably distinct and consistent speaker voices for Katey Sagal (female) and Neal Brennan (male) with zero speaker-swap errors across the entire 240s clip.",
+  "High voice similarity to both original speakers in tone, pitch, and conversational register.",
+  "Natural, idiomatic Spanish phrasing on most turns (e.g., 'no me importa un carajo', 'dama de honor, nunca la novia', 'pudo hacer mella')."
+ ],
+ "failures": [
+  "Severe, continuously growing lag: the 240s source stretches to 309.89s in the dubbed output (~70s behind by the end), making live viewing out of sync from 60s onward.",
+  "Occasional translation/meaning errors: 'blonde and perfect' -> 'haciendo actuaciones perfectas' (~37s), 'the boys didn't like me' -> 'los chicos no me gustaban a mí' (~234s), and 'one of our blocks' -> 'una de sus confesiones' (~80s).",
+  "Brief gender agreement slip in Katey's voice ('Era un niño gordo' at ~76s) and omission of the short exchange at 82.1-85.0s ('You were eating your—' / 'Eating my feelings')."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

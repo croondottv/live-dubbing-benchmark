@@ -1,0 +1,368 @@
+{
+ "candidate": "p1_cand_C",
+ "windows": [
+  {
+   "fromSec": 0,
+   "toSec": 30,
+   "who": 2,
+   "persona": 3,
+   "natural": 4,
+   "flow": 4,
+   "overall": 3,
+   "note": "Warm-up (Katey steady-state at 25.51s, Neal in warm-up). Two speaker-voice swaps: Neal's turn at 11.3s ('Como, no actúes') is spoken in the female voice, and Katey's turn at 23.7s ('Y ellos estaban como, pero además eran los tiempos de Dallas') is spoken in the male voice."
+  },
+  {
+   "fromSec": 30,
+   "toSec": 60,
+   "who": 5,
+   "persona": 3,
+   "natural": 3,
+   "flow": 4,
+   "overall": 4,
+   "note": "Katey steady-state, Neal warm-up. Male and female voices are clearly separated, but Katey refers to herself with masculine gender at 60s ('un chico gordo') and 'very functioning' becomes 'funcionaba muy bien'; Neal's turn has 'sobriedarte' (~51s) and 'la la la cosa del yoyó' (~54s)."
+  },
+  {
+   "fromSec": 60,
+   "toSec": 90,
+   "who": 5,
+   "persona": 3,
+   "natural": 4,
+   "flow": 5,
+   "overall": 4,
+   "note": "Steady-state (Neal steady-state at 60.67s). Clean speaker separation and smooth turn-taking, but Katey repeats masculine self-reference at ~80s ('un chico gordo, oscuro y triste') and says 'Comer mis sentimientos' (84s); Neal's 'Now we're talking' is translated literally as 'Ya estamos hablando' (69s)."
+  },
+  {
+   "fromSec": 90,
+   "toSec": 120,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Distinct, consistent voices and smooth handling of overlapping speech around 112-116s. Minor cutoff completion 'La verdad no lo sabía' at ~107s and untranslated 'badass' at ~121s."
+  },
+  {
+   "fromSec": 120,
+   "toSec": 150,
+   "who": 5,
+   "persona": 5,
+   "natural": 4,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Very natural, idiomatic rendering of Neal's long conversational turn (129.9-145.0s) with zero lag buildup. Minor verb agreement slip 'yo creció' around 125s."
+  },
+  {
+   "fromSec": 150,
+   "toSec": 180,
+   "who": 5,
+   "persona": 4,
+   "natural": 5,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Expressive, idiomatic Spanish for Katey's story ('siempre era la dama de honor, nunca la novia' ~169s). Minor masculine adjective 'educado' for Katey (~157s), and Neal's brief backchannel 'Yeah. Yeah.' (160.3s) is omitted."
+  },
+  {
+   "fromSec": 180,
+   "toSec": 210,
+   "who": 5,
+   "persona": 5,
+   "natural": 5,
+   "flow": 5,
+   "overall": 5,
+   "note": "Steady-state. Tight, natural pacing and accurate tone across rapid exchanges ('¿Porque eras gorda? ¿Qué?' at 185s and Neal's 191.6-205.9s turn)."
+  },
+  {
+   "fromSec": 210,
+   "toSec": 240,
+   "who": 5,
+   "persona": 4,
+   "natural": 4,
+   "flow": 4,
+   "overall": 4,
+   "note": "Steady-state. Distinct voices maintained; Neal's 'cocaine' sounds slightly slurred like 'pocaina' around 219s, Katey uses 'de ti mismo' (~229s) and 'no me vea' (~235s), and the final 10 seconds (230-240s) have choppy pauses before 'con claridad' and 'Y he aprendido.'"
+  }
+ ],
+ "utterances": [
+  {
+   "origSec": 0.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Y la gente del casting me dijo literalmente en mi cara, es que no tienes"
+  },
+  {
+   "origSec": 11.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Como, no actúes. No hagas actuaciones."
+  },
+  {
+   "origSec": 14.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 3,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "ve a hacer teatro, ve. Creo que yo era, como dije, muy emocional"
+  },
+  {
+   "origSec": 23.7,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 1,
+   "wrongPerson": true,
+   "translation": 5,
+   "heard": "Y ellos estaban como, pero además eran los tiempos de Dallas"
+  },
+  {
+   "origSec": 34.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Dynasty, todos eran rubios y perfectos y yo simplemente no encajaba en el molde."
+  },
+  {
+   "origSec": 39.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Podemos hablar más sobre drogas y alcohol?"
+  },
+  {
+   "origSec": 40.9,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Claro, lo que quieras."
+  },
+  {
+   "origSec": 42.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "¿Y tú qué eras? O sea, ¿te emborrachabas todos los días?"
+  },
+  {
+   "origSec": 55.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 3,
+   "heard": "Sí, eso sería como un plan de fin de semana, pero funcionaba muy bien."
+  },
+  {
+   "origSec": 63.0,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Sí, esa era una de sus debilidades."
+  },
+  {
+   "origSec": 64.4,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Mis padres me llevaron al médico y el médico me recetó anfetaminas."
+  },
+  {
+   "origSec": 70.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Era tan divertido. Y no bajé ni una libra, pero me sentía muchísimo mejor."
+  },
+  {
+   "origSec": 82.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Vale, estabas comiendo tu..."
+  },
+  {
+   "origSec": 83.9,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Comer mis sentimientos."
+  },
+  {
+   "origSec": 85.5,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "¿Ni siquiera las anfetaminas sirvieron?"
+  },
+  {
+   "origSec": 89.1,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No, no hicieron mella en eso. Bueno, no es una gran diferencia."
+  },
+  {
+   "origSec": 100.7,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Ah, así que simplemente no te gustaba cómo te sentías en tu cuerpo?"
+  },
+  {
+   "origSec": 104.5,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Me sentía mucho mejor cuando estaba con anfetaminas. La verdad no lo sabía."
+  },
+  {
+   "origSec": 108.1,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Entonces, ¿no te molestaba cómo despertabas ni cómo estabas a las 11 de la mañana"
+  },
+  {
+   "origSec": 115.6,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Era mejor, había una mejor forma de hacerlo. Yo hablaba más, me creía muy badass"
+  },
+  {
+   "origSec": 127.3,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Lo que es interesante es que, bueno, sí lo eres."
+  },
+  {
+   "origSec": 129.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Sabes a qué me refiero? O sea, lo eres. Así que me pregunto cómo te ves"
+  },
+  {
+   "origSec": 145.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Oh, eso influye mucho, absolutamente. Creo que ahora en esta etapa de mi vida"
+  },
+  {
+   "origSec": 160.3,
+   "speaker": "Neal Brennan",
+   "found": false,
+   "voice": 1,
+   "wrongPerson": false,
+   "translation": 1,
+   "heard": ""
+  },
+  {
+   "origSec": 162.2,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "No estoy tratando de impresionar. Ya no tengo tanto FOMO. Ya no tengo nada de eso."
+  },
+  {
+   "origSec": 184.9,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "¿Porque eras gorda? ¿Qué?"
+  },
+  {
+   "origSec": 187.0,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Eh, creo que sí, eso diría yo. Ya sabes, la preparatoria es una edad bastante superficial."
+  },
+  {
+   "origSec": 191.6,
+   "speaker": "Neal Brennan",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "La preparatoria hasta la muerte es una edad bastante superficial. Toda la cosa es bastante"
+  },
+  {
+   "origSec": 206.3,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 5,
+   "heard": "Oh, para cuando tenía veintitantos. Cuando empecé a salir de gira, cuando encontré la cocaína"
+  },
+  {
+   "origSec": 216.8,
+   "speaker": "Katey Sagal",
+   "found": true,
+   "voice": 4,
+   "wrongPerson": false,
+   "translation": 4,
+   "heard": "Sí, antes de que existiera Ozempic había cocaína. Eh, no es legal, pero probablemente"
+  }
+ ],
+ "strengths": [
+  "Once past warm-up (30s onward), both speakers have highly distinct, natural-sounding voices that closely match the original speakers' pitch, warmth, and conversational energy.",
+  "Pacing and turn-taking in steady-state (30-230s) are very smooth with minimal lag buildup, even during overlapping banter and long multi-clause turns.",
+  "Spanish translations are generally idiomatic and faithful to conversational nuance, including casual hedging and humor."
+ ],
+ "failures": [
+  "Two speaker-voice swaps during the 0-30s warm-up window: Neal's turn at 11.3s is spoken in the female voice, and Katey's turn at 23.7s is spoken in the male voice.",
+  "Repeated masculine grammatical gender errors for Katey Sagal ('un chico gordo' at ~60s and ~80s, 'educado' at ~157s).",
+  "Minor lexical/pronunciation slips ('sobriedarte' at ~51s, 'yo creció' at ~125s, slurred 'pocaina' for 'cocaína' at ~219s), omitted short backchannel at 160.3s, and choppy pausing in the final 10 seconds (230-240s)."
+ ],
+ "_model": "gemini-4-hydrogen-medium"
+}

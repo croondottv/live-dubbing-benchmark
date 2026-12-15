@@ -1,0 +1,4606 @@
+{
+ "clip": "r1",
+ "durationSec": 240.0,
+ "people": [
+  "Carla Bruni",
+  "Carla Ghebali"
+ ],
+ "origBetweenCos": 0.4062,
+ "origF0": {
+  "Carla Bruni": 181.8,
+  "Carla Ghebali": 200.0
+ },
+ "cloneCut": {
+  "Carla Bruni": {
+   "fromSrcSec": 25.39
+  },
+  "Carla Ghebali": {
+   "fromSrcSec": 69.25
+  }
+ },
+ "turns": [
+  {
+   "spk": "1",
+   "s": 0.39,
+   "e": 25.11,
+   "text": "Oui. Je ne suis pas amoureuse des femmes. J'ai toujours été amoureuse seulement d'hommes. Mais je crois que c'est le fruit du hasard. Je ne suis pas sûre qu'on soit si prédéterminées. Il y a quand même des rencontres dans la vie, et il y a aussi des prisons que la société met sur les gens. Quand on n'est pas emprisonné par sa place dans la société, par sa place dans sa famille, et tout ça, je pense que ça peut être plus fluctuant. Moi, je suis hétérosexuelle maintenant, à mon âge. Je l'ai constaté, en quelque sorte.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 25.29,
+   "e": 28.53,
+   "text": " Vous n'avez jamais été attirée dans une place que la société vous a imposée, justement ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 28.71,
+   "e": 40.41,
+   "text": " Non, pas vraiment. Au contraire. Ça ne m'attire pas particulièrement le... Et je ne tiens pas du tout compte de toutes les choses reliées à la vie sociale, comme quand on a une image publique. Par exemple, je ne tiens pas du tout compte de ce qu'on dit de moi.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 40.59,
+   "e": 41.85,
+   "text": " Vous lisez jamais les commentaires ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 41.91,
+   "e": 48.45,
+   "text": " Mais je n'ai jamais lu un commentaire. Je suis gênée parfois avec les gens, parce qu'ils me saluent, ils me prennent la température. Et moi, je n'ai jamais lu ce qu'ils ont dit.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 48.75,
+   "e": 50.49,
+   "text": " Eh bien, vraiment, je pense...",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 50.49,
+   "e": 54.09,
+   "text": " Ni vu. Je n'ai jamais regardé une émission de télé, un podcast, ou un truc de moi. Jamais.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 54.21,
+   "e": 67.71,
+   "text": " Je comprends. Moi aussi, je ne regarde pas. Mais par contre, tout à l'heure, vous avez dit, je voudrais rebondir là-dessus, que vous ne savez pas quelle image vous donnez. Eh bien, franchement, sur les réseaux sociaux, je pense qu'il n'y a personne qui est connue dans votre génération qui est aussi appréciée par la mienne.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 67.83,
+   "e": 73.17,
+   "text": " Ça, ça me fait plaisir. Mais les réseaux sociaux, ce n'est vraiment pas un truc de notre génération. C'est ça, en vérité,",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "1",
+   "s": 74.79,
+   "e": 84.81,
+   "text": " la vraie chose. C'est que les gens de ma génération, ils peuvent s'y mettre de manière ludique, en quelque sorte, mais ça ne rentre jamais vraiment dans leur système comme dans la vôtre.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 84.99,
+   "e": 86.31,
+   "text": " Ce n'est pas votre truc, les réseaux sociaux.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 86.73,
+   "e": 102.39,
+   "text": " C'est-à-dire, on n'est pas habitués, quoi. Il faut comprendre qu'on n'est pas habitués à communiquer comme ça. Mais c'est un outil de communication, je trouve, et surtout de lien, exceptionnel. Parce que moi, j'ai contacté et été contactée par des gens sur les réseaux sociaux que je n'aurais jamais connus sans, au fond. Donc c'est quand même merveilleux.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 102.45,
+   "e": 103.95,
+   "text": " Et vous ne trouvez pas ça dangereux, du coup ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 104.01,
+   "e": 113.97,
+   "text": " Si, c'est extrêmement dangereux pour les enfants. Extrêmement dangereux. Il faut que ce soit absolument surveillé. Je crois que c'est surveillé, hein. Non, non, c'est dangereux, bien sûr. Il faut faire attention à tout ce qui est pédocriminalité.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 114.15,
+   "e": 114.51,
+   "text": " Bien sûr.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 114.63,
+   "e": 119.13,
+   "text": " Et malades mentaux, et personnes... et aussi personnes fragiles.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 119.31,
+   "e": 122.19,
+   "text": " Vous abordez comment, justement, le sujet avec vos enfants sur les réseaux sociaux ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 122.31,
+   "e": 131.31,
+   "text": " Mes enfants, c'est des enfants des réseaux sociaux. Donc ils sont tous les deux, en même temps, assez impliqués. Un peu plus que ma fille, davantage que mon fils. Mais en même temps, pas dupes.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 131.37,
+   "e": 134.85,
+   "text": " Vous savez que votre fille Julia est devenue une icône sur TikTok.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 135.39,
+   "e": 135.81,
+   "text": " Ma chérie.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 136.17,
+   "e": 136.59,
+   "text": " Les gens...",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 136.95,
+   "e": 138.03,
+   "text": " Et ils l'ont bannie, en plus.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 138.09,
+   "e": 138.75,
+   "text": " C'est TikTok ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 138.81,
+   "e": 139.77,
+   "text": " C'est TikTok qui l'a bannie.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 139.83,
+   "e": 141.09,
+   "text": " C'est TikTok, quoi. Mais pourquoi ?",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 141.21,
+   "e": 148.47,
+   "text": " Mais ils l'ont bannie alors qu'il y a des comptes pirates d'elle qui ont un nombre d'abonnés incroyable, qui peut-être monétisent la pauvrette alors qu'elle est mineure. Enfin...",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 148.71,
+   "e": 149.07,
+   "text": " C'est dingue.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 149.13,
+   "e": 152.49,
+   "text": " On leur écrit, on leur écrit, on leur écrit, mais on a l'impression que ce ne sont que des machines.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 152.67,
+   "e": 155.73,
+   "text": " Ah ben, peut-être que TikTok France verra cette interview et ils réactiveront son compte.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 155.73,
+   "e": 158.79,
+   "text": " TikTok France, c'est pas sympa. Et il y a plein de faux comptes, tu vois.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 158.97,
+   "e": 160.65,
+   "text": " J'ai vu, ben je croyais que c'était tous ses comptes à elle.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 160.71,
+   "e": 162.69,
+   "text": " Mais non, c'est pas elle, la pauvrette. Non, c'est pas elle.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 162.69,
+   "e": 177.51,
+   "text": " Mais est-ce que vous savez qu'avec le peu qu'on a vu, parce que finalement c'était rien que deux, trois vidéos, mais elle a eu un succès qui, normalement, d'habitude, les filleux sont détestés. Là, c'est tout l'inverse. Les gens étaient dans un état, en mode : « Julia, notre nouvelle icône, on veut en voir plus, on est fans d'elle. »",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 177.51,
+   "e": 192.21,
+   "text": " Elle était très, très mignonne. Et quand je lui ai dit : « Tu ne vas pas quand même regarder tous les commentaires, tu dois faire attention à protéger ton âme, hein, de ça. » Elle m'a dit : « Mais non, je ne lis pas du tout les commentaires. Ce qui m'intéresse, c'est que ça bouge. » Je me suis dit : « C'est vraiment un mélange de... »",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 192.33,
+   "e": 192.99,
+   "text": " C'est incroyable.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 192.99,
+   "e": 204.45,
+   "text": " ... de la nouvelle, totale nouvelle génération. Et elle n'est pas du tout... si tu veux, ça n'entame pas sa structure profonde. Pour elle, c'est un outil, et un outil merveilleux.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 204.69,
+   "e": 207.39,
+   "text": " Bien sûr. Et puis elle a le droit aussi de faire comme toutes les jeunes filles de son âge.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 207.45,
+   "e": 207.75,
+   "text": " Exactement.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 207.87,
+   "e": 210.03,
+   "text": " Faire des vidéos rigolotes. Il n'y a aucun mal à ça.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 210.09,
+   "e": 211.05,
+   "text": " Vraiment ?",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 211.05,
+   "e": 213.81,
+   "text": " Vraiment aucun mal à ça. Elle a un caractère un peu comme vous, j'ai l'impression.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 213.87,
+   "e": 219.33,
+   "text": " Elle a bon caractère. Elle a un caractère très gai. Elle a aussi un caractère déterminé, oui.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 219.57,
+   "e": 224.85,
+   "text": " Incroyable. Alors, Carla, on vous a prêté beaucoup de fausses liaisons. Par exemple, avec...",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 225.09,
+   "e": 225.69,
+   "text": " Ouais, ou vrai.",
+   "who": "Carla Bruni"
+  },
+  {
+   "spk": "2",
+   "s": 225.81,
+   "e": 234.75,
+   "text": " Ou vrai. Par exemple, avec Mick Jagger, qui était juste un ami, ou même Donald Trump lui-même, qui s'est vanté d'avoir une histoire avec vous, ce qui était totalement faux.",
+   "who": "Carla Ghebali"
+  },
+  {
+   "spk": "1",
+   "s": 234.87,
+   "e": 239.55,
+   "text": " Oui, c'était faux. Donald Trump, c'était faux. Les liaisons, évidemment, je n'en parle jamais à personne.",
+   "who": "Carla Bruni"
+  }
+ ],
+ "runs": {
+  "croon": {
+   "meta": {
+    "linesCount": 174,
+    "voicedLines": 174,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.66,
+    "headToVoiceP50Sec": 4.44,
+    "headToVoiceP95Sec": 13.75,
+    "endToVoiceP50Sec": 1.163,
+    "endToVoiceP95Sec": 1.893,
+    "driftSec": 0.11,
+    "tailOverrunSec": 34.27,
+    "nMatched": 174
+   },
+   "quality": {
+    "activeSec": 261.75,
+    "dbfsMedian": -15.0,
+    "dbfsStdev": 0.56,
+    "clipPpm": 0.0,
+    "microGaps": 174
+   },
+   "voiceAll": {
+    "segments": 157,
+    "ownCos": 0.3912,
+    "wrongShare": 0.089,
+    "dubBetweenCos": 0.7706,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 157,
+     "sameSideShare": 0.446
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 105,
+      "ownCos": 0.3897,
+      "f0MedianHz": 200.0
+     },
+     "Carla Ghebali": {
+      "n": 52,
+      "ownCos": 0.3944,
+      "f0MedianHz": 190.5
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 132,
+    "ownCos": 0.4078,
+    "wrongShare": 0.083,
+    "dubBetweenCos": 0.775,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 132,
+     "sameSideShare": 0.455
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 91,
+      "ownCos": 0.4048,
+      "f0MedianHz": 200.0
+     },
+     "Carla Ghebali": {
+      "n": 41,
+      "ownCos": 0.4145,
+      "f0MedianHz": 190.5
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1510
+    },
+    "confidence_mean": 0.98,
+    "chars": 4712
+   },
+   "rows": [
+    {
+     "a": 3.12,
+     "b": 4.23,
+     "who": "Carla Bruni",
+     "srcT": 0.87,
+     "f0": 173.9,
+     "own": 0.1474,
+     "other": {
+      "Carla Ghebali": 0.0923
+     }
+    },
+    {
+     "a": 5.47,
+     "b": 7.18,
+     "who": "Carla Bruni",
+     "srcT": 1.17,
+     "f0": 181.8,
+     "own": 0.0194,
+     "other": {
+      "Carla Ghebali": 0.0332
+     }
+    },
+    {
+     "a": 7.18,
+     "b": 8.99,
+     "who": "Carla Bruni",
+     "srcT": 4.41,
+     "f0": 200.0,
+     "own": 0.0788,
+     "other": {
+      "Carla Ghebali": 0.0011
+     }
+    },
+    {
+     "a": 8.99,
+     "b": 10.85,
+     "who": "Carla Bruni",
+     "srcT": 0.87,
+     "f0": 200.0,
+     "own": 0.081,
+     "other": {
+      "Carla Ghebali": 0.1062
+     }
+    },
+    {
+     "a": 10.85,
+     "b": 13.12,
+     "who": "Carla Bruni",
+     "srcT": 7.89,
+     "f0": 190.5,
+     "own": 0.0943,
+     "other": {
+      "Carla Ghebali": -0.0027
+     }
+    },
+    {
+     "a": 13.12,
+     "b": 14.43,
+     "who": "Carla Bruni",
+     "srcT": 7.77,
+     "f0": 235.3,
+     "own": 0.1039,
+     "other": {
+      "Carla Ghebali": 0.109
+     }
+    },
+    {
+     "a": 14.43,
+     "b": 16.12,
+     "who": "Carla Bruni",
+     "srcT": 11.01,
+     "f0": 173.9,
+     "own": 0.4652,
+     "other": {
+      "Carla Ghebali": 0.2823
+     }
+    },
+    {
+     "a": 17.36,
+     "b": 19.1,
+     "who": "Carla Bruni",
+     "srcT": 8.13,
+     "f0": 222.2,
+     "own": 0.4927,
+     "other": {
+      "Carla Ghebali": 0.2794
+     }
+    },
+    {
+     "a": 20.02,
+     "b": 22.71,
+     "who": "Carla Bruni",
+     "srcT": 11.25,
+     "f0": 190.5,
+     "own": 0.4884,
+     "other": {
+      "Carla Ghebali": 0.2712
+     }
+    },
+    {
+     "a": 22.71,
+     "b": 24.48,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 190.5,
+     "own": 0.3816,
+     "other": {
+      "Carla Ghebali": 0.2537
+     }
+    },
+    {
+     "a": 24.48,
+     "b": 25.29,
+     "who": "Carla Bruni",
+     "srcT": 13.47,
+     "f0": 210.5,
+     "own": 0.3995,
+     "other": {
+      "Carla Ghebali": 0.1311
+     }
+    },
+    {
+     "a": 25.29,
+     "b": 26.91,
+     "who": "Carla Bruni",
+     "srcT": 18.81,
+     "f0": 222.2,
+     "own": 0.4663,
+     "other": {
+      "Carla Ghebali": 0.2598
+     }
+    },
+    {
+     "a": 26.91,
+     "b": 27.77,
+     "who": "Carla Bruni",
+     "srcT": 22.83,
+     "f0": 163.3,
+     "own": 0.4259,
+     "other": {
+      "Carla Ghebali": 0.1928
+     }
+    },
+    {
+     "a": 27.77,
+     "b": 29.19,
+     "who": "Carla Bruni",
+     "srcT": 11.01,
+     "f0": 173.9,
+     "own": 0.432,
+     "other": {
+      "Carla Ghebali": 0.0634
+     }
+    },
+    {
+     "a": 29.19,
+     "b": 30.67,
+     "who": "Carla Ghebali",
+     "srcT": 25.35,
+     "f0": 190.5,
+     "own": 0.2496,
+     "other": {
+      "Carla Bruni": 0.0814
+     }
+    },
+    {
+     "a": 30.67,
+     "b": 32.84,
+     "who": "Carla Ghebali",
+     "srcT": 26.37,
+     "f0": 181.8,
+     "own": 0.2173,
+     "other": {
+      "Carla Bruni": 0.1864
+     }
+    },
+    {
+     "a": 32.84,
+     "b": 33.69,
+     "who": "Carla Ghebali",
+     "srcT": 28.11,
+     "f0": 173.9,
+     "own": 0.1938,
+     "other": {
+      "Carla Bruni": 0.122
+     }
+    },
+    {
+     "a": 33.69,
+     "b": 34.73,
+     "who": "Carla Bruni",
+     "srcT": 28.77,
+     "f0": 216.4,
+     "own": 0.4254,
+     "other": {
+      "Carla Ghebali": 0.2432
+     }
+    },
+    {
+     "a": 34.73,
+     "b": 37.42,
+     "who": "Carla Bruni",
+     "srcT": 28.95,
+     "f0": 190.5,
+     "own": 0.4065,
+     "other": {
+      "Carla Ghebali": 0.3343
+     }
+    },
+    {
+     "a": 37.42,
+     "b": 39.41,
+     "who": "Carla Bruni",
+     "srcT": 28.95,
+     "f0": 210.5,
+     "own": 0.3558,
+     "other": {
+      "Carla Ghebali": 0.2917
+     }
+    },
+    {
+     "a": 39.41,
+     "b": 41.49,
+     "who": "Carla Bruni",
+     "srcT": 33.87,
+     "f0": 190.5,
+     "own": 0.3932,
+     "other": {
+      "Carla Ghebali": 0.3253
+     }
+    },
+    {
+     "a": 41.49,
+     "b": 43.16,
+     "who": "Carla Bruni",
+     "srcT": 36.45,
+     "f0": 210.5,
+     "own": 0.3762,
+     "other": {
+      "Carla Ghebali": 0.2064
+     }
+    },
+    {
+     "a": 43.16,
+     "b": 44.03,
+     "who": "Carla Bruni",
+     "srcT": 38.37,
+     "f0": 151.0,
+     "own": 0.3368,
+     "other": {
+      "Carla Ghebali": 0.2165
+     }
+    },
+    {
+     "a": 44.03,
+     "b": 45.54,
+     "who": "Carla Bruni",
+     "srcT": 32.37,
+     "f0": 200.0,
+     "own": 0.3958,
+     "other": {
+      "Carla Ghebali": 0.2512
+     }
+    },
+    {
+     "a": 45.54,
+     "b": 46.96,
+     "who": "Carla Bruni",
+     "srcT": 39.63,
+     "f0": 222.2,
+     "own": 0.464,
+     "other": {
+      "Carla Ghebali": 0.099
+     }
+    },
+    {
+     "a": 46.96,
+     "b": 48.4,
+     "who": "Carla Bruni",
+     "srcT": 29.67,
+     "f0": 190.5,
+     "own": 0.1186,
+     "other": {
+      "Carla Ghebali": 0.2635
+     }
+    },
+    {
+     "a": 48.4,
+     "b": 49.98,
+     "who": "Carla Bruni",
+     "srcT": 31.29,
+     "f0": 250.0,
+     "own": 0.4997,
+     "other": {
+      "Carla Ghebali": 0.2466
+     }
+    },
+    {
+     "a": 49.98,
+     "b": 52.02,
+     "who": "Carla Bruni",
+     "srcT": 34.23,
+     "f0": 166.7,
+     "own": 0.4166,
+     "other": {
+      "Carla Ghebali": 0.2208
+     }
+    },
+    {
+     "a": 52.02,
+     "b": 53.76,
+     "who": "Carla Bruni",
+     "srcT": 39.69,
+     "f0": 200.0,
+     "own": 0.5075,
+     "other": {
+      "Carla Ghebali": 0.3206
+     }
+    },
+    {
+     "a": 53.76,
+     "b": 55.4,
+     "who": "Carla Bruni",
+     "srcT": 42.03,
+     "f0": 210.5,
+     "own": 0.3951,
+     "other": {
+      "Carla Ghebali": 0.1964
+     }
+    },
+    {
+     "a": 56.17,
+     "b": 57.36,
+     "who": "Carla Ghebali",
+     "srcT": 41.49,
+     "f0": 160.0,
+     "own": 0.066,
+     "other": {
+      "Carla Bruni": -0.0301
+     }
+    },
+    {
+     "a": 57.36,
+     "b": 58.4,
+     "who": "Carla Bruni",
+     "srcT": 38.73,
+     "f0": 153.8,
+     "own": 0.0801,
+     "other": {
+      "Carla Ghebali": 0.1816
+     }
+    },
+    {
+     "a": 58.4,
+     "b": 60.56,
+     "who": "Carla Bruni",
+     "srcT": 42.03,
+     "f0": 222.2,
+     "own": 0.4771,
+     "other": {
+      "Carla Ghebali": 0.3663
+     }
+    },
+    {
+     "a": 60.56,
+     "b": 62.89,
+     "who": "Carla Bruni",
+     "srcT": 51.63,
+     "f0": 190.5,
+     "own": 0.4544,
+     "other": {
+      "Carla Ghebali": 0.3781
+     }
+    },
+    {
+     "a": 62.89,
+     "b": 63.98,
+     "who": "Carla Bruni",
+     "srcT": 40.17,
+     "f0": 160.0,
+     "own": 0.3617,
+     "other": {
+      "Carla Ghebali": 0.1304
+     }
+    },
+    {
+     "a": 65.43,
+     "b": 68.35,
+     "who": "Carla Ghebali",
+     "srcT": 54.81,
+     "f0": 181.8,
+     "own": 0.4221,
+     "other": {
+      "Carla Bruni": 0.2569
+     }
+    },
+    {
+     "a": 68.35,
+     "b": 70.77,
+     "who": "Carla Ghebali",
+     "srcT": 56.67,
+     "f0": 190.5,
+     "own": 0.4087,
+     "other": {
+      "Carla Bruni": 0.1363
+     }
+    },
+    {
+     "a": 70.77,
+     "b": 72.15,
+     "who": "Carla Ghebali",
+     "srcT": 56.73,
+     "f0": 195.2,
+     "own": 0.4763,
+     "other": {
+      "Carla Bruni": 0.2043
+     }
+    },
+    {
+     "a": 72.79,
+     "b": 75.1,
+     "who": "Carla Ghebali",
+     "srcT": 49.53,
+     "f0": 190.5,
+     "own": 0.4494,
+     "other": {
+      "Carla Bruni": 0.1613
+     }
+    },
+    {
+     "a": 75.1,
+     "b": 76.2,
+     "who": "Carla Ghebali",
+     "srcT": 50.25,
+     "f0": 195.2,
+     "own": 0.3939,
+     "other": {
+      "Carla Bruni": 0.111
+     }
+    },
+    {
+     "a": 76.2,
+     "b": 77.7,
+     "who": "Carla Ghebali",
+     "srcT": 60.03,
+     "f0": 181.8,
+     "own": 0.3152,
+     "other": {
+      "Carla Bruni": 0.1614
+     }
+    },
+    {
+     "a": 77.7,
+     "b": 78.86,
+     "who": "Carla Ghebali",
+     "srcT": 55.83,
+     "f0": 153.8,
+     "own": 0.3228,
+     "other": {
+      "Carla Bruni": 0.2034
+     }
+    },
+    {
+     "a": 78.86,
+     "b": 80.01,
+     "who": "Carla Bruni",
+     "srcT": 67.89,
+     "f0": 250.0,
+     "own": 0.2727,
+     "other": {
+      "Carla Ghebali": 0.0423
+     }
+    },
+    {
+     "a": 80.01,
+     "b": 81.3,
+     "who": "Carla Bruni",
+     "srcT": 68.97,
+     "f0": 235.3,
+     "own": 0.4187,
+     "other": {
+      "Carla Ghebali": 0.3644
+     }
+    },
+    {
+     "a": 81.3,
+     "b": 83.36,
+     "who": "Carla Bruni",
+     "srcT": 70.11,
+     "f0": 173.9,
+     "own": 0.4559,
+     "other": {
+      "Carla Ghebali": 0.3069
+     }
+    },
+    {
+     "a": 83.36,
+     "b": 84.67,
+     "who": "Carla Bruni",
+     "srcT": 70.11,
+     "f0": 222.2,
+     "own": 0.4257,
+     "other": {
+      "Carla Ghebali": 0.2594
+     }
+    },
+    {
+     "a": 84.67,
+     "b": 86.71,
+     "who": "Carla Bruni",
+     "srcT": 71.25,
+     "f0": 195.2,
+     "own": 0.4966,
+     "other": {
+      "Carla Ghebali": 0.3408
+     }
+    },
+    {
+     "a": 86.71,
+     "b": 88.85,
+     "who": "Carla Bruni",
+     "srcT": 76.23,
+     "f0": 210.5,
+     "own": 0.5156,
+     "other": {
+      "Carla Ghebali": 0.3046
+     }
+    },
+    {
+     "a": 89.49,
+     "b": 90.75,
+     "who": "Carla Bruni",
+     "srcT": 68.97,
+     "f0": 210.5,
+     "own": 0.5238,
+     "other": {
+      "Carla Ghebali": 0.2757
+     }
+    },
+    {
+     "a": 90.75,
+     "b": 91.83,
+     "who": "Carla Bruni",
+     "srcT": 82.29,
+     "f0": 186.1,
+     "own": 0.4245,
+     "other": {
+      "Carla Ghebali": 0.3128
+     }
+    },
+    {
+     "a": 91.83,
+     "b": 92.71,
+     "who": "Carla Bruni",
+     "srcT": 77.91,
+     "f0": 200.0,
+     "own": 0.4847,
+     "other": {
+      "Carla Ghebali": 0.2878
+     }
+    },
+    {
+     "a": 92.71,
+     "b": 94.35,
+     "who": "Carla Ghebali",
+     "srcT": 85.11,
+     "f0": 181.8,
+     "own": 0.4666,
+     "other": {
+      "Carla Bruni": 0.2757
+     }
+    },
+    {
+     "a": 94.35,
+     "b": 95.24,
+     "who": "Carla Bruni",
+     "srcT": 75.63,
+     "f0": 266.7,
+     "own": 0.3242,
+     "other": {
+      "Carla Ghebali": 0.0222
+     }
+    },
+    {
+     "a": 95.24,
+     "b": 96.54,
+     "who": "Carla Bruni",
+     "srcT": 87.21,
+     "f0": 210.5,
+     "own": 0.4204,
+     "other": {
+      "Carla Ghebali": 0.3311
+     }
+    },
+    {
+     "a": 96.54,
+     "b": 98.68,
+     "who": "Carla Bruni",
+     "srcT": 87.21,
+     "f0": 235.3,
+     "own": 0.5083,
+     "other": {
+      "Carla Ghebali": 0.2941
+     }
+    },
+    {
+     "a": 98.68,
+     "b": 100.17,
+     "who": "Carla Bruni",
+     "srcT": 83.61,
+     "f0": 181.8,
+     "own": 0.4082,
+     "other": {
+      "Carla Ghebali": 0.2704
+     }
+    },
+    {
+     "a": 100.17,
+     "b": 101.94,
+     "who": "Carla Bruni",
+     "srcT": 83.61,
+     "f0": 250.0,
+     "own": 0.4899,
+     "other": {
+      "Carla Ghebali": 0.3576
+     }
+    },
+    {
+     "a": 101.94,
+     "b": 105.14,
+     "who": "Carla Bruni",
+     "srcT": 91.05,
+     "f0": 210.5,
+     "own": 0.4522,
+     "other": {
+      "Carla Ghebali": 0.3532
+     }
+    },
+    {
+     "a": 105.14,
+     "b": 107.05,
+     "who": "Carla Bruni",
+     "srcT": 94.35,
+     "f0": 235.3,
+     "own": 0.4641,
+     "other": {
+      "Carla Ghebali": 0.3328
+     }
+    },
+    {
+     "a": 107.05,
+     "b": 108.68,
+     "who": "Carla Bruni",
+     "srcT": 95.73,
+     "f0": 200.0,
+     "own": 0.4324,
+     "other": {
+      "Carla Ghebali": 0.3119
+     }
+    },
+    {
+     "a": 108.68,
+     "b": 109.55,
+     "who": "Carla Bruni",
+     "srcT": 98.19,
+     "f0": 181.8,
+     "own": 0.3793,
+     "other": {
+      "Carla Ghebali": 0.2961
+     }
+    },
+    {
+     "a": 109.55,
+     "b": 111.25,
+     "who": "Carla Bruni",
+     "srcT": 90.69,
+     "f0": 200.0,
+     "own": 0.4328,
+     "other": {
+      "Carla Ghebali": 0.1776
+     }
+    },
+    {
+     "a": 111.89,
+     "b": 113.24,
+     "who": "Carla Bruni",
+     "srcT": 101.25,
+     "f0": 200.0,
+     "own": 0.3314,
+     "other": {
+      "Carla Ghebali": 0.2291
+     }
+    },
+    {
+     "a": 113.24,
+     "b": 115.02,
+     "who": "Carla Ghebali",
+     "srcT": 102.57,
+     "f0": 190.5,
+     "own": 0.4103,
+     "other": {
+      "Carla Bruni": 0.2499
+     }
+    },
+    {
+     "a": 115.02,
+     "b": 117.17,
+     "who": "Carla Bruni",
+     "srcT": 101.73,
+     "f0": 200.0,
+     "own": 0.4784,
+     "other": {
+      "Carla Ghebali": 0.2711
+     }
+    },
+    {
+     "a": 117.89,
+     "b": 119.33,
+     "who": "Carla Bruni",
+     "srcT": 104.31,
+     "f0": 166.7,
+     "own": 0.3717,
+     "other": {
+      "Carla Ghebali": 0.2409
+     }
+    },
+    {
+     "a": 119.33,
+     "b": 121.4,
+     "who": "Carla Bruni",
+     "srcT": 102.03,
+     "f0": 190.5,
+     "own": 0.5221,
+     "other": {
+      "Carla Ghebali": 0.3602
+     }
+    },
+    {
+     "a": 121.4,
+     "b": 123.07,
+     "who": "Carla Bruni",
+     "srcT": 102.03,
+     "f0": 200.0,
+     "own": 0.3699,
+     "other": {
+      "Carla Ghebali": 0.2734
+     }
+    },
+    {
+     "a": 123.07,
+     "b": 125.07,
+     "who": "Carla Bruni",
+     "srcT": 102.09,
+     "f0": 210.5,
+     "own": 0.4143,
+     "other": {
+      "Carla Ghebali": 0.3019
+     }
+    },
+    {
+     "a": 125.07,
+     "b": 126.77,
+     "who": "Carla Bruni",
+     "srcT": 106.83,
+     "f0": 181.8,
+     "own": 0.3769,
+     "other": {
+      "Carla Ghebali": 0.2682
+     }
+    },
+    {
+     "a": 126.77,
+     "b": 128.29,
+     "who": "Carla Bruni",
+     "srcT": 113.19,
+     "f0": 166.7,
+     "own": 0.4173,
+     "other": {
+      "Carla Ghebali": 0.4234
+     }
+    },
+    {
+     "a": 128.29,
+     "b": 129.14,
+     "who": "Carla Bruni",
+     "srcT": 111.63,
+     "f0": 235.3,
+     "own": 0.3915,
+     "other": {
+      "Carla Ghebali": 0.319
+     }
+    },
+    {
+     "a": 129.14,
+     "b": 130.75,
+     "who": "Carla Bruni",
+     "srcT": 106.11,
+     "f0": 200.0,
+     "own": 0.3475,
+     "other": {
+      "Carla Ghebali": 0.2379
+     }
+    },
+    {
+     "a": 130.75,
+     "b": 133.16,
+     "who": "Carla Bruni",
+     "srcT": 116.61,
+     "f0": 173.9,
+     "own": 0.3195,
+     "other": {
+      "Carla Ghebali": 0.2611
+     }
+    },
+    {
+     "a": 133.16,
+     "b": 134.99,
+     "who": "Carla Ghebali",
+     "srcT": 119.37,
+     "f0": 190.5,
+     "own": 0.3834,
+     "other": {
+      "Carla Bruni": 0.2162
+     }
+    },
+    {
+     "a": 134.99,
+     "b": 136.37,
+     "who": "Carla Ghebali",
+     "srcT": 120.45,
+     "f0": 173.9,
+     "own": 0.3855,
+     "other": {
+      "Carla Bruni": 0.2463
+     }
+    },
+    {
+     "a": 136.37,
+     "b": 137.3,
+     "who": "Carla Bruni",
+     "srcT": 116.13,
+     "f0": 190.5,
+     "own": 0.0649,
+     "other": {
+      "Carla Ghebali": 0.4448
+     }
+    },
+    {
+     "a": 137.3,
+     "b": 139.89,
+     "who": "Carla Bruni",
+     "srcT": 115.53,
+     "f0": 210.5,
+     "own": 0.5038,
+     "other": {
+      "Carla Ghebali": 0.3413
+     }
+    },
+    {
+     "a": 139.89,
+     "b": 141.41,
+     "who": "Carla Bruni",
+     "srcT": 119.01,
+     "f0": 200.0,
+     "own": 0.4077,
+     "other": {
+      "Carla Ghebali": 0.1944
+     }
+    },
+    {
+     "a": 141.41,
+     "b": 142.4,
+     "who": "Carla Bruni",
+     "srcT": 126.69,
+     "f0": 174.2,
+     "own": 0.4169,
+     "other": {
+      "Carla Ghebali": 0.2677
+     }
+    },
+    {
+     "a": 142.4,
+     "b": 143.55,
+     "who": "Carla Bruni",
+     "srcT": 123.15,
+     "f0": 170.3,
+     "own": 0.3717,
+     "other": {
+      "Carla Ghebali": 0.2502
+     }
+    },
+    {
+     "a": 143.55,
+     "b": 144.35,
+     "who": "Carla Bruni",
+     "srcT": 128.37,
+     "f0": 166.7,
+     "own": 0.3127,
+     "other": {
+      "Carla Ghebali": 0.2093
+     }
+    },
+    {
+     "a": 144.35,
+     "b": 146.59,
+     "who": "Carla Bruni",
+     "srcT": 125.73,
+     "f0": 222.2,
+     "own": 0.5262,
+     "other": {
+      "Carla Ghebali": 0.2768
+     }
+    },
+    {
+     "a": 146.59,
+     "b": 148.42,
+     "who": "Carla Ghebali",
+     "srcT": 120.69,
+     "f0": 190.5,
+     "own": 0.5651,
+     "other": {
+      "Carla Bruni": 0.2003
+     }
+    },
+    {
+     "a": 148.42,
+     "b": 149.5,
+     "who": "Carla Ghebali",
+     "srcT": 132.63,
+     "f0": 181.8,
+     "own": 0.3736,
+     "other": {
+      "Carla Bruni": 0.1237
+     }
+    },
+    {
+     "a": 150.3,
+     "b": 151.8,
+     "who": "Carla Bruni",
+     "srcT": 122.43,
+     "f0": 181.8,
+     "own": 0.09,
+     "other": {
+      "Carla Ghebali": 0.3921
+     }
+    },
+    {
+     "a": 151.8,
+     "b": 152.69,
+     "who": "Carla Bruni",
+     "srcT": 135.39,
+     "f0": 153.8,
+     "own": 0.2912,
+     "other": {
+      "Carla Ghebali": 0.1787
+     }
+    },
+    {
+     "a": 153.24,
+     "b": 154.43,
+     "who": "Carla Bruni",
+     "srcT": 128.13,
+     "f0": 210.5,
+     "own": 0.4287,
+     "other": {
+      "Carla Ghebali": 0.2316
+     }
+    },
+    {
+     "a": 154.43,
+     "b": 155.38,
+     "who": "Carla Ghebali",
+     "srcT": 134.49,
+     "f0": 235.3,
+     "own": 0.1806,
+     "other": {
+      "Carla Bruni": 0.2387
+     }
+    },
+    {
+     "a": 155.38,
+     "b": 156.45,
+     "who": "Carla Bruni",
+     "srcT": 137.55,
+     "f0": 222.2,
+     "own": 0.249,
+     "other": {
+      "Carla Ghebali": 0.4248
+     }
+    },
+    {
+     "a": 156.45,
+     "b": 157.32,
+     "who": "Carla Ghebali",
+     "srcT": 134.49,
+     "f0": 177.9,
+     "own": 0.2156,
+     "other": {
+      "Carla Bruni": 0.3525
+     }
+    },
+    {
+     "a": 157.32,
+     "b": 158.16,
+     "who": "Carla Ghebali",
+     "srcT": 140.37,
+     "f0": 210.5,
+     "own": 0.4437,
+     "other": {
+      "Carla Bruni": 0.3109
+     }
+    },
+    {
+     "a": 158.16,
+     "b": 159.25,
+     "who": "Carla Bruni",
+     "srcT": 137.07,
+     "f0": 190.5,
+     "own": 0.3659,
+     "other": {
+      "Carla Ghebali": 0.3504
+     }
+    },
+    {
+     "a": 159.25,
+     "b": 161.01,
+     "who": "Carla Bruni",
+     "srcT": 141.93,
+     "f0": 181.8,
+     "own": 0.4763,
+     "other": {
+      "Carla Ghebali": 0.2502
+     }
+    },
+    {
+     "a": 161.01,
+     "b": 163.19,
+     "who": "Carla Bruni",
+     "srcT": 142.11,
+     "f0": 190.5,
+     "own": 0.4872,
+     "other": {
+      "Carla Ghebali": 0.2778
+     }
+    },
+    {
+     "a": 163.19,
+     "b": 165.37,
+     "who": "Carla Bruni",
+     "srcT": 143.97,
+     "f0": 160.0,
+     "own": 0.3973,
+     "other": {
+      "Carla Ghebali": 0.312
+     }
+    },
+    {
+     "a": 165.37,
+     "b": 166.59,
+     "who": "Carla Bruni",
+     "srcT": 141.93,
+     "f0": 181.8,
+     "own": 0.3108,
+     "other": {
+      "Carla Ghebali": 0.2012
+     }
+    },
+    {
+     "a": 167.18,
+     "b": 168.27,
+     "who": "Carla Ghebali",
+     "srcT": 138.15,
+     "f0": 210.5,
+     "own": 0.2686,
+     "other": {
+      "Carla Bruni": 0.313
+     }
+    },
+    {
+     "a": 168.27,
+     "b": 171.31,
+     "who": "Carla Bruni",
+     "srcT": 149.25,
+     "f0": 190.5,
+     "own": 0.4398,
+     "other": {
+      "Carla Ghebali": 0.249
+     }
+    },
+    {
+     "a": 171.31,
+     "b": 172.5,
+     "who": "Carla Bruni",
+     "srcT": 143.97,
+     "f0": 242.6,
+     "own": 0.437,
+     "other": {
+      "Carla Ghebali": 0.2982
+     }
+    },
+    {
+     "a": 172.5,
+     "b": 173.73,
+     "who": "Carla Bruni",
+     "srcT": 142.35,
+     "f0": 242.6,
+     "own": 0.3451,
+     "other": {
+      "Carla Ghebali": 0.1382
+     }
+    },
+    {
+     "a": 173.73,
+     "b": 175.69,
+     "who": "Carla Ghebali",
+     "srcT": 152.91,
+     "f0": 200.0,
+     "own": 0.6104,
+     "other": {
+      "Carla Bruni": 0.3867
+     }
+    },
+    {
+     "a": 175.69,
+     "b": 176.81,
+     "who": "Carla Ghebali",
+     "srcT": 153.93,
+     "f0": 166.7,
+     "own": 0.4962,
+     "other": {
+      "Carla Bruni": 0.2106
+     }
+    },
+    {
+     "a": 176.81,
+     "b": 178.44,
+     "who": "Carla Ghebali",
+     "srcT": 154.89,
+     "f0": 173.9,
+     "own": 0.4376,
+     "other": {
+      "Carla Bruni": 0.3254
+     }
+    },
+    {
+     "a": 178.44,
+     "b": 179.43,
+     "who": "Carla Bruni",
+     "srcT": 155.73,
+     "f0": 266.7,
+     "own": 0.4011,
+     "other": {
+      "Carla Ghebali": 0.2766
+     }
+    },
+    {
+     "a": 179.43,
+     "b": 182.72,
+     "who": "Carla Bruni",
+     "srcT": 152.37,
+     "f0": 210.5,
+     "own": 0.5373,
+     "other": {
+      "Carla Ghebali": 0.2817
+     }
+    },
+    {
+     "a": 182.72,
+     "b": 184.13,
+     "who": "Carla Ghebali",
+     "srcT": 159.09,
+     "f0": 222.2,
+     "own": 0.4322,
+     "other": {
+      "Carla Bruni": 0.4096
+     }
+    },
+    {
+     "a": 184.13,
+     "b": 185.62,
+     "who": "Carla Ghebali",
+     "srcT": 155.55,
+     "f0": 166.7,
+     "own": 0.5041,
+     "other": {
+      "Carla Bruni": 0.3592
+     }
+    },
+    {
+     "a": 185.62,
+     "b": 187.06,
+     "who": "Carla Bruni",
+     "srcT": 150.69,
+     "f0": 190.5,
+     "own": 0.4324,
+     "other": {
+      "Carla Ghebali": 0.2901
+     }
+    },
+    {
+     "a": 187.06,
+     "b": 187.9,
+     "who": "Carla Bruni",
+     "srcT": 161.37,
+     "f0": 153.8,
+     "own": 0.174,
+     "other": {
+      "Carla Ghebali": 0.0882
+     }
+    },
+    {
+     "a": 187.9,
+     "b": 189.28,
+     "who": "Carla Bruni",
+     "srcT": 152.37,
+     "f0": 190.5,
+     "own": 0.4436,
+     "other": {
+      "Carla Ghebali": 0.2424
+     }
+    },
+    {
+     "a": 189.28,
+     "b": 192.94,
+     "who": "Carla Ghebali",
+     "srcT": 159.99,
+     "f0": 200.0,
+     "own": 0.5096,
+     "other": {
+      "Carla Bruni": 0.2484
+     }
+    },
+    {
+     "a": 192.94,
+     "b": 194.84,
+     "who": "Carla Ghebali",
+     "srcT": 159.87,
+     "f0": 186.1,
+     "own": 0.419,
+     "other": {
+      "Carla Bruni": 0.2963
+     }
+    },
+    {
+     "a": 194.84,
+     "b": 196.03,
+     "who": "Carla Ghebali",
+     "srcT": 160.53,
+     "f0": 190.5,
+     "own": 0.2228,
+     "other": {
+      "Carla Bruni": 0.1293
+     }
+    },
+    {
+     "a": 196.03,
+     "b": 198.17,
+     "who": "Carla Ghebali",
+     "srcT": 165.15,
+     "f0": 200.0,
+     "own": 0.321,
+     "other": {
+      "Carla Bruni": 0.1775
+     }
+    },
+    {
+     "a": 198.17,
+     "b": 199.5,
+     "who": "Carla Ghebali",
+     "srcT": 160.53,
+     "f0": 173.9,
+     "own": 0.3063,
+     "other": {
+      "Carla Bruni": 0.2594
+     }
+    },
+    {
+     "a": 199.5,
+     "b": 201.48,
+     "who": "Carla Ghebali",
+     "srcT": 162.81,
+     "f0": 200.0,
+     "own": 0.4237,
+     "other": {
+      "Carla Bruni": 0.173
+     }
+    },
+    {
+     "a": 201.48,
+     "b": 202.82,
+     "who": "Carla Ghebali",
+     "srcT": 165.15,
+     "f0": 186.1,
+     "own": 0.4711,
+     "other": {
+      "Carla Bruni": 0.2553
+     }
+    },
+    {
+     "a": 202.82,
+     "b": 206.22,
+     "who": "Carla Ghebali",
+     "srcT": 173.97,
+     "f0": 200.0,
+     "own": 0.4514,
+     "other": {
+      "Carla Bruni": 0.1302
+     }
+    },
+    {
+     "a": 206.22,
+     "b": 207.31,
+     "who": "Carla Ghebali",
+     "srcT": 167.55,
+     "f0": 222.2,
+     "own": 0.4592,
+     "other": {
+      "Carla Bruni": 0.3674
+     }
+    },
+    {
+     "a": 207.31,
+     "b": 210.32,
+     "who": "Carla Bruni",
+     "srcT": 177.69,
+     "f0": 222.2,
+     "own": 0.6006,
+     "other": {
+      "Carla Ghebali": 0.3701
+     }
+    },
+    {
+     "a": 210.32,
+     "b": 211.88,
+     "who": "Carla Bruni",
+     "srcT": 178.71,
+     "f0": 222.2,
+     "own": 0.3986,
+     "other": {
+      "Carla Ghebali": 0.3172
+     }
+    },
+    {
+     "a": 211.88,
+     "b": 215.41,
+     "who": "Carla Bruni",
+     "srcT": 180.57,
+     "f0": 190.5,
+     "own": 0.4532,
+     "other": {
+      "Carla Ghebali": 0.3272
+     }
+    },
+    {
+     "a": 216.19,
+     "b": 219.14,
+     "who": "Carla Bruni",
+     "srcT": 180.45,
+     "f0": 200.0,
+     "own": 0.3851,
+     "other": {
+      "Carla Ghebali": 0.2541
+     }
+    },
+    {
+     "a": 219.14,
+     "b": 222.39,
+     "who": "Carla Bruni",
+     "srcT": 183.81,
+     "f0": 190.5,
+     "own": 0.5401,
+     "other": {
+      "Carla Ghebali": 0.3033
+     }
+    },
+    {
+     "a": 222.39,
+     "b": 224.06,
+     "who": "Carla Bruni",
+     "srcT": 181.29,
+     "f0": 235.3,
+     "own": 0.4558,
+     "other": {
+      "Carla Ghebali": 0.3378
+     }
+    },
+    {
+     "a": 224.06,
+     "b": 225.18,
+     "who": "Carla Ghebali",
+     "srcT": 192.39,
+     "f0": 210.5,
+     "own": 0.4024,
+     "other": {
+      "Carla Bruni": 0.1798
+     }
+    },
+    {
+     "a": 225.18,
+     "b": 227.38,
+     "who": "Carla Bruni",
+     "srcT": 191.07,
+     "f0": 173.9,
+     "own": 0.4891,
+     "other": {
+      "Carla Ghebali": 0.2711
+     }
+    },
+    {
+     "a": 227.38,
+     "b": 228.73,
+     "who": "Carla Bruni",
+     "srcT": 186.09,
+     "f0": 210.5,
+     "own": 0.4752,
+     "other": {
+      "Carla Ghebali": 0.2072
+     }
+    },
+    {
+     "a": 228.73,
+     "b": 230.76,
+     "who": "Carla Bruni",
+     "srcT": 186.69,
+     "f0": 210.5,
+     "own": 0.4645,
+     "other": {
+      "Carla Ghebali": 0.3245
+     }
+    },
+    {
+     "a": 230.76,
+     "b": 231.82,
+     "who": "Carla Bruni",
+     "srcT": 199.89,
+     "f0": 210.5,
+     "own": 0.4468,
+     "other": {
+      "Carla Ghebali": 0.312
+     }
+    },
+    {
+     "a": 231.82,
+     "b": 233.05,
+     "who": "Carla Bruni",
+     "srcT": 191.67,
+     "f0": 205.3,
+     "own": 0.4059,
+     "other": {
+      "Carla Ghebali": 0.266
+     }
+    },
+    {
+     "a": 233.05,
+     "b": 234.32,
+     "who": "Carla Bruni",
+     "srcT": 194.55,
+     "f0": 228.8,
+     "own": 0.3617,
+     "other": {
+      "Carla Ghebali": 0.1728
+     }
+    },
+    {
+     "a": 235.09,
+     "b": 236.97,
+     "who": "Carla Ghebali",
+     "srcT": 205.23,
+     "f0": 200.0,
+     "own": 0.355,
+     "other": {
+      "Carla Bruni": 0.2345
+     }
+    },
+    {
+     "a": 236.97,
+     "b": 238.43,
+     "who": "Carla Ghebali",
+     "srcT": 206.19,
+     "f0": 190.5,
+     "own": 0.4964,
+     "other": {
+      "Carla Bruni": 0.2603
+     }
+    },
+    {
+     "a": 238.43,
+     "b": 239.33,
+     "who": "Carla Ghebali",
+     "srcT": 206.97,
+     "f0": 200.0,
+     "own": 0.3835,
+     "other": {
+      "Carla Bruni": 0.3287
+     }
+    },
+    {
+     "a": 240.09,
+     "b": 241.19,
+     "who": "Carla Ghebali",
+     "srcT": 206.19,
+     "f0": 210.5,
+     "own": 0.646,
+     "other": {
+      "Carla Bruni": 0.2998
+     }
+    },
+    {
+     "a": 241.19,
+     "b": 242.38,
+     "who": "Carla Ghebali",
+     "srcT": 209.07,
+     "f0": 235.3,
+     "own": 0.414,
+     "other": {
+      "Carla Bruni": 0.1647
+     }
+    },
+    {
+     "a": 242.38,
+     "b": 243.74,
+     "who": "Carla Ghebali",
+     "srcT": 209.49,
+     "f0": 200.0,
+     "own": 0.3045,
+     "other": {
+      "Carla Bruni": 0.1254
+     }
+    },
+    {
+     "a": 243.74,
+     "b": 245.51,
+     "who": "Carla Bruni",
+     "srcT": 213.87,
+     "f0": 190.5,
+     "own": 0.305,
+     "other": {
+      "Carla Ghebali": 0.431
+     }
+    },
+    {
+     "a": 246.27,
+     "b": 247.51,
+     "who": "Carla Bruni",
+     "srcT": 213.87,
+     "f0": 181.8,
+     "own": 0.4713,
+     "other": {
+      "Carla Ghebali": 0.3578
+     }
+    },
+    {
+     "a": 247.51,
+     "b": 249.3,
+     "who": "Carla Bruni",
+     "srcT": 213.87,
+     "f0": 200.0,
+     "own": 0.417,
+     "other": {
+      "Carla Ghebali": 0.3705
+     }
+    },
+    {
+     "a": 249.3,
+     "b": 251.6,
+     "who": "Carla Bruni",
+     "srcT": 214.23,
+     "f0": 190.5,
+     "own": 0.4951,
+     "other": {
+      "Carla Ghebali": 0.3108
+     }
+    },
+    {
+     "a": 251.6,
+     "b": 252.53,
+     "who": "Carla Ghebali",
+     "srcT": 219.57,
+     "f0": 200.0,
+     "own": 0.3915,
+     "other": {
+      "Carla Bruni": 0.115
+     }
+    },
+    {
+     "a": 252.53,
+     "b": 254.97,
+     "who": "Carla Ghebali",
+     "srcT": 212.13,
+     "f0": 190.5,
+     "own": 0.5518,
+     "other": {
+      "Carla Bruni": 0.2686
+     }
+    },
+    {
+     "a": 254.97,
+     "b": 256.0,
+     "who": "Carla Ghebali",
+     "srcT": 222.39,
+     "f0": 160.0,
+     "own": 0.4397,
+     "other": {
+      "Carla Bruni": 0.3113
+     }
+    },
+    {
+     "a": 256.0,
+     "b": 257.32,
+     "who": "Carla Ghebali",
+     "srcT": 223.89,
+     "f0": 181.8,
+     "own": 0.3803,
+     "other": {
+      "Carla Bruni": 0.2001
+     }
+    },
+    {
+     "a": 257.32,
+     "b": 258.31,
+     "who": "Carla Ghebali",
+     "srcT": 211.05,
+     "f0": 222.2,
+     "own": 0.2251,
+     "other": {
+      "Carla Bruni": 0.3868
+     }
+    },
+    {
+     "a": 258.95,
+     "b": 260.66,
+     "who": "Carla Ghebali",
+     "srcT": 223.89,
+     "f0": 200.0,
+     "own": 0.518,
+     "other": {
+      "Carla Bruni": 0.3129
+     }
+    },
+    {
+     "a": 260.66,
+     "b": 262.12,
+     "who": "Carla Ghebali",
+     "srcT": 228.81,
+     "f0": 200.0,
+     "own": 0.3829,
+     "other": {
+      "Carla Bruni": 0.2216
+     }
+    },
+    {
+     "a": 262.12,
+     "b": 263.99,
+     "who": "Carla Ghebali",
+     "srcT": 230.01,
+     "f0": 190.5,
+     "own": 0.6415,
+     "other": {
+      "Carla Bruni": 0.367
+     }
+    },
+    {
+     "a": 263.99,
+     "b": 265.9,
+     "who": "Carla Ghebali",
+     "srcT": 231.69,
+     "f0": 181.8,
+     "own": 0.4105,
+     "other": {
+      "Carla Bruni": 0.1588
+     }
+    },
+    {
+     "a": 266.55,
+     "b": 267.85,
+     "who": "Carla Ghebali",
+     "srcT": 228.81,
+     "f0": 173.9,
+     "own": 0.294,
+     "other": {
+      "Carla Bruni": 0.2251
+     }
+    },
+    {
+     "a": 267.85,
+     "b": 269.89,
+     "who": "Carla Bruni",
+     "srcT": 234.99,
+     "f0": 235.3,
+     "own": 0.4884,
+     "other": {
+      "Carla Ghebali": 0.2402
+     }
+    },
+    {
+     "a": 269.89,
+     "b": 270.88,
+     "who": "Carla Bruni",
+     "srcT": 235.23,
+     "f0": 200.0,
+     "own": 0.3243,
+     "other": {
+      "Carla Ghebali": 0.209
+     }
+    },
+    {
+     "a": 270.88,
+     "b": 272.64,
+     "who": "Carla Bruni",
+     "srcT": 237.21,
+     "f0": 173.9,
+     "own": 0.3584,
+     "other": {
+      "Carla Ghebali": 0.2448
+     }
+    },
+    {
+     "a": 272.64,
+     "b": 274.27,
+     "who": "Carla Bruni",
+     "srcT": 238.71,
+     "f0": 173.9,
+     "own": 0.4575,
+     "other": {
+      "Carla Ghebali": 0.2161
+     }
+    }
+   ]
+  },
+  "gemini4": {
+   "meta": {
+    "model": "gemini-4-live-translate",
+    "usageSummary": {
+     "entries": 248,
+     "promptTokens": 6200,
+     "responseTokens": 6200,
+     "estUsdPaid": 0.1519,
+     "estUsdPerMinPaid": 0.03659,
+     "estUsdPerHourPaid": 2.1953
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.18,
+    "bestLagSec": 2.1,
+    "headToVoiceP50Sec": 1.288,
+    "headToVoiceP95Sec": 1.847,
+    "endToVoiceP50Sec": -3.07,
+    "endToVoiceP95Sec": -0.104,
+    "driftSec": 1.59,
+    "tailOverrunSec": 3.82,
+    "nMatched": 34
+   },
+   "quality": {
+    "activeSec": 226.4,
+    "dbfsMedian": -19.2,
+    "dbfsStdev": 1.21,
+    "clipPpm": 0.0,
+    "microGaps": 76
+   },
+   "voiceAll": {
+    "segments": 35,
+    "ownCos": 0.1695,
+    "wrongShare": 0.486,
+    "dubBetweenCos": 0.9801,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 35,
+     "sameSideShare": 0.457
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 18,
+      "ownCos": 0.2815,
+      "f0MedianHz": 166.7
+     },
+     "Carla Ghebali": {
+      "n": 17,
+      "ownCos": 0.051,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 30,
+    "ownCos": 0.1818,
+    "wrongShare": 0.433,
+    "dubBetweenCos": 0.9655,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 30,
+     "sameSideShare": 0.533
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 17,
+      "ownCos": 0.2788,
+      "f0MedianHz": 166.7
+     },
+     "Carla Ghebali": {
+      "n": 13,
+      "ownCos": 0.055,
+      "f0MedianHz": 166.7
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1456
+    },
+    "confidence_mean": 0.986,
+    "chars": 4637
+   },
+   "rows": [
+    {
+     "a": 2.49,
+     "b": 27.21,
+     "who": "Carla Bruni",
+     "srcT": 0.39,
+     "f0": 200.0,
+     "own": 0.3272,
+     "other": {
+      "Carla Ghebali": 0.0697
+     }
+    },
+    {
+     "a": 27.39,
+     "b": 30.63,
+     "who": "Carla Ghebali",
+     "srcT": 25.29,
+     "f0": 181.8,
+     "own": 0.0145,
+     "other": {
+      "Carla Bruni": 0.3061
+     }
+    },
+    {
+     "a": 30.81,
+     "b": 42.51,
+     "who": "Carla Bruni",
+     "srcT": 28.71,
+     "f0": 181.8,
+     "own": 0.3196,
+     "other": {
+      "Carla Ghebali": 0.0732
+     }
+    },
+    {
+     "a": 42.69,
+     "b": 43.95,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 173.9,
+     "own": 0.0355,
+     "other": {
+      "Carla Bruni": 0.1229
+     }
+    },
+    {
+     "a": 44.01,
+     "b": 50.55,
+     "who": "Carla Bruni",
+     "srcT": 41.91,
+     "f0": 166.7,
+     "own": 0.274,
+     "other": {
+      "Carla Ghebali": 0.0618
+     }
+    },
+    {
+     "a": 50.85,
+     "b": 52.59,
+     "who": "Carla Ghebali",
+     "srcT": 48.75,
+     "f0": 153.8,
+     "own": 0.0366,
+     "other": {
+      "Carla Bruni": 0.2685
+     }
+    },
+    {
+     "a": 52.59,
+     "b": 56.19,
+     "who": "Carla Bruni",
+     "srcT": 50.49,
+     "f0": 222.2,
+     "own": 0.2429,
+     "other": {
+      "Carla Ghebali": 0.0507
+     }
+    },
+    {
+     "a": 56.31,
+     "b": 69.81,
+     "who": "Carla Ghebali",
+     "srcT": 54.21,
+     "f0": 181.8,
+     "own": 0.0661,
+     "other": {
+      "Carla Bruni": 0.2977
+     }
+    },
+    {
+     "a": 69.93,
+     "b": 75.27,
+     "who": "Carla Bruni",
+     "srcT": 67.83,
+     "f0": 166.7,
+     "own": 0.334,
+     "other": {
+      "Carla Ghebali": 0.0722
+     }
+    },
+    {
+     "a": 76.89,
+     "b": 86.91,
+     "who": "Carla Bruni",
+     "srcT": 74.79,
+     "f0": 181.8,
+     "own": 0.2633,
+     "other": {
+      "Carla Ghebali": 0.0087
+     }
+    },
+    {
+     "a": 87.09,
+     "b": 88.41,
+     "who": "Carla Ghebali",
+     "srcT": 84.99,
+     "f0": 135.6,
+     "own": 0.1064,
+     "other": {
+      "Carla Bruni": 0.199
+     }
+    },
+    {
+     "a": 88.83,
+     "b": 104.49,
+     "who": "Carla Bruni",
+     "srcT": 86.73,
+     "f0": 181.8,
+     "own": 0.3134,
+     "other": {
+      "Carla Ghebali": 0.0852
+     }
+    },
+    {
+     "a": 104.55,
+     "b": 106.05,
+     "who": "Carla Ghebali",
+     "srcT": 102.45,
+     "f0": 166.7,
+     "own": 0.0073,
+     "other": {
+      "Carla Bruni": 0.1938
+     }
+    },
+    {
+     "a": 106.11,
+     "b": 116.07,
+     "who": "Carla Bruni",
+     "srcT": 104.01,
+     "f0": 160.0,
+     "own": 0.3309,
+     "other": {
+      "Carla Ghebali": 0.087
+     }
+    },
+    {
+     "a": 116.73,
+     "b": 121.23,
+     "who": "Carla Bruni",
+     "srcT": 114.63,
+     "f0": 153.8,
+     "own": 0.2577,
+     "other": {
+      "Carla Ghebali": 0.0152
+     }
+    },
+    {
+     "a": 121.41,
+     "b": 124.29,
+     "who": "Carla Ghebali",
+     "srcT": 119.31,
+     "f0": 153.8,
+     "own": 0.0621,
+     "other": {
+      "Carla Bruni": 0.2203
+     }
+    },
+    {
+     "a": 124.41,
+     "b": 133.41,
+     "who": "Carla Bruni",
+     "srcT": 122.31,
+     "f0": 153.8,
+     "own": 0.3351,
+     "other": {
+      "Carla Ghebali": 0.0563
+     }
+    },
+    {
+     "a": 133.47,
+     "b": 136.95,
+     "who": "Carla Ghebali",
+     "srcT": 131.37,
+     "f0": 166.7,
+     "own": 0.0473,
+     "other": {
+      "Carla Bruni": 0.2873
+     }
+    },
+    {
+     "a": 141.93,
+     "b": 143.19,
+     "who": "Carla Ghebali",
+     "srcT": 139.83,
+     "f0": 148.1,
+     "own": 0.0852,
+     "other": {
+      "Carla Bruni": 0.1424
+     }
+    },
+    {
+     "a": 143.31,
+     "b": 150.57,
+     "who": "Carla Bruni",
+     "srcT": 141.21,
+     "f0": 153.8,
+     "own": 0.3031,
+     "other": {
+      "Carla Ghebali": 0.0611
+     }
+    },
+    {
+     "a": 151.23,
+     "b": 154.59,
+     "who": "Carla Bruni",
+     "srcT": 149.13,
+     "f0": 163.3,
+     "own": 0.2655,
+     "other": {
+      "Carla Ghebali": 0.0468
+     }
+    },
+    {
+     "a": 154.77,
+     "b": 157.83,
+     "who": "Carla Ghebali",
+     "srcT": 152.67,
+     "f0": 160.0,
+     "own": 0.034,
+     "other": {
+      "Carla Bruni": 0.3271
+     }
+    },
+    {
+     "a": 157.83,
+     "b": 160.89,
+     "who": "Carla Bruni",
+     "srcT": 155.73,
+     "f0": 153.8,
+     "own": 0.2491,
+     "other": {
+      "Carla Ghebali": 0.0258
+     }
+    },
+    {
+     "a": 161.07,
+     "b": 162.75,
+     "who": "Carla Ghebali",
+     "srcT": 158.97,
+     "f0": 148.1,
+     "own": 0.0464,
+     "other": {
+      "Carla Bruni": 0.2543
+     }
+    },
+    {
+     "a": 162.81,
+     "b": 164.79,
+     "who": "Carla Bruni",
+     "srcT": 160.71,
+     "f0": 153.8,
+     "own": 0.2088,
+     "other": {
+      "Carla Ghebali": 0.0604
+     }
+    },
+    {
+     "a": 164.79,
+     "b": 179.61,
+     "who": "Carla Ghebali",
+     "srcT": 162.69,
+     "f0": 173.9,
+     "own": 0.0186,
+     "other": {
+      "Carla Bruni": 0.3131
+     }
+    },
+    {
+     "a": 179.61,
+     "b": 194.31,
+     "who": "Carla Bruni",
+     "srcT": 177.51,
+     "f0": 166.7,
+     "own": 0.2747,
+     "other": {
+      "Carla Ghebali": -0.0146
+     }
+    },
+    {
+     "a": 195.09,
+     "b": 206.55,
+     "who": "Carla Bruni",
+     "srcT": 192.99,
+     "f0": 181.8,
+     "own": 0.3406,
+     "other": {
+      "Carla Ghebali": -0.0034
+     }
+    },
+    {
+     "a": 206.79,
+     "b": 209.49,
+     "who": "Carla Ghebali",
+     "srcT": 204.69,
+     "f0": 181.8,
+     "own": 0.0599,
+     "other": {
+      "Carla Bruni": 0.3721
+     }
+    },
+    {
+     "a": 209.97,
+     "b": 212.13,
+     "who": "Carla Ghebali",
+     "srcT": 207.87,
+     "f0": 173.9,
+     "own": 0.0593,
+     "other": {
+      "Carla Bruni": 0.2842
+     }
+    },
+    {
+     "a": 213.15,
+     "b": 215.91,
+     "who": "Carla Ghebali",
+     "srcT": 211.05,
+     "f0": 153.8,
+     "own": 0.079,
+     "other": {
+      "Carla Bruni": 0.2586
+     }
+    },
+    {
+     "a": 215.97,
+     "b": 221.43,
+     "who": "Carla Bruni",
+     "srcT": 213.87,
+     "f0": 166.7,
+     "own": 0.2854,
+     "other": {
+      "Carla Ghebali": 0.1074
+     }
+    },
+    {
+     "a": 221.67,
+     "b": 226.95,
+     "who": "Carla Ghebali",
+     "srcT": 219.57,
+     "f0": 166.7,
+     "own": 0.0539,
+     "other": {
+      "Carla Bruni": 0.2069
+     }
+    },
+    {
+     "a": 227.91,
+     "b": 236.85,
+     "who": "Carla Ghebali",
+     "srcT": 225.81,
+     "f0": 173.9,
+     "own": 0.0552,
+     "other": {
+      "Carla Bruni": 0.247
+     }
+    },
+    {
+     "a": 236.97,
+     "b": 241.65,
+     "who": "Carla Bruni",
+     "srcT": 234.87,
+     "f0": 181.8,
+     "own": 0.1412,
+     "other": {
+      "Carla Ghebali": 0.0086
+     }
+    }
+   ]
+  },
+  "openai": {
+   "meta": {
+    "model": "gpt-realtime-translate",
+    "usageSummary": null,
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 1.9,
+    "bestLagSec": 2.0,
+    "headToVoiceP50Sec": 12.345,
+    "headToVoiceP95Sec": 16.422,
+    "endToVoiceP50Sec": 5.535,
+    "endToVoiceP95Sec": 7.695,
+    "driftSec": null,
+    "tailOverrunSec": 3.46,
+    "nMatched": 2
+   },
+   "quality": {
+    "activeSec": 189.65,
+    "dbfsMedian": -30.8,
+    "dbfsStdev": 4.13,
+    "clipPpm": 0.0,
+    "microGaps": 165
+   },
+   "voiceAll": {
+    "segments": 35,
+    "ownCos": 0.1592,
+    "wrongShare": 0.429,
+    "dubBetweenCos": 0.9524,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 35,
+     "sameSideShare": 0.543
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 18,
+      "ownCos": 0.1776,
+      "f0MedianHz": 181.8
+     },
+     "Carla Ghebali": {
+      "n": 17,
+      "ownCos": 0.1397,
+      "f0MedianHz": 173.9
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 30,
+    "ownCos": 0.1556,
+    "wrongShare": 0.433,
+    "dubBetweenCos": 0.9427,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 30,
+     "sameSideShare": 0.533
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 17,
+      "ownCos": 0.172,
+      "f0MedianHz": 181.8
+     },
+     "Carla Ghebali": {
+      "n": 13,
+      "ownCos": 0.1342,
+      "f0MedianHz": 173.9
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1466
+    },
+    "confidence_mean": 0.975,
+    "chars": 4596
+   },
+   "rows": [
+    {
+     "a": 2.39,
+     "b": 27.11,
+     "who": "Carla Bruni",
+     "srcT": 0.39,
+     "f0": 190.5,
+     "own": 0.273,
+     "other": {
+      "Carla Ghebali": 0.1715
+     }
+    },
+    {
+     "a": 27.29,
+     "b": 30.53,
+     "who": "Carla Ghebali",
+     "srcT": 25.29,
+     "f0": 222.2,
+     "own": 0.2106,
+     "other": {
+      "Carla Bruni": 0.1699
+     }
+    },
+    {
+     "a": 30.71,
+     "b": 42.41,
+     "who": "Carla Bruni",
+     "srcT": 28.71,
+     "f0": 173.9,
+     "own": 0.2368,
+     "other": {
+      "Carla Ghebali": 0.1444
+     }
+    },
+    {
+     "a": 42.59,
+     "b": 43.85,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 160.0,
+     "own": 0.1635,
+     "other": {
+      "Carla Bruni": 0.1193
+     }
+    },
+    {
+     "a": 43.91,
+     "b": 50.45,
+     "who": "Carla Bruni",
+     "srcT": 41.91,
+     "f0": 181.8,
+     "own": 0.2027,
+     "other": {
+      "Carla Ghebali": 0.1612
+     }
+    },
+    {
+     "a": 50.75,
+     "b": 52.49,
+     "who": "Carla Ghebali",
+     "srcT": 48.75,
+     "f0": 173.9,
+     "own": 0.1051,
+     "other": {
+      "Carla Bruni": 0.1763
+     }
+    },
+    {
+     "a": 52.49,
+     "b": 56.09,
+     "who": "Carla Bruni",
+     "srcT": 50.49,
+     "f0": 200.0,
+     "own": 0.0619,
+     "other": {
+      "Carla Ghebali": 0.1759
+     }
+    },
+    {
+     "a": 56.21,
+     "b": 69.71,
+     "who": "Carla Ghebali",
+     "srcT": 54.21,
+     "f0": 200.0,
+     "own": 0.1507,
+     "other": {
+      "Carla Bruni": 0.188
+     }
+    },
+    {
+     "a": 69.83,
+     "b": 75.17,
+     "who": "Carla Bruni",
+     "srcT": 67.83,
+     "f0": 190.5,
+     "own": 0.1412,
+     "other": {
+      "Carla Ghebali": 0.1211
+     }
+    },
+    {
+     "a": 76.79,
+     "b": 86.81,
+     "who": "Carla Bruni",
+     "srcT": 74.79,
+     "f0": 181.8,
+     "own": 0.189,
+     "other": {
+      "Carla Ghebali": 0.164
+     }
+    },
+    {
+     "a": 86.99,
+     "b": 88.31,
+     "who": "Carla Ghebali",
+     "srcT": 84.99,
+     "f0": 153.8,
+     "own": 0.0734,
+     "other": {
+      "Carla Bruni": 0.1904
+     }
+    },
+    {
+     "a": 88.73,
+     "b": 104.39,
+     "who": "Carla Bruni",
+     "srcT": 86.73,
+     "f0": 181.8,
+     "own": 0.2491,
+     "other": {
+      "Carla Ghebali": 0.1988
+     }
+    },
+    {
+     "a": 104.45,
+     "b": 105.95,
+     "who": "Carla Ghebali",
+     "srcT": 102.45,
+     "f0": 137.9,
+     "own": 0.0129,
+     "other": {
+      "Carla Bruni": 0.1545
+     }
+    },
+    {
+     "a": 106.01,
+     "b": 115.97,
+     "who": "Carla Bruni",
+     "srcT": 104.01,
+     "f0": 190.5,
+     "own": 0.202,
+     "other": {
+      "Carla Ghebali": 0.2196
+     }
+    },
+    {
+     "a": 116.63,
+     "b": 121.13,
+     "who": "Carla Bruni",
+     "srcT": 114.63,
+     "f0": 166.7,
+     "own": 0.1515,
+     "other": {
+      "Carla Ghebali": -0.0013
+     }
+    },
+    {
+     "a": 121.31,
+     "b": 124.19,
+     "who": "Carla Ghebali",
+     "srcT": 119.31,
+     "f0": 173.9,
+     "own": 0.228,
+     "other": {
+      "Carla Bruni": 0.2396
+     }
+    },
+    {
+     "a": 124.31,
+     "b": 133.31,
+     "who": "Carla Bruni",
+     "srcT": 122.31,
+     "f0": 166.7,
+     "own": 0.1729,
+     "other": {
+      "Carla Ghebali": 0.0867
+     }
+    },
+    {
+     "a": 133.37,
+     "b": 136.85,
+     "who": "Carla Ghebali",
+     "srcT": 131.37,
+     "f0": 190.5,
+     "own": 0.2414,
+     "other": {
+      "Carla Bruni": 0.2066
+     }
+    },
+    {
+     "a": 141.83,
+     "b": 143.09,
+     "who": "Carla Ghebali",
+     "srcT": 139.83,
+     "f0": 160.0,
+     "own": 0.0646,
+     "other": {
+      "Carla Bruni": 0.0378
+     }
+    },
+    {
+     "a": 143.21,
+     "b": 150.47,
+     "who": "Carla Bruni",
+     "srcT": 141.21,
+     "f0": 190.5,
+     "own": 0.1351,
+     "other": {
+      "Carla Ghebali": 0.2041
+     }
+    },
+    {
+     "a": 151.13,
+     "b": 154.49,
+     "who": "Carla Bruni",
+     "srcT": 149.13,
+     "f0": 173.9,
+     "own": 0.2231,
+     "other": {
+      "Carla Ghebali": 0.2964
+     }
+    },
+    {
+     "a": 154.67,
+     "b": 157.73,
+     "who": "Carla Ghebali",
+     "srcT": 152.67,
+     "f0": 190.5,
+     "own": 0.1591,
+     "other": {
+      "Carla Bruni": 0.1624
+     }
+    },
+    {
+     "a": 157.73,
+     "b": 160.79,
+     "who": "Carla Bruni",
+     "srcT": 155.73,
+     "f0": 173.9,
+     "own": 0.0636,
+     "other": {
+      "Carla Ghebali": 0.0902
+     }
+    },
+    {
+     "a": 160.97,
+     "b": 162.65,
+     "who": "Carla Ghebali",
+     "srcT": 158.97,
+     "f0": 173.9,
+     "own": 0.1318,
+     "other": {
+      "Carla Bruni": 0.1097
+     }
+    },
+    {
+     "a": 162.71,
+     "b": 164.69,
+     "who": "Carla Bruni",
+     "srcT": 160.71,
+     "f0": 181.8,
+     "own": 0.0989,
+     "other": {
+      "Carla Ghebali": 0.1542
+     }
+    },
+    {
+     "a": 164.69,
+     "b": 179.51,
+     "who": "Carla Ghebali",
+     "srcT": 162.69,
+     "f0": 190.5,
+     "own": 0.1844,
+     "other": {
+      "Carla Bruni": 0.1016
+     }
+    },
+    {
+     "a": 179.51,
+     "b": 194.21,
+     "who": "Carla Bruni",
+     "srcT": 177.51,
+     "f0": 181.8,
+     "own": 0.2195,
+     "other": {
+      "Carla Ghebali": 0.1462
+     }
+    },
+    {
+     "a": 194.99,
+     "b": 206.45,
+     "who": "Carla Bruni",
+     "srcT": 192.99,
+     "f0": 190.5,
+     "own": 0.1426,
+     "other": {
+      "Carla Ghebali": 0.0593
+     }
+    },
+    {
+     "a": 206.69,
+     "b": 209.39,
+     "who": "Carla Ghebali",
+     "srcT": 204.69,
+     "f0": 173.9,
+     "own": 0.2692,
+     "other": {
+      "Carla Bruni": 0.1906
+     }
+    },
+    {
+     "a": 209.87,
+     "b": 212.03,
+     "who": "Carla Ghebali",
+     "srcT": 207.87,
+     "f0": 166.7,
+     "own": 0.0997,
+     "other": {
+      "Carla Bruni": 0.1511
+     }
+    },
+    {
+     "a": 213.05,
+     "b": 215.81,
+     "who": "Carla Ghebali",
+     "srcT": 211.05,
+     "f0": 173.9,
+     "own": 0.102,
+     "other": {
+      "Carla Bruni": 0.0668
+     }
+    },
+    {
+     "a": 215.87,
+     "b": 221.33,
+     "who": "Carla Bruni",
+     "srcT": 213.87,
+     "f0": 173.9,
+     "own": 0.2135,
+     "other": {
+      "Carla Ghebali": 0.2078
+     }
+    },
+    {
+     "a": 221.57,
+     "b": 226.85,
+     "who": "Carla Ghebali",
+     "srcT": 219.57,
+     "f0": 173.9,
+     "own": 0.1369,
+     "other": {
+      "Carla Bruni": 0.141
+     }
+    },
+    {
+     "a": 227.81,
+     "b": 236.75,
+     "who": "Carla Ghebali",
+     "srcT": 225.81,
+     "f0": 190.5,
+     "own": 0.041,
+     "other": {
+      "Carla Bruni": 0.1273
+     }
+    },
+    {
+     "a": 236.87,
+     "b": 241.55,
+     "who": "Carla Bruni",
+     "srcT": 234.87,
+     "f0": 166.7,
+     "own": 0.2203,
+     "other": {
+      "Carla Ghebali": 0.1476
+     }
+    }
+   ]
+  },
+  "qwen": {
+   "meta": {
+    "model": "qwen3.8-livetranslate-flash-realtime",
+    "usageSummary": {
+     "atMs": 243922,
+     "total_tokens": 7910,
+     "input_tokens": 1917,
+     "output_tokens": 5993,
+     "input_tokens_details": {
+      "text_tokens": 48,
+      "audio_tokens": 1869
+     },
+     "output_tokens_details": {
+      "text_tokens": 1651,
+      "audio_tokens": 4342
+     }
+    },
+    "errors": 0
+   },
+   "latency": {
+    "ttfaSec": 3.92,
+    "bestLagSec": 3.1,
+    "headToVoiceP50Sec": 124.041,
+    "headToVoiceP95Sec": 193.862,
+    "endToVoiceP50Sec": 0.681,
+    "endToVoiceP95Sec": 34.598,
+    "driftSec": null,
+    "tailOverrunSec": 114.25,
+    "nMatched": 28
+   },
+   "quality": {
+    "activeSec": 227.15,
+    "dbfsMedian": -19.9,
+    "dbfsStdev": 1.72,
+    "clipPpm": 0.0,
+    "microGaps": 33
+   },
+   "voiceAll": {
+    "segments": 129,
+    "ownCos": 0.389,
+    "wrongShare": 0.287,
+    "dubBetweenCos": 0.8717,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 129,
+     "sameSideShare": 0.558
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 108,
+      "ownCos": 0.3799,
+      "f0MedianHz": 190.5
+     },
+     "Carla Ghebali": {
+      "n": 21,
+      "ownCos": 0.436,
+      "f0MedianHz": 181.8
+     }
+    }
+   },
+   "voicePostClone": {
+    "segments": 14,
+    "ownCos": 0.4437,
+    "wrongShare": 0.214,
+    "dubBetweenCos": null,
+    "pitch": {
+     "midHz": 190.9,
+     "judged": 14,
+     "sameSideShare": 0.643
+    },
+    "perPerson": {
+     "Carla Bruni": {
+      "n": 14,
+      "ownCos": 0.4437,
+      "f0MedianHz": 190.5
+     },
+     "Carla Ghebali": {
+      "n": 0,
+      "ownCos": null,
+      "f0MedianHz": null
+     }
+    }
+   },
+   "recheckSummary": {
+    "language": "en",
+    "languages": {
+     "en": 1444
+    },
+    "confidence_mean": 0.985,
+    "chars": 4589
+   },
+   "rows": [
+    {
+     "a": 4.4,
+     "b": 6.15,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 173.9,
+     "own": 0.3701,
+     "other": {
+      "Carla Ghebali": 0.1346
+     }
+    },
+    {
+     "a": 6.5,
+     "b": 8.5,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 166.7,
+     "own": 0.3419,
+     "other": {
+      "Carla Ghebali": 0.1179
+     }
+    },
+    {
+     "a": 8.9,
+     "b": 10.65,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 181.8,
+     "own": 0.2734,
+     "other": {
+      "Carla Ghebali": 0.1368
+     }
+    },
+    {
+     "a": 11.0,
+     "b": 12.9,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 173.9,
+     "own": 0.3477,
+     "other": {
+      "Carla Ghebali": 0.26
+     }
+    },
+    {
+     "a": 13.25,
+     "b": 14.5,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 186.1,
+     "own": 0.3166,
+     "other": {
+      "Carla Ghebali": 0.1662
+     }
+    },
+    {
+     "a": 15.85,
+     "b": 18.65,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 173.9,
+     "own": 0.3409,
+     "other": {
+      "Carla Ghebali": 0.1998
+     }
+    },
+    {
+     "a": 19.65,
+     "b": 21.8,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 166.7,
+     "own": 0.3283,
+     "other": {
+      "Carla Ghebali": 0.2038
+     }
+    },
+    {
+     "a": 23.0,
+     "b": 24.0,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 160.0,
+     "own": 0.2046,
+     "other": {
+      "Carla Ghebali": 0.1208
+     }
+    },
+    {
+     "a": 27.15,
+     "b": 28.25,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 181.8,
+     "own": 0.247,
+     "other": {
+      "Carla Ghebali": 0.182
+     }
+    },
+    {
+     "a": 29.95,
+     "b": 32.8,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 173.9,
+     "own": 0.3408,
+     "other": {
+      "Carla Ghebali": 0.0981
+     }
+    },
+    {
+     "a": 33.5,
+     "b": 34.4,
+     "who": "Carla Bruni",
+     "srcT": 2.37,
+     "f0": 173.9,
+     "own": 0.2565,
+     "other": {
+      "Carla Ghebali": 0.1534
+     }
+    },
+    {
+     "a": 34.75,
+     "b": 38.05,
+     "who": "Carla Ghebali",
+     "srcT": 25.59,
+     "f0": 166.7,
+     "own": 0.5759,
+     "other": {
+      "Carla Bruni": 0.1606
+     }
+    },
+    {
+     "a": 44.6,
+     "b": 45.45,
+     "who": "Carla Ghebali",
+     "srcT": 25.59,
+     "f0": 200.0,
+     "own": 0.1652,
+     "other": {
+      "Carla Bruni": 0.4262
+     }
+    },
+    {
+     "a": 46.05,
+     "b": 48.4,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 210.5,
+     "own": 0.5477,
+     "other": {
+      "Carla Ghebali": 0.4441
+     }
+    },
+    {
+     "a": 48.85,
+     "b": 50.0,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 166.7,
+     "own": 0.5049,
+     "other": {
+      "Carla Ghebali": 0.2992
+     }
+    },
+    {
+     "a": 50.4,
+     "b": 52.3,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 190.5,
+     "own": 0.4179,
+     "other": {
+      "Carla Ghebali": 0.3752
+     }
+    },
+    {
+     "a": 56.35,
+     "b": 57.95,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 222.2,
+     "own": 0.4467,
+     "other": {
+      "Carla Ghebali": 0.3581
+     }
+    },
+    {
+     "a": 58.85,
+     "b": 60.05,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 190.5,
+     "own": 0.5505,
+     "other": {
+      "Carla Ghebali": 0.4234
+     }
+    },
+    {
+     "a": 63.15,
+     "b": 65.65,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 166.7,
+     "own": 0.5461,
+     "other": {
+      "Carla Ghebali": 0.403
+     }
+    },
+    {
+     "a": 66.95,
+     "b": 68.5,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 200.0,
+     "own": 0.2422,
+     "other": {
+      "Carla Ghebali": 0.6721
+     }
+    },
+    {
+     "a": 68.9,
+     "b": 70.9,
+     "who": "Carla Bruni",
+     "srcT": 8.07,
+     "f0": 222.2,
+     "own": 0.5797,
+     "other": {
+      "Carla Ghebali": 0.1742
+     }
+    },
+    {
+     "a": 71.3,
+     "b": 73.2,
+     "who": "Carla Bruni",
+     "srcT": 5.85,
+     "f0": 190.5,
+     "own": 0.5578,
+     "other": {
+      "Carla Ghebali": 0.2986
+     }
+    },
+    {
+     "a": 73.55,
+     "b": 75.15,
+     "who": "Carla Bruni",
+     "srcT": 5.85,
+     "f0": 205.3,
+     "own": 0.5636,
+     "other": {
+      "Carla Ghebali": 0.3416
+     }
+    },
+    {
+     "a": 75.55,
+     "b": 76.85,
+     "who": "Carla Bruni",
+     "srcT": 5.85,
+     "f0": 195.2,
+     "own": 0.4503,
+     "other": {
+      "Carla Ghebali": 0.2076
+     }
+    },
+    {
+     "a": 78.25,
+     "b": 80.2,
+     "who": "Carla Bruni",
+     "srcT": 8.37,
+     "f0": 200.0,
+     "own": 0.5216,
+     "other": {
+      "Carla Ghebali": 0.3363
+     }
+    },
+    {
+     "a": 80.75,
+     "b": 83.9,
+     "who": "Carla Bruni",
+     "srcT": 8.37,
+     "f0": 200.0,
+     "own": 0.6088,
+     "other": {
+      "Carla Ghebali": 0.438
+     }
+    },
+    {
+     "a": 85.35,
+     "b": 86.15,
+     "who": "Carla Bruni",
+     "srcT": 8.37,
+     "f0": 190.5,
+     "own": 0.2054,
+     "other": {
+      "Carla Ghebali": 0.4175
+     }
+    },
+    {
+     "a": 86.65,
+     "b": 87.85,
+     "who": "Carla Bruni",
+     "srcT": 8.37,
+     "f0": 190.5,
+     "own": 0.2146,
+     "other": {
+      "Carla Ghebali": 0.465
+     }
+    },
+    {
+     "a": 88.35,
+     "b": 89.25,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 205.3,
+     "own": 0.3323,
+     "other": {
+      "Carla Bruni": 0.2233
+     }
+    },
+    {
+     "a": 89.7,
+     "b": 91.45,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 166.7,
+     "own": 0.5045,
+     "other": {
+      "Carla Bruni": 0.143
+     }
+    },
+    {
+     "a": 92.25,
+     "b": 94.15,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 181.8,
+     "own": 0.6425,
+     "other": {
+      "Carla Bruni": 0.24
+     }
+    },
+    {
+     "a": 96.55,
+     "b": 97.55,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 177.9,
+     "own": 0.5032,
+     "other": {
+      "Carla Bruni": 0.1041
+     }
+    },
+    {
+     "a": 97.95,
+     "b": 100.6,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 173.9,
+     "own": 0.5273,
+     "other": {
+      "Carla Bruni": 0.1644
+     }
+    },
+    {
+     "a": 101.85,
+     "b": 103.25,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 181.8,
+     "own": 0.3292,
+     "other": {
+      "Carla Bruni": 0.1502
+     }
+    },
+    {
+     "a": 103.6,
+     "b": 104.65,
+     "who": "Carla Ghebali",
+     "srcT": 40.59,
+     "f0": 235.3,
+     "own": 0.2302,
+     "other": {
+      "Carla Bruni": 0.4296
+     }
+    },
+    {
+     "a": 105.25,
+     "b": 108.85,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 210.5,
+     "own": 0.5498,
+     "other": {
+      "Carla Ghebali": 0.2201
+     }
+    },
+    {
+     "a": 109.3,
+     "b": 110.1,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 181.8,
+     "own": 0.3942,
+     "other": {
+      "Carla Ghebali": 0.2557
+     }
+    },
+    {
+     "a": 110.7,
+     "b": 112.2,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 222.2,
+     "own": 0.3598,
+     "other": {
+      "Carla Ghebali": 0.2571
+     }
+    },
+    {
+     "a": 112.55,
+     "b": 113.8,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 200.0,
+     "own": 0.3643,
+     "other": {
+      "Carla Ghebali": 0.1729
+     }
+    },
+    {
+     "a": 114.15,
+     "b": 115.05,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 195.2,
+     "own": 0.3743,
+     "other": {
+      "Carla Ghebali": 0.2348
+     }
+    },
+    {
+     "a": 118.05,
+     "b": 118.9,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 235.3,
+     "own": 0.3148,
+     "other": {
+      "Carla Ghebali": 0.2264
+     }
+    },
+    {
+     "a": 119.3,
+     "b": 121.4,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 210.5,
+     "own": 0.4818,
+     "other": {
+      "Carla Ghebali": 0.2756
+     }
+    },
+    {
+     "a": 121.75,
+     "b": 125.0,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 200.0,
+     "own": 0.2994,
+     "other": {
+      "Carla Ghebali": 0.5652
+     }
+    },
+    {
+     "a": 126.0,
+     "b": 127.25,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 250.0,
+     "own": 0.4882,
+     "other": {
+      "Carla Ghebali": 0.3016
+     }
+    },
+    {
+     "a": 130.25,
+     "b": 133.65,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 222.2,
+     "own": 0.5646,
+     "other": {
+      "Carla Ghebali": 0.3125
+     }
+    },
+    {
+     "a": 134.65,
+     "b": 136.75,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 222.2,
+     "own": 0.4427,
+     "other": {
+      "Carla Ghebali": 0.2639
+     }
+    },
+    {
+     "a": 137.8,
+     "b": 139.4,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 210.5,
+     "own": 0.3377,
+     "other": {
+      "Carla Ghebali": 0.2459
+     }
+    },
+    {
+     "a": 140.85,
+     "b": 141.8,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 195.2,
+     "own": 0.4168,
+     "other": {
+      "Carla Ghebali": 0.2848
+     }
+    },
+    {
+     "a": 142.7,
+     "b": 146.25,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 190.5,
+     "own": 0.5389,
+     "other": {
+      "Carla Ghebali": 0.309
+     }
+    },
+    {
+     "a": 146.7,
+     "b": 148.1,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 190.5,
+     "own": 0.4076,
+     "other": {
+      "Carla Ghebali": 0.1787
+     }
+    },
+    {
+     "a": 151.2,
+     "b": 152.4,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 190.5,
+     "own": 0.414,
+     "other": {
+      "Carla Ghebali": 0.2712
+     }
+    },
+    {
+     "a": 152.9,
+     "b": 154.5,
+     "who": "Carla Bruni",
+     "srcT": 13.65,
+     "f0": 210.5,
+     "own": 0.1469,
+     "other": {
+      "Carla Ghebali": 0.5541
+     }
+    },
+    {
+     "a": 155.8,
+     "b": 157.1,
+     "who": "Carla Ghebali",
+     "srcT": 27.45,
+     "f0": 173.9,
+     "own": 0.1936,
+     "other": {
+      "Carla Bruni": 0.514
+     }
+    },
+    {
+     "a": 157.55,
+     "b": 158.55,
+     "who": "Carla Ghebali",
+     "srcT": 27.45,
+     "f0": 166.7,
+     "own": 0.2252,
+     "other": {
+      "Carla Bruni": 0.3655
+     }
+    },
+    {
+     "a": 159.25,
+     "b": 161.1,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 173.9,
+     "own": 0.5011,
+     "other": {
+      "Carla Ghebali": 0.2937
+     }
+    },
+    {
+     "a": 161.75,
+     "b": 162.65,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 210.5,
+     "own": 0.4622,
+     "other": {
+      "Carla Ghebali": 0.3318
+     }
+    },
+    {
+     "a": 163.25,
+     "b": 164.7,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 160.0,
+     "own": 0.3689,
+     "other": {
+      "Carla Ghebali": 0.2365
+     }
+    },
+    {
+     "a": 165.15,
+     "b": 167.3,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 173.9,
+     "own": 0.529,
+     "other": {
+      "Carla Ghebali": 0.4071
+     }
+    },
+    {
+     "a": 167.85,
+     "b": 169.85,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 190.5,
+     "own": 0.5443,
+     "other": {
+      "Carla Ghebali": 0.3378
+     }
+    },
+    {
+     "a": 170.4,
+     "b": 171.9,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 173.9,
+     "own": 0.524,
+     "other": {
+      "Carla Ghebali": 0.3758
+     }
+    },
+    {
+     "a": 173.8,
+     "b": 176.2,
+     "who": "Carla Bruni",
+     "srcT": 13.29,
+     "f0": 166.7,
+     "own": 0.1878,
+     "other": {
+      "Carla Ghebali": 0.4541
+     }
+    },
+    {
+     "a": 177.15,
+     "b": 178.05,
+     "who": "Carla Bruni",
+     "srcT": 21.03,
+     "f0": 148.1,
+     "own": 0.1043,
+     "other": {
+      "Carla Ghebali": 0.3482
+     }
+    },
+    {
+     "a": 178.55,
+     "b": 181.0,
+     "who": "Carla Bruni",
+     "srcT": 21.03,
+     "f0": 190.5,
+     "own": 0.4976,
+     "other": {
+      "Carla Ghebali": 0.2112
+     }
+    },
+    {
+     "a": 181.5,
+     "b": 183.25,
+     "who": "Carla Bruni",
+     "srcT": 18.99,
+     "f0": 200.0,
+     "own": 0.4587,
+     "other": {
+      "Carla Ghebali": 0.2685
+     }
+    },
+    {
+     "a": 184.55,
+     "b": 185.95,
+     "who": "Carla Bruni",
+     "srcT": 18.99,
+     "f0": 200.0,
+     "own": 0.476,
+     "other": {
+      "Carla Ghebali": 0.2259
+     }
+    },
+    {
+     "a": 186.6,
+     "b": 187.9,
+     "who": "Carla Bruni",
+     "srcT": 18.99,
+     "f0": 200.0,
+     "own": 0.4045,
+     "other": {
+      "Carla Ghebali": 0.1919
+     }
+    },
+    {
+     "a": 188.2,
+     "b": 193.0,
+     "who": "Carla Ghebali",
+     "srcT": 55.95,
+     "f0": 181.8,
+     "own": 0.7492,
+     "other": {
+      "Carla Bruni": 0.413
+     }
+    },
+    {
+     "a": 194.85,
+     "b": 196.9,
+     "who": "Carla Ghebali",
+     "srcT": 55.95,
+     "f0": 190.5,
+     "own": 0.3552,
+     "other": {
+      "Carla Bruni": 0.4462
+     }
+    },
+    {
+     "a": 197.25,
+     "b": 198.05,
+     "who": "Carla Bruni",
+     "srcT": 29.67,
+     "f0": 177.9,
+     "own": 0.2628,
+     "other": {
+      "Carla Ghebali": 0.1726
+     }
+    },
+    {
+     "a": 198.4,
+     "b": 199.7,
+     "who": "Carla Bruni",
+     "srcT": 29.67,
+     "f0": 190.5,
+     "own": 0.5772,
+     "other": {
+      "Carla Ghebali": 0.3808
+     }
+    },
+    {
+     "a": 201.8,
+     "b": 203.1,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 190.5,
+     "own": 0.4726,
+     "other": {
+      "Carla Ghebali": 0.216
+     }
+    },
+    {
+     "a": 203.55,
+     "b": 205.85,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 190.5,
+     "own": 0.5498,
+     "other": {
+      "Carla Ghebali": 0.2387
+     }
+    },
+    {
+     "a": 206.35,
+     "b": 208.85,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 173.9,
+     "own": 0.5611,
+     "other": {
+      "Carla Ghebali": 0.3115
+     }
+    },
+    {
+     "a": 209.35,
+     "b": 211.7,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 181.8,
+     "own": 0.5245,
+     "other": {
+      "Carla Ghebali": 0.2036
+     }
+    },
+    {
+     "a": 213.25,
+     "b": 214.6,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 195.2,
+     "own": 0.5709,
+     "other": {
+      "Carla Ghebali": 0.3412
+     }
+    },
+    {
+     "a": 216.15,
+     "b": 217.3,
+     "who": "Carla Bruni",
+     "srcT": 20.13,
+     "f0": 200.0,
+     "own": 0.3859,
+     "other": {
+      "Carla Ghebali": 0.213
+     }
+    },
+    {
+     "a": 217.85,
+     "b": 220.0,
+     "who": "Carla Bruni",
+     "srcT": 48.09,
+     "f0": 200.0,
+     "own": 0.5465,
+     "other": {
+      "Carla Ghebali": 0.3227
+     }
+    },
+    {
+     "a": 221.6,
+     "b": 222.4,
+     "who": "Carla Bruni",
+     "srcT": 14.43,
+     "f0": 190.5,
+     "own": 0.3023,
+     "other": {
+      "Carla Ghebali": 0.208
+     }
+    },
+    {
+     "a": 223.75,
+     "b": 226.0,
+     "who": "Carla Bruni",
+     "srcT": 16.71,
+     "f0": 200.0,
+     "own": 0.1709,
+     "other": {
+      "Carla Ghebali": 0.571
+     }
+    },
+    {
+     "a": 226.55,
+     "b": 228.25,
+     "who": "Carla Bruni",
+     "srcT": 16.71,
+     "f0": 190.5,
+     "own": 0.0984,
+     "other": {
+      "Carla Ghebali": 0.5121
+     }
+    },
+    {
+     "a": 228.65,
+     "b": 229.55,
+     "who": "Carla Bruni",
+     "srcT": 16.71,
+     "f0": 177.9,
+     "own": 0.4862,
+     "other": {
+      "Carla Ghebali": 0.0714
+     }
+    },
+    {
+     "a": 230.6,
+     "b": 232.2,
+     "who": "Carla Bruni",
+     "srcT": 16.05,
+     "f0": 200.0,
+     "own": 0.6274,
+     "other": {
+      "Carla Ghebali": 0.2807
+     }
+    },
+    {
+     "a": 233.45,
+     "b": 234.35,
+     "who": "Carla Bruni",
+     "srcT": 16.05,
+     "f0": 222.2,
+     "own": 0.2747,
+     "other": {
+      "Carla Ghebali": 0.4633
+     }
+    },
+    {
+     "a": 235.4,
+     "b": 237.4,
+     "who": "Carla Bruni",
+     "srcT": 16.05,
+     "f0": 190.5,
+     "own": 0.1004,
+     "other": {
+      "Carla Ghebali": 0.4787
+     }
+    },
+    {
+     "a": 241.35,
+     "b": 242.35,
+     "who": "Carla Bruni",
+     "srcT": 4.71,
+     "f0": 166.7,
+     "own": 0.3901,
+     "other": {
+      "Carla Ghebali": 0.2137
+     }
+    },
+    {
+     "a": 243.2,
+     "b": 244.25,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 173.9,
+     "own": 0.4917,
+     "other": {
+      "Carla Ghebali": 0.2005
+     }
+    },
+    {
+     "a": 244.75,
+     "b": 245.75,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 190.5,
+     "own": 0.1446,
+     "other": {
+      "Carla Ghebali": 0.4942
+     }
+    },
+    {
+     "a": 246.45,
+     "b": 247.9,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 200.0,
+     "own": 0.0961,
+     "other": {
+      "Carla Ghebali": 0.5881
+     }
+    },
+    {
+     "a": 248.6,
+     "b": 250.4,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 181.8,
+     "own": 0.0724,
+     "other": {
+      "Carla Ghebali": 0.5899
+     }
+    },
+    {
+     "a": 251.65,
+     "b": 252.85,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 190.5,
+     "own": 0.1511,
+     "other": {
+      "Carla Ghebali": 0.4248
+     }
+    },
+    {
+     "a": 253.5,
+     "b": 255.7,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 173.9,
+     "own": 0.1914,
+     "other": {
+      "Carla Ghebali": 0.5407
+     }
+    },
+    {
+     "a": 257.7,
+     "b": 258.95,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 181.8,
+     "own": 0.1149,
+     "other": {
+      "Carla Ghebali": 0.5039
+     }
+    },
+    {
+     "a": 259.55,
+     "b": 260.8,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 200.0,
+     "own": 0.2097,
+     "other": {
+      "Carla Ghebali": 0.5015
+     }
+    },
+    {
+     "a": 261.45,
+     "b": 263.05,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 166.7,
+     "own": 0.1344,
+     "other": {
+      "Carla Ghebali": 0.5623
+     }
+    },
+    {
+     "a": 263.7,
+     "b": 264.65,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 181.8,
+     "own": 0.1512,
+     "other": {
+      "Carla Ghebali": 0.534
+     }
+    },
+    {
+     "a": 265.0,
+     "b": 265.95,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 160.0,
+     "own": 0.0926,
+     "other": {
+      "Carla Ghebali": 0.4524
+     }
+    },
+    {
+     "a": 266.35,
+     "b": 267.55,
+     "who": "Carla Bruni",
+     "srcT": 14.91,
+     "f0": 190.5,
+     "own": 0.6217,
+     "other": {
+      "Carla Ghebali": 0.3714
+     }
+    },
+    {
+     "a": 268.05,
+     "b": 269.2,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 200.0,
+     "own": 0.4633,
+     "other": {
+      "Carla Ghebali": 0.2609
+     }
+    },
+    {
+     "a": 269.75,
+     "b": 272.0,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 200.0,
+     "own": 0.5909,
+     "other": {
+      "Carla Ghebali": 0.1399
+     }
+    },
+    {
+     "a": 272.35,
+     "b": 273.5,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 190.5,
+     "own": 0.4498,
+     "other": {
+      "Carla Ghebali": 0.2594
+     }
+    },
+    {
+     "a": 273.95,
+     "b": 274.9,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 181.8,
+     "own": 0.3929,
+     "other": {
+      "Carla Ghebali": 0.3979
+     }
+    },
+    {
+     "a": 277.65,
+     "b": 278.5,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 210.5,
+     "own": 0.4245,
+     "other": {
+      "Carla Ghebali": 0.3754
+     }
+    },
+    {
+     "a": 280.05,
+     "b": 281.45,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 190.5,
+     "own": 0.4524,
+     "other": {
+      "Carla Ghebali": 0.2005
+     }
+    },
+    {
+     "a": 281.95,
+     "b": 283.95,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 181.8,
+     "own": 0.5288,
+     "other": {
+      "Carla Ghebali": 0.2934
+     }
+    },
+    {
+     "a": 284.35,
+     "b": 285.15,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 181.8,
+     "own": 0.397,
+     "other": {
+      "Carla Ghebali": 0.0528
+     }
+    },
+    {
+     "a": 285.55,
+     "b": 288.65,
+     "who": "Carla Bruni",
+     "srcT": 22.41,
+     "f0": 200.0,
+     "own": 0.3465,
+     "other": {
+      "Carla Ghebali": 0.3556
+     }
+    },
+    {
+     "a": 289.15,
+     "b": 290.5,
+     "who": "Carla Bruni",
+     "srcT": 32.67,
+     "f0": 210.5,
+     "own": 0.5449,
+     "other": {
+      "Carla Ghebali": 0.3319
+     }
+    },
+    {
+     "a": 291.65,
+     "b": 292.7,
+     "who": "Carla Bruni",
+     "srcT": 32.67,
+     "f0": 210.5,
+     "own": 0.5284,
+     "other": {
+      "Carla Ghebali": 0.3428
+     }
+    },
+    {
+     "a": 293.95,
+     "b": 296.5,
+     "who": "Carla Bruni",
+     "srcT": 32.67,
+     "f0": 190.5,
+     "own": 0.5243,
+     "other": {
+      "Carla Ghebali": 0.3924
+     }
+    },
+    {
+     "a": 298.15,
+     "b": 299.1,
+     "who": "Carla Bruni",
+     "srcT": 32.67,
+     "f0": 190.5,
+     "own": 0.2728,
+     "other": {
+      "Carla Ghebali": 0.3949
+     }
+    },
+    {
+     "a": 300.05,
+     "b": 301.15,
+     "who": "Carla Bruni",
+     "srcT": 32.67,
+     "f0": 200.0,
+     "own": 0.4279,
+     "other": {
+      "Carla Ghebali": 0.2546
+     }
+    },
+    {
+     "a": 303.1,
+     "b": 306.25,
+     "who": "Carla Bruni",
+     "srcT": 10.41,
+     "f0": 166.7,
+     "own": 0.141,
+     "other": {
+      "Carla Ghebali": 0.5833
+     }
+    },
+    {
+     "a": 309.25,
+     "b": 310.35,
+     "who": "Carla Bruni",
+     "srcT": 10.41,
+     "f0": 173.9,
+     "own": 0.199,
+     "other": {
+      "Carla Ghebali": 0.641
+     }
+    },
+    {
+     "a": 311.35,
+     "b": 312.5,
+     "who": "Carla Bruni",
+     "srcT": 10.41,
+     "f0": 181.8,
+     "own": 0.0581,
+     "other": {
+      "Carla Ghebali": 0.4889
+     }
+    },
+    {
+     "a": 314.45,
+     "b": 315.8,
+     "who": "Carla Bruni",
+     "srcT": 10.41,
+     "f0": 222.2,
+     "own": 0.1077,
+     "other": {
+      "Carla Ghebali": 0.4758
+     }
+    },
+    {
+     "a": 316.25,
+     "b": 319.3,
+     "who": "Carla Bruni",
+     "srcT": 29.19,
+     "f0": 181.8,
+     "own": 0.2797,
+     "other": {
+      "Carla Ghebali": 0.5728
+     }
+    },
+    {
+     "a": 319.6,
+     "b": 321.0,
+     "who": "Carla Bruni",
+     "srcT": 29.19,
+     "f0": 190.5,
+     "own": 0.5976,
+     "other": {
+      "Carla Ghebali": 0.3606
+     }
+    },
+    {
+     "a": 321.5,
+     "b": 323.4,
+     "who": "Carla Bruni",
+     "srcT": 46.77,
+     "f0": 181.8,
+     "own": 0.4113,
+     "other": {
+      "Carla Ghebali": 0.2551
+     }
+    },
+    {
+     "a": 323.85,
+     "b": 325.3,
+     "who": "Carla Bruni",
+     "srcT": 46.77,
+     "f0": 173.9,
+     "own": 0.4103,
+     "other": {
+      "Carla Ghebali": 0.2602
+     }
+    },
+    {
+     "a": 326.55,
+     "b": 327.4,
+     "who": "Carla Bruni",
+     "srcT": 46.77,
+     "f0": 195.2,
+     "own": 0.2795,
+     "other": {
+      "Carla Ghebali": 0.5437
+     }
+    },
+    {
+     "a": 328.1,
+     "b": 328.9,
+     "who": "Carla Ghebali",
+     "srcT": 56.73,
+     "f0": 222.2,
+     "own": 0.4535,
+     "other": {
+      "Carla Bruni": 0.1571
+     }
+    },
+    {
+     "a": 329.45,
+     "b": 332.2,
+     "who": "Carla Ghebali",
+     "srcT": 56.73,
+     "f0": 181.8,
+     "own": 0.6489,
+     "other": {
+      "Carla Bruni": 0.1368
+     }
+    },
+    {
+     "a": 335.35,
+     "b": 337.3,
+     "who": "Carla Ghebali",
+     "srcT": 57.03,
+     "f0": 200.0,
+     "own": 0.5944,
+     "other": {
+      "Carla Bruni": 0.225
+     }
+    },
+    {
+     "a": 337.8,
+     "b": 339.75,
+     "who": "Carla Ghebali",
+     "srcT": 57.33,
+     "f0": 173.9,
+     "own": 0.5908,
+     "other": {
+      "Carla Bruni": 0.0349
+     }
+    },
+    {
+     "a": 340.35,
+     "b": 341.9,
+     "who": "Carla Ghebali",
+     "srcT": 57.33,
+     "f0": 200.0,
+     "own": 0.5556,
+     "other": {
+      "Carla Bruni": 0.1196
+     }
+    },
+    {
+     "a": 342.45,
+     "b": 345.7,
+     "who": "Carla Ghebali",
+     "srcT": 57.33,
+     "f0": 173.9,
+     "own": 0.5563,
+     "other": {
+      "Carla Bruni": 0.0712
+     }
+    },
+    {
+     "a": 347.1,
+     "b": 348.6,
+     "who": "Carla Ghebali",
+     "srcT": 57.33,
+     "f0": 173.9,
+     "own": 0.1751,
+     "other": {
+      "Carla Bruni": 0.4164
+     }
+    },
+    {
+     "a": 349.25,
+     "b": 350.95,
+     "who": "Carla Ghebali",
+     "srcT": 57.33,
+     "f0": 181.8,
+     "own": 0.2484,
+     "other": {
+      "Carla Bruni": 0.5843
+     }
+    },
+    {
+     "a": 351.25,
+     "b": 354.05,
+     "who": "Carla Bruni",
+     "srcT": 30.87,
+     "f0": 166.7,
+     "own": 0.549,
+     "other": {
+      "Carla Ghebali": 0.2835
+     }
+    }
+   ]
+  }
+ }
+}
