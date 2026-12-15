@@ -1,0 +1,348 @@
+{
+ "method": "openai",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ・訳なし"
+  },
+  {
+   "i": 4,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 7,
+   "kind": "filler",
+   "partial": false,
+   "note": "Yes を j7 に含む"
+  },
+  {
+   "i": 7,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "相づち・訳なし"
+  },
+  {
+   "i": 10,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "相づち・訳なし"
+  },
+  {
+   "i": 13,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": "訳が複数の発言にまたがる"
+  },
+  {
+   "i": 16,
+   "j": 15,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ。For example が次の句に混在"
+  },
+  {
+   "i": 17,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": "here in Spain は j15 の末尾に混在"
+  },
+  {
+   "i": 18,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": "When は j19 に混在"
+  },
+  {
+   "i": 22,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 22,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 34,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 37,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 37,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": "j45 に 41 と 42 の頭が混在"
+  },
+  {
+   "i": 43,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 52,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "相づち・訳なし"
+  },
+  {
+   "i": 48,
+   "j": 55,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "method": "gemini4",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": "取名の文は16にまとまる"
+  },
+  {
+   "i": 7,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 19,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ3つが19に合流"
+  },
+  {
+   "i": 11,
+   "j": 19,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 22,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 25,
+   "kind": "content",
+   "partial": false,
+   "note": "はい25 中身26"
+  },
+  {
+   "i": 20,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 29,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 30,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": "32と33にまたがる"
+  },
+  {
+   "i": 26,
+   "j": 34,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 36,
+   "kind": "filler",
+   "partial": false,
+   "note": "確かにの相づち"
+  },
+  {
+   "i": 28,
+   "j": 37,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 37,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 46,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": "53は末尾の訳"
+  },
+  {
+   "i": 36,
+   "j": 54,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 55,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 56,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 57,
+   "kind": "filler",
+   "partial": false,
+   "note": "はい57 でも58"
+  },
+  {
+   "i": 40,
+   "j": 59,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 64,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ・64に合流"
+  },
+  {
+   "i": 43,
+   "j": 64,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 65,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 71,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 72,
+   "kind": "content",
+   "partial": false,
+   "note": "50の発言は72にまとまる"
+  },
+  {
+   "i": 51,
+   "j": 73,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 75,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 76,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": "はい78 中身79"
+  },
+  {
+   "i": 55,
+   "j": 81,
+   "kind": "content",
+   "partial": false,
+   "note": "つまり81 中身82"
+  },
+  {
+   "i": 56,
+   "j": 83,
+   "kind": "content",
+   "partial": false,
+   "note": "はい83 中身84"
+  },
+  {
+   "i": 57,
+   "j": 85,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 87,
+   "kind": "filler",
+   "partial": false,
+   "note": "はい87 分かりました88・89"
+  },
+  {
+   "i": 59,
+   "j": 90,
+   "kind": "content",
+   "partial": false,
+   "note": "なぜ…を呼んだが「訴訟」と誤聞"
+  },
+  {
+   "i": 60,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 99,
+   "kind": "content",
+   "partial": false,
+   "note": "信義安和は侵害案法と誤聞"
+  },
+  {
+   "i": 62,
+   "j": 102,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

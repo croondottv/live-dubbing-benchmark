@@ -28,10 +28,10 @@ All 9 clips are first-party CC-BY 3.0 or Public Domain recordings so that both o
 
 ## Three-Layer Evaluation Protocol
 
-### Layer 1: Playback-Aligned Objective Metrics (`data/20261215/` & `results.csv`)
+### Layer 1: Playback-Aligned Timing, Drops, and Speaker Metrics (`data/20261215/` & `results.csv`)
 All four systems are evaluated on the actual heard audio timeline (`timeline_heard.wav` for CROON via the iOS playback simulator; sequential 1x non-overlapping playback `timeline.wav` for rival APIs):
 
-- **Time until translation starts playing (median & p90)**: Every dubbed track is re-transcribed and segmented into spoken phrases; each meaningful source utterance (excluding short fillers/backchannels, applied identically across all four systems) is semantically aligned to the phrase where its translation begins playing. Latency is `heard_phrase_start - source_utterance_start`.
+- **Time until translation starts playing (median & p90)**: Every dubbed track is re-transcribed and segmented into spoken phrases; each meaningful source utterance (excluding short fillers/backchannels, applied identically across all four systems) is semantically aligned to the phrase where its translation begins playing by an LLM (Claude Sonnet) following the shared rules in [`prompts/alignment_rules.md`](./prompts/alignment_rules.md). All 36 per-clip alignment files (`align_*.json`) are bundled under `data/20261215/clips/*/`. Latency is `heard_phrase_start - source_utterance_start`.
 - **Dropped utterances**: Fraction of meaningful source utterances whose translation never played.
 - **First voice & tail overrun**: First non-silent dubbed audio onset after source speech starts, and seconds of dubbed audio still playing after the source clip ends.
 - **Latency drift**: Median lag in the final third minus median lag in the first third of each 4-minute clip.
@@ -55,7 +55,7 @@ The 2026-12-15 re-measurement fixes both by aligning every system's heard playba
 
 ## Known Limitations
 
-- **Author-run benchmark**: Conducted by the CROON developer. To maximize auditability, all 45 excerpt MP3s, 45 full-length MP3s, blind prompts, anonymization maps, raw per-clip JSON files, and `results.csv` are published here, and every metric where rivals beat CROON is disclosed upfront.
-- **Automated blind scorer**: Layer 3 uses an audio-capable Gemini model (`gemini-4-hydrogen-medium`, same vendor as competitor Gemini 4) in a single pass per clip rather than a paid human MOS panel; variance across repeated passes was not measured.
+- **Author-run benchmark & reproducibility scope**: Conducted by the CROON developer. All 45 excerpt MP3s, 45 full-length MP3s, blind prompts, alignment rules (`prompts/alignment_rules.md`), 36 per-clip LLM alignment files (`align_*.json`), anonymization maps, raw per-clip JSON files, `results.csv`, and scripts for the 3 rival APIs (`scripts/run_rivals.mjs`) and ECAPA speaker analysis (`scripts/measure_objective.py`) are published here, and every metric where rivals beat CROON is disclosed upfront. CROON's production pipeline and the LLM alignment runner are not packaged as standalone runnable scripts.
+- **Automated alignment and blind scoring**: Utterance-to-phrase alignment for lag and dropped utterances is performed by an LLM (Claude Sonnet) under identical rules across all 4 systems (`prompts/alignment_rules.md`, all 36 JSON outputs published for audit). Layer 3 blind listenability uses an audio-capable Gemini model (`gemini-4-hydrogen-medium`, same vendor as competitor Gemini 4) in a single pass per clip rather than a paid human MOS panel; variance across repeated passes was not measured.
 - **Playback simulation scope**: CROON's heard timeline simulates the iOS playback controller at fixed `1.25x` (`1.6x` on `EN -> ES`), while rival APIs are played sequentially at `1x` without vendor-specific mobile client players.
 - **Single run per clip**: Each system processed each clip once in real time on 2026-12-15. Live cloud APIs evolve over time.

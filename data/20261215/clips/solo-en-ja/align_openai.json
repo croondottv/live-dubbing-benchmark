@@ -1,0 +1,82 @@
+{
+ "method": "openai",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 1,
+   "kind": "content",
+   "partial": false,
+   "note": "j0「皆さん。」は you know の訳か不明。本体は j1"
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "kind": "content",
+   "partial": false,
+   "note": "j1 に 0 と 1 がまとめて訳された"
+  },
+  {
+   "i": 2,
+   "j": 2,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": "日々対処している部分が j12 に混在"
+  },
+  {
+   "i": 7,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ・j18 は訳でない"
+  }
+ ]
+}

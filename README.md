@@ -2,7 +2,7 @@
 
 **[CROON iOS App (App Store)](https://apps.apple.com/app/apple-store/id6799599735?pt=129253757&ct=github-bench&mt=8)** | **[Website (croon.tv)](https://croon.tv/en/)** | **[Methodology](./methodology.md)** | **[Results CSV](./results.csv)**
 
-A self-conducted, reproducible audio benchmark comparing 4 real-time dubbing systems on **8 CC-BY 3.0 two-speaker conversations** (32 minutes total, 492 meaningful utterances across `EN -> JA`, `JA -> EN`, `KO -> JA`, `ES -> EN`, `ZH -> JA`, `FR -> EN`, `DE -> EN`, `EN -> ES`) plus **1 single-speaker control** (90s NASA Public Domain, `EN -> JA`).
+A self-conducted, auditable audio benchmark comparing 4 real-time dubbing systems on **8 CC-BY 3.0 two-speaker conversations** (32 minutes total, 492 meaningful utterances across `EN -> JA`, `JA -> EN`, `KO -> JA`, `ES -> EN`, `ZH -> JA`, `FR -> EN`, `DE -> EN`, `EN -> ES`) plus **1 single-speaker control** (90s NASA Public Domain, `EN -> JA`). All 90 original/dubbed MP3 tracks, blind scores, utterance alignments, and runnable scripts for the 3 rival APIs and ECAPA speaker analysis are included (CROON's production pipeline and the LLM alignment runner are not packaged as standalone scripts).
 
 All 4 systems received the exact same real-time 16 kHz audio stream on **2026-12-15** (1 run per clip):
 
@@ -23,12 +23,12 @@ All 4 systems received the exact same real-time 16 kHz audio stream on **2026-12
 | **Dropped utterances** | **0.2%** | 0.8% | 1.2% | 1.2% |
 | **Translation accuracy (1-5)** | 4.68 | 4.59 | 4.52 | **4.70** |
 
-*Blind listenability was scored by an audio-capable Gemini model (`gemini-4-hydrogen-medium`) with system names hidden (1 pass per clip across 64 thirty-second windows, not a human MOS panel). Note that the scorer is from the same vendor as Gemini 4.*
+*Blind listenability was scored by an audio-capable Gemini model (`gemini-4-hydrogen-medium`) with system names hidden (1 pass per clip across 64 thirty-second windows, not a human MOS panel). Note that the scorer is from the same vendor as Gemini 4. Utterance-to-phrase alignment for latency and dropped utterances was performed identically across all 4 systems by an LLM (Claude Sonnet) using [`prompts/alignment_rules.md`](./prompts/alignment_rules.md); all 36 alignment files are included in `data/20261215/clips/*/align_*.json`.*
 
 <details>
 <summary>Detailed latency, speaker separation, per-clip breakdown (8 two-speaker clips + 1 solo clip), and full blind subscores</summary>
 
-### Additional Objective Metrics (8 Two-Speaker Clips)
+### Additional Metrics (8 Two-Speaker Clips)
 
 | Metric | CROON | Gemini 4 | GPT Realtime | Qwen 3.8 |
 |---|---:|---:|---:|---:|

@@ -1,0 +1,642 @@
+{
+ "method": "gemini4",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": 14,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "Dynasty が訳されていない"
+  },
+  {
+   "i": 10,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": "D19「Entonces,」は直前の so の訳と読み D20 を当てた"
+  },
+  {
+   "i": 12,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 22,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 25,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 25,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 25,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 31,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "eating my feelings が訳されていない(D36 の「comiendo」は直前の発言の訳)"
+  },
+  {
+   "i": 30,
+   "j": 36,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 37,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": "前半 I mean, you know は D38、本題は D39"
+  },
+  {
+   "i": 34,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 43,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 47,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ。D47「No me importaba」は推測の訳"
+  },
+  {
+   "i": 39,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": "「m.」は D49、or whatever は D50"
+  },
+  {
+   "i": 41,
+   "j": 51,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 51,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": 52,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": "「era más」は D53 に含まれる"
+  },
+  {
+   "i": 46,
+   "j": 60,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 61,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 64,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 67,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 71,
+   "kind": "content",
+   "partial": false,
+   "note": "D70「Oh.」は余計な語、訳の本体は D71"
+  },
+  {
+   "i": 54,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 80,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "j": 81,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 82,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 83,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 84,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 85,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 88,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "j": 89,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 89,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "j": 90,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 91,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "j": 92,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": 92,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "j": 93,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "j": 94,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 97,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 98,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 74,
+   "j": 100,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 75,
+   "j": 101,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 76,
+   "j": 102,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 77,
+   "j": 107,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 78,
+   "j": 108,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 79,
+   "j": 109,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 80,
+   "j": 110,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 81,
+   "j": 115,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 82,
+   "j": 116,
+   "kind": "content",
+   "partial": false,
+   "note": "Yeah は D116「sí」、本体は D117"
+  },
+  {
+   "i": 83,
+   "j": 118,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 84,
+   "j": 120,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 85,
+   "j": 121,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 86,
+   "j": 122,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 87,
+   "j": 124,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 88,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 89,
+   "j": 127,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 90,
+   "j": 128,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

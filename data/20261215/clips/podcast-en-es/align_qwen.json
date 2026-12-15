@@ -1,0 +1,642 @@
+{
+ "method": "qwen",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": 15,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 22,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 31,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": "D37「Sí,」は原文に無い付加、本体は D38"
+  },
+  {
+   "i": 18,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 44,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 51,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 54,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 57,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "eating my feelings が訳されていない"
+  },
+  {
+   "i": 30,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": "D63 に S30 と合わせて訳されている"
+  },
+  {
+   "i": 32,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 72,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 74,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 77,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ。訳が無い"
+  },
+  {
+   "i": 39,
+   "j": 80,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 82,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ。訳が無い"
+  },
+  {
+   "i": 42,
+   "j": 83,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": 83,
+   "kind": "content",
+   "partial": false,
+   "note": "S42 と同じ D83-84 にまとめて訳"
+  },
+  {
+   "i": 44,
+   "j": 85,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 87,
+   "kind": "content",
+   "partial": false,
+   "note": "「era más」は S44 と共通、本題は D87"
+  },
+  {
+   "i": 46,
+   "j": 93,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳が無い"
+  },
+  {
+   "i": 48,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 96,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 97,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 100,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 102,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 103,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 105,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 112,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 116,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "j": 116,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 117,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 118,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 120,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 121,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "j": 127,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 130,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "j": 131,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 135,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "j": 136,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": 137,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "j": 138,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "That's what I would say が訳されていない"
+  },
+  {
+   "i": 71,
+   "j": 139,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 142,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 143,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 74,
+   "j": 148,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 75,
+   "j": 151,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 76,
+   "j": 155,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 77,
+   "j": 156,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 78,
+   "j": 157,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 79,
+   "j": 158,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 80,
+   "j": 160,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 81,
+   "j": 164,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 82,
+   "j": 165,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 83,
+   "j": 168,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 84,
+   "j": 169,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 85,
+   "j": 170,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 86,
+   "j": 173,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 87,
+   "j": 176,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 88,
+   "j": 180,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 89,
+   "j": 181,
+   "kind": "filler",
+   "partial": false,
+   "note": "「y」は D181 の頭、S90 と同じ句"
+  },
+  {
+   "i": 90,
+   "j": 181,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

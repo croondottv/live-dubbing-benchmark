@@ -1,0 +1,82 @@
+{
+ "method": "gemini4",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": "Yeah=そうですね。本体は j1"
+  },
+  {
+   "i": 1,
+   "j": 2,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": "Yeah=さて"
+  },
+  {
+   "i": 8,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ・訳なし"
+  }
+ ]
+}

@@ -1,0 +1,719 @@
+{
+ "method": "gemini4",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 29,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 31,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 36,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 39,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 51,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 52,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 56,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 57,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 58,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 60,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 65,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "相づちで訳なし"
+  },
+  {
+   "i": 44,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 71,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 53,
+   "j": 73,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 74,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 75,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 76,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "j": 77,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 79,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 81,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 82,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 87,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "j": 88,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 89,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "j": 90,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": 91,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "j": 92,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "j": 96,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "j": 97,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 100,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 101,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 74,
+   "j": 103,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 75,
+   "j": 105,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 76,
+   "j": 106,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 77,
+   "j": 106,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 78,
+   "j": 107,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 79,
+   "j": 107,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 80,
+   "j": 110,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 81,
+   "j": 111,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 82,
+   "j": 114,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 83,
+   "j": 116,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 84,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 85,
+   "j": 116,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 86,
+   "j": 117,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 87,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 88,
+   "j": 118,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 89,
+   "j": 119,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 90,
+   "j": 120,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 91,
+   "j": 122,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 92,
+   "j": 124,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 93,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 94,
+   "j": 129,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 95,
+   "j": 132,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 96,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 97,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 98,
+   "j": 133,
+   "kind": "content",
+   "partial": false,
+   "note": "j132と重複して訳された"
+  },
+  {
+   "i": 99,
+   "j": 137,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 100,
+   "j": 138,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 101,
+   "j": 139,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

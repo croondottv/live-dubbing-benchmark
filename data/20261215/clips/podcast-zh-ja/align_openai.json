@@ -1,0 +1,446 @@
+{
+ "method": "openai",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": "前半4-6は誤訳気味・中身は7"
+  },
+  {
+   "i": 3,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 11,
+   "kind": "content",
+   "partial": false,
+   "note": "鶏スープ麺の紹介は12"
+  },
+  {
+   "i": 6,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": "取名の文は15"
+  },
+  {
+   "i": 7,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 18,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ3つが18に合流"
+  },
+  {
+   "i": 11,
+   "j": 18,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 22,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": "対は26のうん"
+  },
+  {
+   "i": 20,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 31,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 32,
+   "kind": "filler",
+   "partial": false,
+   "note": "そうなんだけど=対"
+  },
+  {
+   "i": 24,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 37,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": "超酷2回が40と41"
+  },
+  {
+   "i": 30,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 43,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 44,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 46,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 46,
+   "kind": "content",
+   "partial": false,
+   "note": "33と同じ句"
+  },
+  {
+   "i": 35,
+   "j": 47,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 52,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 54,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 55,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 56,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 58,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 60,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ・誤訳気味の60に合流"
+  },
+  {
+   "i": 43,
+   "j": 60,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 60,
+   "kind": "content",
+   "partial": false,
+   "note": "怖いは60末尾"
+  },
+  {
+   "i": 45,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 65,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": "未必会真的像は70にまとまる"
+  },
+  {
+   "i": 51,
+   "j": 71,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 74,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 75,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 77,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": "56と同じ句"
+  },
+  {
+   "i": 58,
+   "j": 81,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 84,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 85,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 87,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

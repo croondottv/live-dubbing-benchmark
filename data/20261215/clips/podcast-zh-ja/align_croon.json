@@ -1,0 +1,446 @@
+{
+ "method": "croon",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": "D6 あの は前置き"
+  },
+  {
+   "i": 3,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 11,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 15,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 24,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 24,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 24,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 25,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 42,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 43,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 51,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 55,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 57,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 59,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 60,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 67,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 77,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 78,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 38,
+   "j": 80,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 83,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 84,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 89,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "対応する訳が見つからない"
+  },
+  {
+   "i": 44,
+   "j": 91,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 93,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 94,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 97,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 98,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 100,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 104,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 105,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 106,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 107,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 109,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 113,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 117,
+   "kind": "content",
+   "partial": false,
+   "note": "D116 はい の可能性もあり"
+  },
+  {
+   "i": 57,
+   "j": 118,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 124,
+   "kind": "filler",
+   "partial": false,
+   "note": "D121-D125 のどれか迷う"
+  },
+  {
+   "i": 59,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 131,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 134,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 135,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

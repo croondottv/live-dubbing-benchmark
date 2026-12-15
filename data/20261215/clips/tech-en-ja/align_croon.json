@@ -1,0 +1,523 @@
+{
+ "method": "croon",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": "D2「デモですね」は demystifying の聞き違いかもしれず、決めず"
+  },
+  {
+   "i": 3,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 8,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": "先頭の Mm-hm の訳 D9 を当てた。本文の訳は D12"
+  },
+  {
+   "i": 6,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "D10「えーと」は言いよどみで訳として当てず"
+  },
+  {
+   "i": 7,
+   "j": 11,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 17,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": 18,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 20,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 14,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": 40,
+   "kind": "filler",
+   "partial": false,
+   "note": "遅れが他と同じ約5秒なので D40 の うん と見た"
+  },
+  {
+   "i": 20,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 42,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 43,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 44,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 24,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 52,
+   "kind": "content",
+   "partial": false,
+   "note": "D51「正直、」は決めず"
+  },
+  {
+   "i": 28,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 54,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 55,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 57,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 64,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 65,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 66,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いよどみ「And yeah」の訳は D66 かもしれず"
+  },
+  {
+   "i": 38,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 67,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 40,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": "Smug を「得意でした」と訳した"
+  },
+  {
+   "i": 41,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": 74,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 75,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 75,
+   "kind": "content",
+   "partial": false,
+   "note": "44 と 45 は 1 句にまとめて訳された"
+  },
+  {
+   "i": 46,
+   "j": 76,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 82,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 84,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 87,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 88,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 52,
+   "j": 89,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 53,
+   "j": 91,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 94,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 98,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 57,
+   "j": 100,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 102,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 104,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 106,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 108,
+   "kind": "content",
+   "partial": false,
+   "note": "All right, yes を「はい」と訳した"
+  },
+  {
+   "i": 62,
+   "j": 110,
+   "kind": "content",
+   "partial": false,
+   "note": "Yeah. OK. の訳 D110-112 の先頭を当てた"
+  },
+  {
+   "i": 63,
+   "j": 114,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 114,
+   "kind": "content",
+   "partial": false,
+   "note": "63 と 64 は 1 句にまとめて訳された"
+  },
+  {
+   "i": 65,
+   "j": 115,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 115,
+   "kind": "content",
+   "partial": false,
+   "note": "D115 の後半から D117-120 へ続く"
+  },
+  {
+   "i": 67,
+   "j": 121,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": 123,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 69,
+   "j": 124,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "j": 126,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 127,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 129,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "method": "openai",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": "「Parts.」は未訳"
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "kind": "filler",
+   "partial": false,
+   "note": "「でもさ」が but like"
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "kind": "content",
+   "partial": true,
+   "note": "2 は英語のまま繰り返しなので 3 から(頭が未訳)"
+  },
+  {
+   "i": 3,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": "4 なんというか は like か"
+  },
+  {
+   "i": 4,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 6,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": "6 と 8 は 9 に混ざる"
+  },
+  {
+   "i": 10,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 11,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 11,
+   "kind": "content",
+   "partial": false,
+   "note": "12 と同じ句。そういうふうに作られていて(11)"
+  },
+  {
+   "i": 14,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 16,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 17,
+   "j": 23,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 29,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳なし(Yeahの相づち)"
+  },
+  {
+   "i": 23,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": "30 が Yeah と混ざる"
+  },
+  {
+   "i": 24,
+   "j": 31,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": null,
+   "kind": "content",
+   "partial": false,
+   "note": "Yes, I have の訳なし"
+  },
+  {
+   "i": 27,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 34,
+   "kind": "content",
+   "partial": false,
+   "note": "34 に混ざる"
+  },
+  {
+   "i": 29,
+   "j": 34,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 36,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 39,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 40,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 43,
+   "kind": "filler",
+   "partial": false,
+   "note": "43 にまとまる"
+  },
+  {
+   "i": 38,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 43,
+   "kind": "content",
+   "partial": false,
+   "note": "37 と同じ句"
+  },
+  {
+   "i": 40,
+   "j": 44,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 46,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 49,
+   "kind": "content",
+   "partial": false,
+   "note": "49 と同じ句"
+  },
+  {
+   "i": 46,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 54,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 55,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 56,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ。訳なし"
+  },
+  {
+   "i": 52,
+   "j": 57,
+   "kind": "filler",
+   "partial": false,
+   "note": "57 の うん"
+  },
+  {
+   "i": 53,
+   "j": 57,
+   "kind": "content",
+   "partial": false,
+   "note": "57 と58に分かれる"
+  },
+  {
+   "i": 54,
+   "j": 58,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 59,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 59,
+   "kind": "filler",
+   "partial": false,
+   "note": "59 の最後の うん、なるほど"
+  },
+  {
+   "i": 57,
+   "j": 60,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 61,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": "63 に長くまとまる"
+  },
+  {
+   "i": 61,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": "63 にまとまる"
+  },
+  {
+   "i": 62,
+   "j": 63,
+   "kind": "content",
+   "partial": false,
+   "note": "63 にまとまる"
+  },
+  {
+   "i": 63,
+   "j": 65,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 67,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 69,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 69,
+   "j": 71,
+   "kind": "content",
+   "partial": false,
+   "note": "でも(71)で始まる"
+  },
+  {
+   "i": 70,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 74,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 76,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "method": "croon",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 1,
+   "j": 1,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 2,
+   "j": 4,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 10,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 14,
+   "kind": "content",
+   "partial": false,
+   "note": "訳の頭が D14 末尾"
+  },
+  {
+   "i": 6,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": "D16 後半か D17 か迷う"
+  },
+  {
+   "i": 7,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 8,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 21,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "method": "gemini4",
+ "pairs": [
+  {
+   "i": 0,
+   "j": 0,
+   "kind": "content",
+   "partial": false,
+   "note": "「Parts.」は未訳。えっと(0)から"
+  },
+  {
+   "i": 1,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "but like の訳なし"
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 3,
+   "j": 5,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 4,
+   "j": 6,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 5,
+   "j": 7,
+   "kind": "content",
+   "partial": false,
+   "note": "うーん(7)が Mm-hm"
+  },
+  {
+   "i": 6,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 7,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "訳なし"
+  },
+  {
+   "i": 8,
+   "j": 9,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 9,
+   "j": 11,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 10,
+   "j": 12,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 11,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 12,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 13,
+   "j": 13,
+   "kind": "content",
+   "partial": false,
+   "note": "12 と同じ句。作られているので、の部分"
+  },
+  {
+   "i": 14,
+   "j": 16,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 15,
+   "j": 18,
+   "kind": "content",
+   "partial": false,
+   "note": "後半は19に続く"
+  },
+  {
+   "i": 16,
+   "j": 19,
+   "kind": "content",
+   "partial": false,
+   "note": "19 に混ざる"
+  },
+  {
+   "i": 17,
+   "j": 22,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 18,
+   "j": 26,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 19,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 20,
+   "j": 27,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 21,
+   "j": 28,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 22,
+   "j": 29,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 23,
+   "j": 30,
+   "kind": "content",
+   "partial": false,
+   "note": "Yeah は29のはいに当たる"
+  },
+  {
+   "i": 24,
+   "j": 31,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 25,
+   "j": 32,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 26,
+   "j": 33,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 27,
+   "j": 35,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 28,
+   "j": 36,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 29,
+   "j": 38,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 30,
+   "j": 39,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 31,
+   "j": 41,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 32,
+   "j": 43,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 33,
+   "j": 44,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 34,
+   "j": 44,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 35,
+   "j": 45,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 36,
+   "j": 46,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 37,
+   "j": 48,
+   "kind": "filler",
+   "partial": false,
+   "note": "そして、おっしゃる通り(48)"
+  },
+  {
+   "i": 38,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 39,
+   "j": 48,
+   "kind": "content",
+   "partial": false,
+   "note": "37 と同じ句"
+  },
+  {
+   "i": 40,
+   "j": 50,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 41,
+   "j": 51,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 42,
+   "j": 52,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 43,
+   "j": 53,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 44,
+   "j": 54,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 45,
+   "j": 55,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 46,
+   "j": 58,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 47,
+   "j": 62,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 48,
+   "j": 66,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 49,
+   "j": 68,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 50,
+   "j": 70,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 51,
+   "j": 72,
+   "kind": "filler",
+   "partial": false,
+   "note": "言いかけ"
+  },
+  {
+   "i": 52,
+   "j": null,
+   "kind": "filler",
+   "partial": false,
+   "note": "72 に混ざり訳なし"
+  },
+  {
+   "i": 53,
+   "j": 73,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 54,
+   "j": 76,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 55,
+   "j": 77,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 56,
+   "j": 80,
+   "kind": "filler",
+   "partial": false,
+   "note": "「Yeah」だけ80、I had は82"
+  },
+  {
+   "i": 57,
+   "j": 82,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 58,
+   "j": 83,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 59,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 60,
+   "j": 86,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 61,
+   "j": 87,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 62,
+   "j": 90,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 63,
+   "j": 93,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 64,
+   "j": 94,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 65,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 66,
+   "j": 95,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 67,
+   "j": 98,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 68,
+   "j": 100,
+   "kind": "filler",
+   "partial": false,
+   "note": "はい(100)は SVGの世界では、の後"
+  },
+  {
+   "i": 69,
+   "j": 101,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 70,
+   "j": 105,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 71,
+   "j": 106,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 72,
+   "j": 110,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  },
+  {
+   "i": 73,
+   "j": 112,
+   "kind": "content",
+   "partial": false,
+   "note": ""
+  }
+ ]
+}
