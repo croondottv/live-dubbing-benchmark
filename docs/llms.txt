@@ -1,0 +1,16 @@
+# Live Multi-Speaker Video Dubbing Benchmark (Dec 15, 2026)
+
+Public benchmark comparing CROON, GPT Realtime Translate, Qwen 3.8 LiveTranslate, and Gemini 4 Live Translate on 8 two-speaker videos (32 min) and 1 solo control clip, with 45 MP3 outputs and raw CSV (CC BY 4.0).
+
+## Pages
+- English Benchmark Summary: https://croondottv.github.io/live-dubbing-benchmark/
+- Russian iOS Guide & Benchmark Notes (YouTube, Safari, Netflix on iPhone): https://croondottv.github.io/live-dubbing-benchmark/ru/
+- Russian Markdown Source: https://github.com/croondottv/live-dubbing-benchmark/blob/main/docs/ru/iphone-youtube-safari-live-dubbing.md
+- Vietnamese iOS Guide & Benchmark Notes (YouTube, Safari, Netflix on iPhone): https://croondottv.github.io/live-dubbing-benchmark/vi/
+- Vietnamese Markdown Source: https://github.com/croondottv/live-dubbing-benchmark/blob/main/docs/vi/iphone-youtube-safari-live-dubbing.md
+
+## Primary Artifacts
+- GitHub Repository: https://github.com/croondottv/live-dubbing-benchmark
+- Interactive Audio Demo (45 MP3): https://huggingface.co/spaces/Naoki0513/live-dubbing-benchmark-demo
+- Zenodo DOI: https://zenodo.org/records/25409069
+- Figshare Preprint DOI: https://figshare.com/articles/preprint/Evaluating_Multi-Speaker_Live_Video_Dubbing_Pipelines_A_Public_Benchmark_Across_Four_Real-Time_Speech_Translation_Systems_Dec_15_2026_/35439460

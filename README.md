@@ -118,3 +118,8 @@ CROON receives only playback audio while dubbing is turned on (never screen vide
 
 - App Store (iPhone, iPhone Duo, and iPad): https://apps.apple.com/app/apple-store/id6799599735?pt=129253757&ct=github-bench&mt=8
 - Website: https://croon.tv/en/
+
+## Multilingual Notes
+
+- Russian (Русский): [docs/ru/iphone-youtube-safari-live-dubbing.md](docs/ru/iphone-youtube-safari-live-dubbing.md) / [Web page](https://croondottv.github.io/live-dubbing-benchmark/ru/)
+- Vietnamese (Tiếng Việt): [docs/vi/iphone-youtube-safari-live-dubbing.md](docs/vi/iphone-youtube-safari-live-dubbing.md) / [Web page](https://croondottv.github.io/live-dubbing-benchmark/vi/)

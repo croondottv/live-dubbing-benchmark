@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://croondottv.github.io/live-dubbing-benchmark/sitemap.xml

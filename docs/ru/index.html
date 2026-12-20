@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Замер живой озвучки видео на iPhone: YouTube, Safari и Netflix | CROON Benchmark</title>
+<meta name="description" content="Открытый замер 4 систем живого дубляжа видео на iPhone (YouTube, Safari, Netflix) от 15.12.2026: CROON, GPT Realtime, Qwen 3.8 и Gemini 4, 45 MP3 и results.csv.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://croondottv.github.io/live-dubbing-benchmark/ru/">
+<link rel="alternate" hreflang="en" href="https://croondottv.github.io/live-dubbing-benchmark/">
+<link rel="alternate" hreflang="ru" href="https://croondottv.github.io/live-dubbing-benchmark/ru/">
+<link rel="alternate" hreflang="vi" href="https://croondottv.github.io/live-dubbing-benchmark/vi/">
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #0f172a; line-height: 1.75; }
+  main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+  h1 { font-size: 26px; line-height: 1.3; margin: 0 0 18px; }
+  h2 { font-size: 19px; margin: 28px 0 10px; }
+  p { margin: 0 0 15px; font-size: 15.5px; }
+  table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #cbd5e1; }
+  th { background: #f1f5f9; font-weight: 700; }
+  code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  a { color: #1d4ed8; }
+  nav { font-size: 13px; color: #475569; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; }
+  nav a { margin-right: 12px; }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/">Benchmark Home (EN)</a>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/ru/">Русский</a>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/vi/">Tiếng Việt</a>
+  <a href="https://github.com/croondottv/live-dubbing-benchmark">GitHub Repo</a>
+</nav>
+<h1>Замер живой озвучки видео на iPhone: YouTube, Safari и Netflix</h1>
+<p>На iPhone с переводом иностранных роликов все еще туго. На ноутбуке или Android многие привыкли к переводу видео в Яндекс Браузере, а под мобильный Safari расширения Chrome не работают. Субтитры на быстрой речи уезжают, встроенный автодубляж YouTube часто недоступен или читает интервью двух человек одним ровным робоголосом (приходится открывать шестеренку и переключать звуковую дорожку обратно на оригинал). В итоге на интервью, подкастах и зарубежных сериалах в YouTube, Safari и Netflix постоянно отматываешь по 15 секунд назад.</p>
+<p>Я делаю под это задачу iOS-приложение CROON (<a href="https://croon.tv/ru/">croon.tv/ru</a>, сборка под iOS 26+ для iPhone, iPhone Duo и iPad в <a href="https://apps.apple.com/app/apple-store/id6799599735?pt=129253757&amp;ct=gh-bench-ru&amp;mt=8">App Store</a>). Из-за ограничений iOS расширения Safari не могут озвучивать отдельные приложения вроде Netflix, поэтому в сборке берется только системный аудиопоток воспроизведения. Видео с экрана не считывается и не отправляется, переданный звук мы не используем для обучения собственных моделей ИИ. Сейчас внутри 113 языков и диалектов (61 основной и 52 в бете), русский есть. Базовая модель Free работает бесплатно без регистрации аккаунта на 40 языках; для длинного просмотра с премиум-голосами есть Starter (3 часа в месяц) и Pro (12 часов в месяц).</p>
+<p>15 декабря 2026 года прогнал четыре живых переводчика речи на одних и тех же восьми двухголосых клипах (32 минуты, 8 пар языков) и одном контрольном монологе. Вся аудиовыборка (45 MP3), скрипты и <code>results.csv</code> выложены в <a href="https://github.com/croondottv/live-dubbing-benchmark">репозиторий на GitHub</a> (снимки зафиксированы под DOI 10.5281/zenodo.25409069 и 10.6084/m9.figshare.35439460), а сравнить звук в браузере можно в <a href="https://huggingface.co/spaces/Naoki0513/live-dubbing-benchmark-demo">Hugging Face Space</a>.</p>
+<table><thead><tr><th>Система</th><th>Слепая оценка (1-5)</th><th>Ошибка спикера (ECAPA)</th><th>Потеря реплик</th><th>Задержка p50</th><th>Рост задержки</th></tr></thead><tbody>
+<tr><td>CROON</td><td>4,20</td><td>5,5%</td><td>0,2%</td><td>3,54 с</td><td>+0,03 с</td></tr>
+<tr><td>GPT Realtime Translate</td><td>3,55</td><td>39,7%</td><td>1,2%</td><td>3,84 с</td><td>+0,30 с</td></tr>
+<tr><td>Qwen 3.8 LiveTranslate</td><td>3,53</td><td>12,4%</td><td>1,2%</td><td>34,11 с</td><td>+49,02 с</td></tr>
+<tr><td>Gemini 4 Live Translate</td><td>2,83</td><td>49,1%</td><td>0,8%</td><td>3,42 с</td><td>-0,42 с</td></tr>
+</tbody></table>
+<p>На двух спикерах вылезли две разные поломки. У Gemini 4 косинусное сходство голосов двух собеседников на выходе получилось 0,949: обе роли звучали одним голосом, на слепом прослушивании насчитали 46 путаниц спикера. У GPT Realtime среднее 39,7%, при этом на <code>talk-ja-en</code> (две женщины) ошибка дошла до 59,3%.</p>
+<p>У Qwen 3.8 голоса держались нормально (12,4%, косинус 0,476) и точность перевода текста вышла 4,70 из 5, но буфер начал захлебываться. На <code>podcast-zh-ja</code> медианная задержка ушла к 51,06 с, а хвост после конца оригинала (<code>tail_overrun</code>) растянулся на 108,4 секунды. Для просмотра живого видео это уже непригодно.</p>
+<p>В премиум-режиме CROON каждому спикеру держится свой естественный голос и сохраняется фоновая атмосфера оригинала, за счет чего ошибка по ECAPA осталась 5,5%, а рост задержки +0,03 с. Главный открытый минус по итогам этого прогона виден на контрольном монологе с одним диктором (<code>solo-en-ja</code>): там CROON набрал 3,67 против 4,33 у Qwen 3.8 и 4,00 у Gemini 4. Когда в кадре один человек и никто никого не перебивает, разделение голосов ничего не добавляет, а по плавности одиночной речи сквозные модели пока звучат ровнее. Именно этот разрыв на монологах и планирую разбирать в следующем обновлении.</p>
+</main>
+</body>
+</html>

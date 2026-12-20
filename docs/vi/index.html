@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dịch lồng tiếng trực tiếp video YouTube, Safari và Netflix trên iPhone | CROON Benchmark</title>
+<meta name="description" content="Ghi chép bộ đo mở ngày 15/12/2026 so sánh 4 hệ thống lồng tiếng thời gian thực trên iPhone (YouTube, Safari, Netflix): CROON, GPT Realtime, Qwen 3.8 và Gemini 4.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://croondottv.github.io/live-dubbing-benchmark/vi/">
+<link rel="alternate" hreflang="en" href="https://croondottv.github.io/live-dubbing-benchmark/">
+<link rel="alternate" hreflang="ru" href="https://croondottv.github.io/live-dubbing-benchmark/ru/">
+<link rel="alternate" hreflang="vi" href="https://croondottv.github.io/live-dubbing-benchmark/vi/">
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #0f172a; line-height: 1.75; }
+  main { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+  h1 { font-size: 26px; line-height: 1.3; margin: 0 0 18px; }
+  h2 { font-size: 19px; margin: 28px 0 10px; }
+  p { margin: 0 0 15px; font-size: 15.5px; }
+  table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #cbd5e1; }
+  th { background: #f1f5f9; font-weight: 700; }
+  code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  a { color: #1d4ed8; }
+  nav { font-size: 13px; color: #475569; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; }
+  nav a { margin-right: 12px; }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/">Benchmark Home (EN)</a>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/ru/">Русский</a>
+  <a href="https://croondottv.github.io/live-dubbing-benchmark/vi/">Tiếng Việt</a>
+  <a href="https://github.com/croondottv/live-dubbing-benchmark">GitHub Repo</a>
+</nav>
+<h1>Dịch lồng tiếng trực tiếp video YouTube, Safari và Netflix trên iPhone: ghi chép từ bộ đo 4 hệ thống</h1>
+<p>Xem video tiếng Anh hay phim bộ nước ngoài trên iPhone khá phiền nếu không muốn ngồi trước máy tính. Tiện ích Chrome không chạy trên iOS, mở Safari thì phụ đề tự động hay lệch nhịp, còn khi xem phỏng vấn hai người hoặc bài giảng web chỉ cần rời mắt một chút là lại phải tua ngược 15 giây.</p>
+<p>Do mình trực tiếp làm ứng dụng iOS CROON (chạy trên iPhone, iPhone Duo và iPad từ iOS 26 trở lên), hồi giữa tháng 12/2026 mình đo thử 4 hệ thống lồng tiếng thời gian thực trên cùng 8 đoạn hội thoại hai người dài 32 phút và 1 đoạn độc thoại đối chứng. Toàn bộ 45 đoạn MP3, file CSV và cách chấm mình để công khai trên GitHub (<a href="https://github.com/croondottv/live-dubbing-benchmark">https://github.com/croondottv/live-dubbing-benchmark</a>) kèm trang nghe thử trực tiếp trên Hugging Face Space (<a href="https://huggingface.co/spaces/Naoki0513/live-dubbing-benchmark-demo">https://huggingface.co/spaces/Naoki0513/live-dubbing-benchmark-demo</a>), bản lưu DOI trên Zenodo (<a href="https://zenodo.org/records/25409069">https://zenodo.org/records/25409069</a>) và báo cáo trên Figshare (<a href="https://figshare.com/articles/preprint/Evaluating_Multi-Speaker_Live_Video_Dubbing_Pipelines_A_Public_Benchmark_Across_Four_Real-Time_Speech_Translation_Systems_Dec_15_2026_/35439460">https://figshare.com/articles/preprint/Evaluating_Multi-Speaker_Live_Video_Dubbing_Pipelines_A_Public_Benchmark_Across_Four_Real-Time_Speech_Translation_Systems_Dec_15_2026_/35439460</a>).</p>
+<h2>Trên iPhone hiện có mấy hướng xử lý</h2>
+<p>Extension cho Safari hiện chủ yếu chèn phụ đề song ngữ trên trình phát web, không đọc thành giọng nói tự nhiên và không hoạt động trong ứng dụng Netflix hay Instagram. Tính năng lồng tiếng tự động của YouTube thì bật hoặc tắt trong biểu tượng bánh răng ở mục Rãnh âm thanh (nếu bị ép nghe giọng máy đều đều thì vào đúng chỗ đó để chuyển lại tiếng gốc), nhưng đa số video chưa có sẵn tiếng Việt. Hướng thứ ba trên iOS 26+ là nhận trực tiếp luồng âm thanh đang phát từ hệ thống, nên dùng chung được cho cả YouTube, trình duyệt Safari (khóa học online, web phim) lẫn Netflix.</p>
+<h2>Kết quả đo ngày 15/12/2026 trên hội thoại hai người</h2>
+<p>Với một người nói chậm rãi thì công cụ nào cũng tạm nghe được, nhưng sang phỏng vấn, podcast hoặc phim bộ có hai người nói đan xen thì tỷ lệ nhầm giọng quyết định việc có nghe nổi quá 2 phút hay không:</p>
+<table><thead><tr><th>Hệ thống</th><th>Điểm nghe mù (1-5)</th><th>Nhầm giọng người nói (ECAPA)</th><th>Rơi lời thoại</th><th>Độ trễ trung vị</th></tr></thead><tbody>
+<tr><td>CROON</td><td>4,20</td><td>5,5%</td><td>0,2%</td><td>3,54 giây</td></tr>
+<tr><td>GPT Realtime Translate</td><td>3,55</td><td>39,7%</td><td>1,2%</td><td>3,84 giây</td></tr>
+<tr><td>Qwen 3.8 LiveTranslate</td><td>3,53</td><td>12,4%</td><td>1,2%</td><td>34,11 giây</td></tr>
+<tr><td>Gemini 4 Live Translate</td><td>2,83</td><td>49,1%</td><td>0,8%</td><td>3,42 giây</td></tr>
+</tbody></table>
+<p>Khi tỷ lệ nhầm giọng nhảy lên 39,7% đến 49,1%, người nghe mất dấu ngay ai đang hỏi và ai đang trả lời. Qwen 3.8 tách giọng tốt hơn (12,4%) nhưng độ trễ dồn dần tới 34,11 giây. Ngược lại, ở đoạn đối chứng chỉ có một người nói (<code>solo-en-ja</code>), Qwen 3.8 (4,33) và Gemini 4 (4,00) lại được chấm cao hơn CROON (3,67), nên nếu chỉ xem bài giảng độc thoại chậm thì lợi thế tách vai không còn rõ.</p>
+<p>Phiên bản CROON hiện hỗ trợ 113 ngôn ngữ và phương ngữ (61 chính thức và 52 beta), trong đó có tiếng Việt. Ở bản Premium, mỗi người nói có một giọng tự nhiên riêng và vẫn giữ âm thanh gốc của cảnh quay. Mô hình Free mở miễn phí cho 40 ngôn ngữ mà không cần tài khoản; nếu xem nhiều hơn có gói Starter (3 giờ/tháng) và Pro (12 giờ/tháng). Ứng dụng chỉ gửi âm thanh đang phát, không gửi hình ảnh màn hình, và chúng tôi không dùng dữ liệu này để huấn luyện mô hình AI của chúng tôi. Trang tiếng Việt ở <a href="https://croon.tv/vi/">https://croon.tv/vi/</a> , bản App Store cho iOS 26+ tại <a href="https://apps.apple.com/app/apple-store/id6799599735?pt=129253757&amp;ct=gh-bench-vi&amp;mt=8">https://apps.apple.com/app/apple-store/id6799599735?pt=129253757&amp;ct=gh-bench-vi&amp;mt=8</a></p>
+</main>
+</body>
+</html>
